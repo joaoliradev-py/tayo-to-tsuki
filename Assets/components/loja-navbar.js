@@ -21,7 +21,7 @@
         <nav class="navbar bg-slate-950/90 backdrop-blur-md text-white shadow-lg fixed top-0 left-0 right-0 z-50">
             <div class="flex-1">
                 <a href="index.html" class="px-3 text-xl font-extrabold tracking-wide text-white hover:text-orange-400 transition-colors flex items-center gap-2">
-                    🐺 Okami no Tsuki 🌙
+                    Tayo to Tsuki 🌙
                 </a>
             </div>
             <div class="hidden lg:flex flex-none">
