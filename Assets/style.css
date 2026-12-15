@@ -1,0 +1,215 @@
+@font-face {
+    font-family: 'NinjaNaruto';
+    src: url('fontes/ninja_naruto/njnaruto.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('fontes/Nunito/Nunito-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url('fontes/Nunito/Nunito-Italic-VariableFont_wght.ttf') format('truetype');
+    font-weight: 200 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+}
+
+.font-ninja {
+    font-family: 'NinjaNaruto', sans-serif;
+    letter-spacing: 0.04em;
+}
+
+.font-ninja-logo {
+    font-family: 'NinjaNaruto', sans-serif;
+    letter-spacing: 0.05em;
+    background: linear-gradient(180deg, #f8fafc 0%, #7dd3fc 45%, #38bdf8 75%, #818cf8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 2px #020617;
+    filter: drop-shadow(0 0 1px #020617) drop-shadow(3px 5px 0 #020617);
+    display: inline-block;
+    transform: skewX(-5deg);
+}
+
+.font-ninja-naruto {
+    font-family: 'NinjaNaruto', sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    background: linear-gradient(180deg, #ea580c 0%, #f97316 35%, #facc15 78%, #fef08a 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(1.5px 0 0 #020617) drop-shadow(-1.5px 0 0 #020617) drop-shadow(0 1.5px 0 #020617) drop-shadow(0 -1.5px 0 #020617) drop-shadow(3px 5px 0 #020617) drop-shadow(5px 9px 0 #020617);
+    display: inline-block;
+    transform: skewX(-5deg);
+}
+
+[v-cloak] {
+    display: none !important;
+}
+
+.okami-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+@media (min-width: 640px) { .okami-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 768px) { .okami-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .okami-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .okami-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+
+.okami-card {
+    position: relative;
+    padding: 4px;
+    border-radius: 0.3rem;
+    background: linear-gradient(135deg, #fef08a 0%, #eab308 24%, #854d0e 50%, #fde047 76%, #a16207 100%);
+    border: 1.5px solid #451a03;
+    box-shadow: 0 6px 14px -2px rgba(0, 0, 0, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.75);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    content-visibility: auto;
+    contain-intrinsic-size: 270px;
+}
+.okami-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 26px -4px rgba(234, 179, 8, 0.45), 0 6px 12px -2px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.85);
+}
+.okami-card-inner {
+    border-radius: 0.18rem;
+    padding: 2px;
+    background: linear-gradient(315deg, #fef08a 0%, #ca8a04 35%, #713f12 65%, #facc15 100%);
+    border: 2px solid #292524;
+    box-shadow: inset 0 0 0 1px rgba(69, 26, 3, 0.65);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.okami-card-img-wrap {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    overflow: hidden;
+    background: #1c1917;
+    border-radius: 0.1rem 0.1rem 0 0;
+    border-bottom: 2px solid #78350f;
+}
+.okami-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    transition: transform 0.3s ease, filter 0.3s ease, opacity 0.3s ease;
+}
+.okami-card:hover .okami-card-img {
+    transform: scale(1.05);
+}
+.okami-card-img.disabled {
+    filter: grayscale(100%);
+    opacity: 0.8;
+}
+.okami-card:hover .okami-card-img.disabled {
+    filter: grayscale(20%);
+    opacity: 1;
+}
+.okami-card-body {
+    padding: 0.65rem 0.7rem 0.7rem;
+    background: linear-gradient(180deg, #fffbeb 0%, #fef3c7 100%);
+    border-radius: 0 0 0.1rem 0.1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    gap: 0.5rem;
+}
+.okami-card-name {
+    font-size: 0.875rem;
+    font-weight: 800;
+    color: #292524;
+    text-align: center;
+    line-height: 1.25;
+}
+.okami-card-btn {
+    width: 100%;
+    padding: 0.3rem 0.5rem;
+    border-radius: 0.2rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-align: center;
+    background: linear-gradient(180deg, #f97316 0%, #ea580c 100%);
+    color: #fff;
+    border: 1px solid #9a3412;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    text-decoration: none;
+    transition: filter 0.2s ease, transform 0.15s ease;
+}
+.okami-card-btn:hover {
+    filter: brightness(1.08);
+}
+
+/* Chunnin+: Borda dupla prateada metálica */
+.okami-grid-chunnin .okami-card {
+    background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 24%, #64748b 50%, #e2e8f0 76%, #475569 100%);
+    border-color: #0f172a;
+    box-shadow: 0 6px 14px -2px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 255, 255, 0.85);
+}
+.okami-grid-chunnin .okami-card:hover {
+    box-shadow: 0 14px 26px -4px rgba(203, 213, 225, 0.42), 0 6px 12px -2px rgba(0, 0, 0, 0.55), inset 0 1px 1px rgba(255, 255, 255, 0.95);
+}
+.okami-grid-chunnin .okami-card-inner {
+    background: linear-gradient(315deg, #f1f5f9 0%, #94a3b8 35%, #475569 65%, #e2e8f0 100%);
+    border-color: #0f172a;
+    box-shadow: inset 0 0 0 1px rgba(15, 23, 42, 0.65);
+}
+.okami-grid-chunnin .okami-card-img-wrap {
+    border-bottom-color: #334155;
+}
+.okami-grid-chunnin .okami-card-body {
+    background: linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%);
+}
+.okami-grid-chunnin .okami-card-name {
+    color: #0f172a;
+}
+.okami-grid-chunnin .okami-card-btn {
+    background: linear-gradient(to right, #f43f5e, #dc2626);
+    border-color: #9f1239;
+}
+.okami-grid-chunnin .okami-card-btn:hover {
+    background: linear-gradient(to right, #fb7185, #ef4444);
+    filter: brightness(1.05);
+}
+
+.okami-mobile-list a,
+.okami-mobile-list summary {
+    white-space: normal !important;
+    word-break: break-word;
+}
+.okami-card-btn-disabled {
+    width: 100%;
+    padding: 0.3rem 0.5rem;
+    border-radius: 0.2rem;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    text-align: center;
+    background: #1e293b;
+    color: #e2e8f0;
+    border: 1px solid #0f172a;
+    cursor: not-allowed;
+}

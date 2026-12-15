@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locomoção & Caminhos - Okami no Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    
+    <main class="p-4 md:p-8 bg-[url(Assets/images/naruto_road_map.webp)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">LOCOMOÇÃO E CAMINHOS</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Dinâmica de Viagem e Deslocamento```</p>
+
+            <div class="space-y-4">
+                <p>Para tornar a experiência mais imersiva, a locomoção entre vilas e esconderijos segue regras estritas de tempo e técnica.</p>
+                <p><strong>Regras Básicas:</strong></p>
+                <ul class="pl-4 space-y-1">
+                    <li>• Obrigatório marcar entrada e saída em cada caminho.</li>
+                    <li>• Tempo base de espera: <strong>20 minutos</strong> por caminho (a pé).</li>
+                    <li>• Invocações grandes (sapos, serpentes, etc) reduzem o tempo para <strong>10 minutos</strong>.</li>
+                </ul>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest">TÉCNICAS E ESPECIALIDADES</p>
+                <p>• <strong>Movimento Rápido:</strong> Técnicas como Cintilação Corporal ou Flash Amarelo reduzem o tempo conforme o Rank de Velocidade.</p>
+                <p>• <strong>Voo:</strong> Susano'o Perfeito, Técnica de Voo ou Marca da Maldição garantem redução de tempo e imunidade a armadilhas terrestres.</p>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest">TABELA DE VELOCIDADE</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 font-mono text-sm bg-base-200/50 p-4 rounded-lg">
+                    <p>Rank 0: 1 minuto</p>
+                    <p>Rank 1: 2 minutos</p>
+                    <p>Rank 2: 4 minutos</p>
+                    <p>Rank 3: 8 minutos</p>
+                    <p>Rank 4: 12 minutos</p>
+                    <p>Rank 5: 16 minutos</p>
+                    <p>Rank 6: 20 minutos</p>
+                </div>
+                <p class="text-xs italic opacity-60">Shinobis parados não progridem nos caminhos.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

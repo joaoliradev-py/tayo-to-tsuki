@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zetsu e Clones - Okami no Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    
+    <main class="p-4 md:p-8 bg-[url(Assets/images/exercito_zetsu.webp)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">⚪ ZETSUS E CLONES ⚫</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Sistema de Clones```</p>
+
+            <div class="space-y-4">
+                <p>Esse mini sistema com o nome óbvio kk explica a mecânica de clones e sobre a técnica de projeção do Zetsu <a href="Pages/evento_presentes/barril_presente_preto.html">Negro</a> e Clones Parasitas do Zetsu Branco.</p>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold italic">Clones</p>
+                
+                <p>Só é possível usar o comando personagens que tenham clones originalmente na loja (Clones de sistemas e Vilas não constam); Pode haver no máximo <strong>1 clone</strong>, e se o clone se distanciar mais de <strong>4 caminhos</strong>, ele desaparece. Tem a duração de <strong>2 dias</strong>. O clone não pode usar nenhum comando ou jutsu, mas o usuário pode agir como se fosse ele.</p>
+                
+                <p><strong>Comando:</strong></p>
+                <p><em>/Clone</em></p>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold italic">Projeção e Clones Parasitas</p>
+                
+                <p>Kaguya e Zetsus Negros por meio da Projeção podem ficar em até <strong>2 caminhos</strong>, não interagindo com nada.</p>
+                
+                <p><strong>Comando:</strong></p>
+                <p><em>/Projeção ( 0/2 )</em></p>
+                
+                <div class="divider my-6 opacity-20"></div>
+                
+                <p>Os Clones Parasitas do Zetsu Branco seguem uma premissa diferente dos clones normais: Eles podem escolher <strong>3 jutsus</strong> da loja do Zetsu Branco para usar, além de ter o efeito da técnica original. Pode haver no máximo <strong>3 Clones Parasitas</strong>.</p>
+                
+                <p><strong>Comando:</strong></p>
+                <p><em>/Clone Parasita ( 0/3 )</em></p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

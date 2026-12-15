@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economia (Ryos) - Okami no Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    
+    <main class="p-4 md:p-8 bg-[url(Assets/images/ryos.webp)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">ECONOMIA E RYOS</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Sistema Monetário e Bancário```</p>
+
+            <div class="space-y-4">
+                <p>O <strong>Bank</strong> é onde tanto ninjas quanto aldeões farão suas fichas, incluindo as de compra, troca de personagem, pagamento e ganho.</p>
+                <p><strong>Ryos</strong> é a moeda oficial e sua escala funciona da seguinte forma:</p>
+                <ul class="pl-4 space-y-1">
+                    <li>• 1k: 1.000</li>
+                    <li>• 1kk: 1.000.000</li>
+                    <li>• 1b: 1.000.000.000</li>
+                    <li>• 1tri: 1.000.000.000.000</li>
+                </ul>
+                <p>Ganhos devem ser comprovados com print da tarefa realizada (missões, eventos ou serviços).</p>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest">SISTEMA DE POUPANÇA</p>
+                <p>Os ryos na <strong>Poupança</strong> são os que permanecem protegidos no bank. Ryos no saldo comum podem ser roubados por bandidos.</p>
+                <p>Para retirar da poupança, é necessário uma ficha de transferência. Ryos da poupança só são zerados em casos de punição, morte em combate ou invasões nukkenin (roubo de até 25% da vila).</p>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest">MODELOS DE FICHA</p>
+                <div class="space-y-6">
+                    <div>
+                        <p><strong>Compra:</strong> PP | Objeto | Valor | RG (Gasto) | RR (Restante)</p>
+                    </div>
+                    <div>
+                        <p><strong>Troca de Personagem:</strong> 1ª troca grátis. A partir da 2ª: 100kk. Verifique disponibilidade.</p>
+                    </div>
+                    <div>
+                        <p><strong>Pagamentos Globais:</strong> Só possíveis se ambos estiverem no mesmo ambiente. Deve-se fazer uma ficha local e outra no bank ao retornar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest text-red-500">ROUBO DE RYOS</p>
+                <p>Para furtar, é necessário conhecer o PP/Nick do alvo e o valor total em mãos. Limite de 5 saques por dia.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm font-mono">
+                    <div>
+                        <p class="font-bold">Aldeões:</p>
+                        <p>Até 100kk</p>
+                    </div>
+                    <div>
+                        <p class="font-bold">Ninjas:</p>
+                        <p>Até 200kk</p>
+                    </div>
+                    <div>
+                        <p class="font-bold">Nukenins:</p>
+                        <p>Até 500kk</p>
+                    </div>
+                </div>
+                <p class="text-xs italic mt-2">Alvos têm 24h para tentar recuperar. Ryos na poupança são imunes ao furto comum.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

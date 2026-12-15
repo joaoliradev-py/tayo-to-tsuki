@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Casamento - Okami no Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">SISTEMA DE CASAMENTO</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Alianças, Cerimônias e Família Shinobi```</p>
+
+            <div class="space-y-4 text-left">
+                <p>- <em>No universo Shinobi, casamentos não servem apenas como união amorosa, mas também como forma de criar alianças políticas, fortalecer vilas e unir clãs poderosos.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🏯 Alianças Entre Vilas</code></p>
+
+                <p>- <em>Alianças oficiais entre vilas podem exigir um casamento entre membros de ambas as nações como símbolo de pacto e confiança.</em></p>
+                <p>- <em>Casamentos globais apenas serão permitidos caso exista uma aliança oficial entre as vilas envolvidas.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🩸 União Entre Clãs</code></p>
+
+                <p>- <em>Casamentos entre membros de clãs diferentes permitem a possibilidade de gerar filhos com habilidades herdadas de ambos os clãs.</em></p>
+                <p>- <em>O filho poderá nascer com: Kekkei Genkai, Técnicas especiais herdadas, Características físicas de ambos os pais e Afinidades únicas.</em></p>
+                <p>- <em>Porém, a obtenção de habilidades dos dois clãs dependerá da sorte na roleta genética do sistema.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">👶 Sistema de Filhos</code></p>
+
+                <p>- <em>Após o casamento, o casal poderá enviar uma carta oficial ao Feudal solicitando a criação de um filho.</em></p>
+                <p>- <em>O player escolhido para ser o filho deverá: resetar completamente o personagem, criar um personagem totalmente novo e utilizar características dos pais.</em></p>
+                <p>- <em>Caso os pais sejam de clãs distintos, o filho poderá obter habilidades dos dois clãs através da roleta genética.</em></p>
+                <p>- <em>Ao se tornar filho de um casal, o player retorna automaticamente a gennin.</em></p>
+                <p>- <em>Cada casal poderá ter apenas 1 filho por mês.</em></p>
+
+                <blockquote class="border-l-4 border-base-content/20 pl-4 my-2">Não é necessário realizar cenas +18 para gerar filhos.</blockquote>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">💰 Custos do Casamento</code></p>
+
+                <p>- <em>Para realizar um casamento será necessário pagar uma taxa em Ryos para a vila. O noivo deverá comprar as alianças no Bank da vila.</em></p>
+
+                <blockquote class="border-l-4 border-base-content/20 pl-4 my-2">500KK p/cada aliança.</blockquote>
+                <blockquote class="border-l-4 border-base-content/20 pl-4 my-2">100kk p/realizar o casamento na vila.</blockquote>
+                <blockquote class="border-l-4 border-base-content/20 pl-4 my-2">400kk p/pessoa que vai realizar a cerimônia.</blockquote>
+
+                <p>- <em>Após comprar, o noivo deverá realizar uma cena oficial de pedido de casamento no ON e aguardar a resposta da pessoa pedida em casamento.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">💒 Cerimônia</code></p>
+
+                <p>- <em>Casamentos devem acontecer oficialmente dentro da vila em uma cerimônia realizada em cenas RP.</em></p>
+                <p>- <em>O casal deverá escolher 2 padrinhos do noivo e 2 madrinhas da noiva.</em></p>
+                <p>- <em>Cada padrinho/madrinha deverá obrigatoriamente presentear o casal com no mínimo 1 BI de Ryos.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🏦 Conta Bancária</code></p>
+
+                <p>- <em>Após o casamento, o casal deverá decidir entre compartilhar a mesma conta bancária ou permanecer com contas separadas.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">⚖️ Divórcio</code></p>
+
+                <p>- <em>Para efetuar um divórcio, o casal deverá comparecer ao Tribunal da vila e solicitar um Juiz para resolver o caso oficialmente.</em></p>
+
+                <p><strong>⚠️ Em caso de divórcio, a vila confiscará 90% de todos os bens do casal.</strong></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">📌 Regras Extras</code></p>
+
+                <p>- <em>Casamentos falsos apenas por benefício serão considerados anti-RP.</em></p>
+                <p>- <em>O Feudal e os líderes das vilas possuem autoridade para cancelar casamentos suspeitos.</em></p>
+                <p>- <em>Filhos criados fora das regras serão anulados do sistema.</em></p>
+                <p>- <em>Casamentos podem gerar eventos políticos, guerras, alianças e conflitos entre clãs.</em></p>
+
+                <blockquote class="border-l-4 border-base-content/20 pl-4 my-2 italic">"Um laço entre Shinobis pode mudar o destino de uma nação."</blockquote>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

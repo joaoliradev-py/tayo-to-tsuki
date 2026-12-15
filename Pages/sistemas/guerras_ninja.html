@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grande Guerra Ninja - Okami no Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/guerra_ninja.webp)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="flex flex-col bg-base-100 rounded-xl p-6 md:p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90 gap-6">
+            <h1 class="text-3xl font-black text-center mb-1 uppercase tracking-tighter">⚔️ Grande Guerra Ninja</h1>
+            <p class="text-center font-mono opacity-60 mb-4">```Sobrevivência, Estratégia &amp; Domínio```</p>
+
+            <div class="flex flex-col gap-6 text-left">
+
+                <!-- Sistema de Guerra -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">📜 Sistema de Guerra</h2>
+                    <hr>
+                    <p class="italic text-base-content/80">Quando duas ou mais vilas entram em guerra, o mundo Shinobi muda completamente. Recursos se tornam escassos, mortes aumentam, rotas comerciais são destruídas e até mesmo os maiores ninjas começam a sofrer com o desgaste da batalha.</p>
+                    <p>- Durante guerras, o RPG passa a seguir um sistema especial focado em <strong>sobrevivência, estratégia militar e imersão RP</strong>.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Quem Pode Declarar Guerra -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">👑 Quem Pode Declarar Guerra</h2>
+                    <hr>
+                    <p>- Apenas figuras de grande influência podem iniciar guerras:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Kages</li>
+                        <li>Feudais</li>
+                        <li>Líderes Anbu</li>
+                        <li>Portadores de títulos especiais</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Declaração de Guerra -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">📢 Declaração de Guerra</h2>
+                    <hr>
+                    <p>- Para iniciar oficialmente uma guerra, o responsável deverá enviar no quadro global usando o comando:</p>
+
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg px-4 py-3 font-mono text-sm w-fit shadow-sm"><code>/Guerra</code></pre>
+
+                    <p class="italic text-center bg-base-200 rounded-lg p-3 font-semibold">“Eu, Shodai Hokage de Konohagakure, declaro guerra contra Kirigakure.”</p>
+
+                    <p>- <strong>Após a declaração:</strong></p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>A vila ameaçada terá <strong>30 minutos</strong> para tentar um acordo diplomático.</li>
+                        <li>Caso não exista acordo, a guerra será oficialmente iniciada.</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Estado de Guerra -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🌍 Estado de Guerra</h2>
+                    <hr>
+                    <p>- Enquanto a guerra estiver ativa:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>O mundo entra em estado militar</li>
+                        <li>Vilas poderão fechar portões</li>
+                        <li>Rotas comerciais podem ser bloqueadas</li>
+                        <li>Mercadores podem desaparecer</li>
+                        <li>Missões comuns são suspensas</li>
+                        <li>Exames Chunin/Jounin ficam proibidos</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Sistema de Fome -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🍖 Sistema de Fome</h2>
+                    <hr>
+                    <p>- Durante guerras, cada Shinobi possui um medidor de fome. A fome aumenta conforme:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Participa de batalhas</li>
+                        <li>Usa muito chakra</li>
+                        <li>Passa muito tempo em combate</li>
+                        <li>Fica dias em patrulha</li>
+                    </ul>
+                    <p>- Cada luta reduz parte da energia física do ninja. Para recuperar energia será necessário:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Comer alimentos</li>
+                        <li>Descansar em acampamentos</li>
+                        <li>Ir até estabelecimentos</li>
+                        <li>Receber suprimentos da vila</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Penalidade da Fome -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">☠️ Penalidade da Fome</h2>
+                    <hr>
+                    <p>- Lutar faminto causa:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>-1 Rank em velocidade</li>
+                        <li>Gasto duplicado de chakra</li>
+                        <li>Redução de resistência</li>
+                        <li>Maior desgaste físico</li>
+                        <li>Dificuldade em manter modos ativos</li>
+                    </ul>
+                    <p>- Shinobis extremamente famintos poderão até desmaiar durante missões longas.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Recursos e Suprimentos -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">📦 Recursos e Suprimentos</h2>
+                    <hr>
+                    <p>- Recursos se tornam limitados durante guerras. Cada vila terá:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Estoque militar de alimentos</li>
+                        <li>Estoque medicinal</li>
+                        <li>Armas militares</li>
+                        <li>Recursos de emergência</li>
+                    </ul>
+                    <p>- As refeições militares serão divididas em: <strong>Café da manhã</strong>, <strong>Almoço</strong> e <strong>Janta</strong>. Cada Shinobi poderá retirar apenas sua quantidade permitida.</p>
+                    <p>- Quando os recursos acabarem:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Os ninjas precisarão procurar suprimentos nos caminhos</li>
+                        <li>Atacar comboios inimigos</li>
+                        <li>Invadir depósitos militares</li>
+                        <li>Negociar com comerciantes</li>
+                        <li>Sobreviver através do RP</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Sistema de Cansaço -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">😮‍💨 Sistema de Cansaço</h2>
+                    <hr>
+                    <p>- Cada player poderá participar de apenas <strong>2 batalhas por dia</strong> durante guerras.</p>
+                    <p>- Após isso, o personagem ficará exausto, será retirado do combate e precisará descansar em RP — forçando estratégia militar, rotação de tropas e administração dos ninjas mais fortes.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Acampamentos Militares -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🏕️ Acampamentos Militares</h2>
+                    <hr>
+                    <p>- Durante guerras, vilas poderão criar bases avançadas, hospitais militares, postos de vigia, centros médicos e acampamentos temporários para:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Recuperar feridos</li>
+                        <li>Armazenar recursos</li>
+                        <li>Descansar tropas</li>
+                        <li>Planejar invasões</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Domínio de Territórios -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🛡️ Domínio de Territórios</h2>
+                    <hr>
+                    <p>- Nenhuma vila poderá avançar diretamente até a vila inimiga; será necessário conquistar os caminhos primeiro.</p>
+                    <p>- <strong>Exemplo:</strong> Para invadir Konohagakure, o inimigo primeiro deve dominar a Floresta Sombria e demais rotas ligadas à vila.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Sistema de Dominação -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⚔️ Sistema de Dominação</h2>
+                    <hr>
+                    <p>- Para dominar um território, todos os membros inimigos presentes no caminho devem ser derrotados ou expulsos. Após isso, utilize o comando:</p>
+
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg px-4 py-3 font-mono text-sm w-fit shadow-sm"><code>/Dominar</code></pre>
+
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>A vila inimiga terá <strong>15 minutos</strong> para enviar reforços e impedir a dominação.</li>
+                        <li>Caso falhem, o território será oficialmente conquistado.</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Consequências & Encerramento -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🔥 Consequências da Guerra</h2>
+                    <hr>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Destruição de vilas e mortes permanentes</li>
+                        <li>Escassez de recursos e crises políticas</li>
+                        <li>Rebeliões internas, traições e golpes militares</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🕊️ Como Encerrar uma Guerra</h2>
+                    <hr>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Tratado de paz</li>
+                        <li>Rendição oficial</li>
+                        <li>Acordo diplomático</li>
+                        <li>Execução do Feudal inimigo</li>
+                        <li>Destruição total da vila adversária</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Horário Oficial -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⏰ Horário Oficial de Guerra</h2>
+                    <hr>
+                    <p>- Guerras ON acontecem apenas entre <strong>08:00 até 00:00hrs</strong>.</p>
+                    <p>- Fora desse horário, invasões e batalhas ficam proibidas.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Heróis da Guerra -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🏆 Heróis da Guerra</h2>
+                    <hr>
+                    <p>- Os maiores destaques da guerra poderão receber:</p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Promoção de patente</li>
+                        <li>Dojutsu ou sangue especial de escolha</li>
+                        <li>10 Bilhões de Ryos</li>
+                        <li>Títulos lendários (ex: <em>Deus da Guerra, Pai da Humanidade, Carniceiro Shinobi, Fantasma do Campo de Batalha, Herói da Folha, Rei do Massacre</em>)</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Regras Extras -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">📌 Regras Extras</h2>
+                    <hr>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Guerras sem motivo RP poderão ser anuladas</li>
+                        <li>Toda guerra deve possuir desenvolvimento narrativo</li>
+                        <li>Organizações criminosas podem interferir no conflito</li>
+                        <li>Espionagem e sabotagem são permitidas em RP</li>
+                        <li>Desertores podem trocar de lado durante a guerra</li>
+                    </ul>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Complemento Feudal -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">👑 Complemento — Sistema Feudal de Guerra</h2>
+                    <hr>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Durante guerras o Feudal não poderá sair da vila.</li>
+                        <li>O Feudal só poderá ser executado caso todos os territórios e caminhos da vila sejam conquistados, restando apenas a vila principal.</li>
+                        <li>Caso a vila seja derrotada, o Feudal poderá ser executado, preso, exilado ou forçado a assinar rendição.</li>
+                        <li>A vila derrotada se tornará uma província da vila vencedora durante <strong>3 meses</strong>.</li>
+                    </ul>
+                    <p>- <strong>Durante esse período a vila dominada:</strong></p>
+                    <ul class="list-disc ml-6 space-y-1">
+                        <li>Ficará sujeita às ordens da vencedora</li>
+                        <li>Poderá pagar impostos, ter recursos confiscados e sofrer ocupação militar</li>
+                        <li>Rebeliões só poderão acontecer após os 3 meses de dominação (caso falhe, líderes rebeldes poderão ser executados e a punição da vila aumentará).</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

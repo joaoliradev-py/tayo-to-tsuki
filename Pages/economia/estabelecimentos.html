@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estabelecimentos - Okami no Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    
+    <main class="p-4 md:p-8 bg-[url(Assets/images/ichiraku_lamen.webp)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">ESTABELECIMENTOS</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Gestão de Negócios e Renda```</p>
+
+            <div class="space-y-4">
+                <p>Os <strong>Estabelecimentos</strong> são fontes de renda e entretenimento. Cada vila gerencia seus próprios locais, cujos ganhos alimentam o saldo da vila.</p>
+                <p><strong>Para abrir:</strong> Planejamento aprovado pelo Kage contendo Nome, Dono/Sócios (máx 3), Tipo, Funcionamento e Horários. Custo de abertura: 1b.</p>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest">REGRAS DE OPERAÇÃO</p>
+                <p>• Manutenção e limpeza devem ser realizadas frequentemente (Sistema ON).</p>
+                <p>• Pagamentos semanais são obrigatórios; falhas resultam em fechamento.</p>
+                <p>• Ganhos e saldos ficam registrados no banco da vila.</p>
+                <p>• <strong>Global:</strong> +1b para abrir próximo a outra vila (requer aliança).</p>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest">SISTEMA DE ESTRELAS</p>
+                <p>Define a qualidade e limites do local. Inicia com 1 estrela.</p>
+                <div class="space-y-3 text-sm">
+                    <p><strong>1 Estrela:</strong> Semanal 300kk | Lucro máx 3b | Saldo máx 50b.</p>
+                    <p><strong>2 Estrelas:</strong> Semanal 350kk | Lucro máx 5b | Saldo máx 120b.</p>
+                    <p><strong>3 Estrelas:</strong> Semanal 400kk | Lucro máx 10b | Saldo máx 200b.</p>
+                    <p><strong>4 Estrelas:</strong> Semanal 450kk | Lucro máx 20b | Saldo máx 300b.</p>
+                    <p><strong>5 Estrelas:</strong> Semanal 500kk | Lucro máx 30b | Saldo máx 500b.</p>
+                </div>
+            </div>
+
+            <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+            <div class="space-y-4">
+                <p class="text-xl font-bold uppercase tracking-widest">AVALIAÇÕES</p>
+                <p>Ao final de cada atendimento, o cliente deve avaliar (1 a 5 estrelas). Resultados negativos constantes levam ao fechamento para recuperação.</p>
+                <p class="text-sm italic">Obs: Locais podem ser alvos de bandidos; cuide da segurança.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

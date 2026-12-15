@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jornal Shinobi Global - Okami no Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/pergaminho_ninja.webp)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">JORNAL SHINOBI GLOBAL</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```A Voz do Mundo Ninja```</p>
+
+            <div class="space-y-4 text-left">
+                <p>- <em>O Jornal Shinobi Global mantém o mundo ninja atualizado sobre os principais acontecimentos do RPG, aumentando a imersão política e militar.</em></p>
+
+                <blockquote class="border-l-4 border-base-content/20 pl-4 my-2">Uma vez por semana jornais serão entregues em todas as vilas.</blockquote>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">📰 O Jornal Poderá Relatar</code></p>
+
+                <p>- <em>Guerras, Alianças, Mortes importantes, Criminosos procurados, Atualizações do Bingo Book, Eventos globais, Exames Shinobi, Queda de líderes e Casamentos políticos.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🌍 Impacto no RP</code></p>
+
+                <p>- <em>As notícias passam a existir oficialmente no universo RP.</em></p>
+                <p>- <em>Isso permite reações das vilas, fama para jogadores, decisões políticas e influência em guerras e alianças.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">👁️ Informações Secretas</code></p>
+
+                <p>- <em>Algumas notícias poderão ser censuradas.</em></p>
+                <p>- <em>Informações militares podem ser ocultadas.</em></p>
+                <p>- <em>Rumores falsos poderão circular pelo mundo ninja.</em></p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

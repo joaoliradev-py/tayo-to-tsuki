@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Execução - Okami no Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/execucao.jpg)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="flex flex-col bg-base-100 rounded-xl p-6 md:p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90 gap-6">
+            <h1 class="text-3xl font-black text-center mb-1 uppercase tracking-tighter">⚔️ Sistema de Execução</h1>
+            <p class="text-center font-mono opacity-60 mb-4">```Execuções e Duelos Oficiais```</p>
+
+            <div class="flex flex-col gap-6 text-left">
+
+                <!-- Visão Geral -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">📜 Sobre Execuções e Duelos</h2>
+                    <hr>
+                    <p>- <strong>Execução</strong> é um comando onde você tem como objetivo eliminar outro player. Esse comando inicia uma luta oficial, onde não há erros tolerados, apenas karmas e punições mais severas.</p>
+                    <p>- <strong>Desafios Oficiais (Duelos)</strong> são uma modalidade de luta usada na arena, onde o desafiante pode definir regras específicas ou lutar valendo algo em específico. Nesse tipo de luta, o karma é aplicado.</p>
+                    <p>- Pessoas derrotadas em execuções, caso não exista corpo para ser salvo através do sistema médico, são enviadas diretamente para a Academia. Caso ainda haja um corpo recuperável, os ninjas aliados terão <strong>24 horas</strong> para recuperar o corpo e levá-lo até um ninja médico, onde será iniciado o tratamento para a recuperação do ferido.</p>
+                    <p>- Nukkenins e pessoas que possuem título zeram instantaneamente ao executar alguém.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Regras -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">📌 Regras de Execuções e Duelos</h2>
+                    <hr>
+                    <p>- A luta pode se encerrar com um acordo/paz, porém o desafiado recebe derrota. (Caso não seja valendo algo, não perde nada, mas no ON isso mancha sua reputação caso seja visto.)</p>
+                    <p>- <strong>Ao acumular 3 karmas, o jogador é derrotado automaticamente.</strong></p>
+                    <p>- Ir no PV do juiz gera karma (o juiz pode deixar claro se permite ou não).</p>
+                    <p>- Fogo amigo sempre estará ligado nos executes.</p>
+                    <p>- <strong>Ambos os lados da execução podem pausar no máximo 3 vezes</strong>; cada pausa tem no máximo <strong>15 minutos</strong> e, após isso, a luta segue.</p>
+                    <p>- Se ficar off nos primeiros 5 minutos de combo, perde a vez.</p>
+                    <p>- <strong>Os karmas variam de acordo com a situação</strong>, sempre seguindo a lógica do erro cometido (karmas fora da realidade resultam em zeramento de ryos e atributos por parte do juiz; em casos extremos, Academia). <em>Ex: "Os Deuses se irritaram e a cada um turno um Kirin cai em pitoco".</em></p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Horários e Imunidades -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⏰ Horários e Imunidades</h2>
+                    <hr>
+                    <p>- <strong>Só é possível executar de 08:00 às 22:00</strong> em dias de semana.</p>
+                    <p>- De sexta para sábado e sábado para domingo, além de feriados, o execute é liberado até as <strong>20:00</strong> (sexta até domingo vai até 20h, porém domingo vai até <strong>23:00</strong>).</p>
+                    <p>- Feriados: válido do dia anterior ao feriado até <strong>20:00</strong> do próprio dia.</p>
+                    <p>- <strong>Você precisa localizar ou ver o alvo</strong>, e o jogador deve ter estado online nos últimos <strong>10 minutos</strong>.</p>
+                    <p>- <strong>⚠️ IMPORTANTE:</strong> Jogadores que estiverem offline há mais de 10 minutos em todos os domínios do RPG (grupos) não podem ser alvo de execução. Caso esteja offline especificamente no RPG, o jogador fica imune.</p>
+                    <p>- Também ficam imunes jogadores que possam comprovar que estão ocupados (ex: trabalho, hospital, dirigindo, entre outros).</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Comandos -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⌨️ Comandos</h2>
+                    <hr>
+
+                    <p class="font-bold">⚔️ Comando de Execução:</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>/Executar @Fulano
+5 minutos p/Defesa
+15 minutos se estiver em vilas ou esconderijos
+20 minutos em caso de guerra
+@Adms</code></pre>
+
+                    <p class="font-bold mt-2">🛡️ Defesa:</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>Atk: 20.000.000
+/Me defendo</code></pre>
+
+                    <p class="font-bold mt-2">🛡️ Defender outro jogador:</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>Atk: 20.000.000
+/Defendo @fulano</code></pre>
+
+                    <p class="font-bold mt-2">🗡️ Ataque:</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>Atk: 20.000.000
+/Ataco</code></pre>
+
+                    <p>- <strong>Sempre marcando o comando de execução.</strong></p>
+                    <p>- <strong>Erros de apresentação geram morte instantânea.</strong></p>
+                    <p>- <strong>Apresentações apagadas geram karma.</strong></p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

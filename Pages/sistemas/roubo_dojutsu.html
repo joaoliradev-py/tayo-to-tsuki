@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
+            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
+            : '/';
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roubo de Dojutsu - Okami no Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+    <main class="p-4 md:p-8 bg-[url(Assets/images/roubo_dojutsu.webp)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg flex flex-col gap-8 text-base-content/90">
+            <!-- Título principal -->
+            <div class="text-center">
+                <h1 class="text-3xl font-black text-primary uppercase tracking-tighter">Roubo de Doujutsus</h1>
+                <p class="text-base-content/60 font-medium">Sistemas de Conquista e Implante</p>
+            </div>
+            
+            <div class="divider"></div>
+
+            <section>
+                <h3 class="text-lg font-bold text-blue-500 mb-2">📌 SOBRE O SISTEMA</h3>
+                <p class="text-sm leading-relaxed opacity-80">
+                    Este sistema tem como objetivo ampliar as formas de progressão de <a href="Pages/evento_presentes/vela_presente_cinza.html">poder</a>, adaptando um método visto no anime: o roubo de dōjutsus. Um jogador pode desafiar outro para conquistar o dōjutsu que ele possui, possibilitando o implante nos próprios olhos (ex: Kakashi e o Sharingan de Obito).
+                </p>
+            </section>
+
+            <div class="divider"></div>
+
+            <section>
+                <h3 class="text-lg font-bold text-error mb-4">⚠️ REGRAS</h3>
+                <div class="space-y-4 text-sm">
+                    <div class="p-4 bg-error/5 border-l-4 border-error rounded-r-lg">
+                        <p><strong>Recusa de Luta:</strong> Caso o desafiado recuse, deverá pagar 400kk ao desafiante.</p>
+                        <ul class="list-disc list-inside text-xs mt-2 opacity-70">
+                            <li>Não é permitido farm: desafios repetidos à mesma pessoa resultarão em punições.</li>
+                            <li>Motivos plausíveis apresentados ao juiz anulam a cobrança.</li>
+                        </ul>
+                    </div>
+                    
+                    <ul class="space-y-2 opacity-90">
+                        <li>• <strong>Penalidade de Derrota:</strong> Se o desafiante perder, será zerado em Ryos e Atributos.</li>
+                        <li>• <strong>Desistência:</strong> Caso o desafiante desista durante a luta, recebe a mesma penalidade de derrota.</li>
+                        <li>• <strong>Regra do Desafiado:</strong> Após aceitar, não pode desistir. Quebrar esta regra resulta em multa de 2 Bilhões. Desafiado não toma erros ou karmas.</li>
+                        <li>• <strong>Erros do Juiz:</strong> A luta será anulada. Caso já tenha sido finalizada há muito tempo, o juiz receberá multa de 14 Bilhões.</li>
+                        <li>• <strong>Recompra:</strong> Caso o desafiado perca o dōjutsu, só poderá recomprá-lo após 3 dias.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <section>
+                <h3 class="text-lg font-bold text-blue-500 mb-4">🏥 IMPLANTE DE DŌJUTSU</h3>
+                <p class="text-sm mb-6">Para realizar o implante, é necessário pagar uma certa quantia (Presente na tabela de preços) O procedimento deve ser supervisionado pelo Feudal Regional no hospital.</p>
+                
+                <div class="bg-base-200 p-6 rounded-xl">
+                    <h4 class="font-bold text-xs uppercase opacity-60 mb-4 text-center tracking-widest">Chances de Sucesso</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-sm text-center">
+                        <div class="bg-base-100 p-2 rounded-lg border border-success/30 flex flex-col h-full">
+                            <p class="opacity-60 text-[9px] md:text-[10px] tracking-tight leading-tight uppercase">Sharingan / MS / MSE / Ketsuryūgan</p>
+                            <p class="font-bold text-success text-sm md:text-base mt-auto pt-2">50%</p>
+                        </div>
+                        <div class="bg-base-100 p-2 rounded-lg border border-success/30 flex flex-col h-full">
+                            <p class="opacity-60 text-[9px] md:text-[10px] tracking-tight leading-tight uppercase">Jōgan / Byakugan</p>
+                            <p class="font-bold text-violet-400 text-sm md:text-base mt-auto pt-2">40%</p>
+                        </div>
+                        <div class="bg-base-100 p-2 rounded-lg border border-warning/30 flex flex-col h-full">
+                            <p class="opacity-60 text-[9px] md:text-[10px] tracking-tight leading-tight uppercase">Rinnegan / R. Supremo</p>
+                            <p class="font-bold text-warning text-sm md:text-base mt-auto pt-2">25%</p>
+                        </div>
+                        <div class="bg-base-100 p-2 rounded-lg border border-warning/30 flex flex-col h-full">
+                            <p class="opacity-60 text-[9px] md:text-[10px] tracking-tight leading-tight uppercase">Tenseigan</p>
+                            <p class="font-bold text-warning text-sm md:text-base mt-auto pt-2">25%</p>
+                        </div>
+                        <div class="bg-base-100 p-2 rounded-lg border border-error/30 flex flex-col h-full">
+                            <p class="opacity-60 text-[9px] md:text-[10px] tracking-tight leading-tight uppercase">Doujutsus Especiais</p>
+                            <p class="font-bold text-error text-sm md:text-base mt-auto pt-2">15%</p>
+                        </div>
+                        <div class="bg-base-100 p-2 rounded-lg border border-error/30 flex flex-col h-full">
+                            <p class="opacity-60 text-[9px] md:text-[10px] tracking-tight leading-tight uppercase">RinneSharingan</p>
+                            <p class="font-bold text-error text-sm md:text-base mt-auto pt-2">10%</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-primary/5 border-l-4 border-primary p-5 rounded-r-xl space-y-3">
+                <h3 class="text-lg font-bold text-primary flex items-center gap-2">🧬 IMPLANTES NO CORPO</h3>
+                <p class="text-sm">Ao obter alguma forma de regeneração passiva, o player pode implantar dōjutsus no corpo.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                    <div class="text-xs space-y-2">
+                        <p><strong>📍 Limites:</strong> 10 dōjutsus por braço e 5 no corpo.</p>
+                        <p><strong>⚔️ Combate:</strong> Fornecem apenas 1 uso de uma habilidade por luta (se fecham no final do turno após o uso de uma habilidade, sendo desativado).</p>
+                        <p><strong>✨ Assimilação:</strong> Assimilações completas do dono original fornecem +1 uso.</p>
+                    </div>
+                    <div class="text-xs space-y-2">
+                        <p><strong>🎯 Sucesso:</strong> 20% de chance ao implantar no corpo.</p>
+                        <p><strong>📉 Custos:</strong> O gastos dos Dojutsus e suas habilidades são multiplicados por 3.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="alert alert-error bg-error/10 border-error/20 text-error shadow-sm rounded-xl">
+                    <div>
+                        <h3 class="font-bold text-sm">🚫 FALHA NO IMPLANTE</h3>
+                        <div class="text-[10px] leading-tight space-y-1 mt-1">
+                            <p>• O PP ficará cego de um olho (ou total se falhar 2x).</p>
+                            <p>• Imune a Genjutsu Visual e Jutsu Sexy.</p>
+                            <p>• Só poderá atacar e defender com sensorial ativo.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="alert bg-base-200 border-base-300 shadow-sm rounded-xl">
+                    <div>
+                        <h3 class="font-bold text-sm">🔄 TROCA DE PP</h3>
+                        <div class="text-[10px] leading-tight mt-1">
+                            Trocar de PP reseta o status dos olhos. Se Tobirama estava cego e troca para Hashirama, os olhos ficam normais. Ao voltar para Tobirama, a cegueira retorna.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <section>
+                <h3 class="text-lg font-bold text-blue-500 mb-6 uppercase flex items-center gap-2">⏳ USO DE CHAKRA DŌJUTSU</h3>
+                <p class="text-[10px] mb-4 opacity-60 italic text-center">O dōjutsu só poderá ser usado 3 dias após o implante bem-sucedido.</p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                    <!-- Byakugan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-base-300">
+                        <h4 class="font-bold text-xs uppercase mb-2">Byakugan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">250k</span></div>
+                            <div class="flex justify-between"><span>Turno:</span> <span class="font-bold">200k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Sharingan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-base-300">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-red-400">Sharingan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">200k</span></div>
+                            <div class="flex justify-between"><span>Turno:</span> <span class="font-bold">250k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- M. Sharingan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-error/30">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-error">M. Sharingan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">300k</span></div>
+                            <div class="flex justify-between"><span>Turno:</span> <span class="font-bold">400k</span></div>
+                            <div class="flex justify-between"><span>HP Turno:</span> <span class="font-bold text-error">400k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- MSE -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-error/50">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-error font-black">M. S. Eterno</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">300k</span></div>
+                            <div class="flex justify-between"><span>Turno:</span> <span class="font-bold">400k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Jogan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-info/30">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-info">Jōgan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">400k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Rinnegan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-secondary/30">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-secondary">Rinnegan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">400k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Tenseigan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-emerald-500/30">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-emerald-400">Tenseigan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">450k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Ketsuryugan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-red-900/30">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-red-900">Ketsuryūgan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">250k</span></div>
+                            <div class="flex justify-between"><span>Turno:</span> <span class="font-bold">500k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- Rinnegan Supremo -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-purple-500/30">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-purple-400">R. Supremo</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">200k</span></div>
+                            <div class="flex justify-between"><span>Turno:</span> <span class="font-bold">400k</span></div>
+                        </div>
+                    </div>
+
+                    <!-- RinneSharingan -->
+                    <div class="bg-base-200 p-3 rounded-lg border border-red-600/50">
+                        <h4 class="font-bold text-xs uppercase mb-2 text-red-600 font-black">RinneSharingan</h4>
+                        <div class="text-[10px] space-y-1">
+                            <div class="flex justify-between"><span>Ativar:</span> <span class="font-bold">400k</span></div>
+                            <div class="flex justify-between"><span>Turno:</span> <span class="font-bold">900k</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <section>
+                <h3 class="text-lg font-bold text-success mb-4 uppercase flex items-center gap-2">💰 TABELA DE PREÇOS</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-base-200 p-4 rounded-xl text-center border border-base-300">
+                        <p class="text-[10px] opacity-60 font-bold uppercase">Implantes</p>
+                        <p class="text-lg font-black text-success">3 Bi</p>
+                    </div>
+                    <div class="bg-base-200 p-4 rounded-xl text-center border border-base-300">
+                        <p class="text-[10px] opacity-60 font-bold uppercase">Fusões</p>
+                        <p class="text-lg font-black text-success">7 Bi</p>
+                    </div>
+                    <div class="bg-base-200 p-4 rounded-xl text-center border border-base-300">
+                        <p class="text-[10px] opacity-60 font-bold uppercase">Dōjutsus no Corpo</p>
+                        <p class="text-lg font-black text-success">3 Bi</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <section class="bg-base-200 p-6 rounded-xl">
+                <h3 class="text-lg font-bold text-primary mb-6 uppercase flex items-center gap-2">⚙️ SERVIÇOS ADICIONAIS</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Olhos Artificiais -->
+                    <div class="bg-base-100 p-5 rounded-lg border border-base-300 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm uppercase mb-2 flex items-center gap-1">👁️ Olhos Artificiais</h4>
+                            <ul class="text-xs space-y-1 opacity-80">
+                                <li>➤ Permite recuperar a visão de olhos cegos.</li>
+                                <li>➤ Não concede dōjutsus.</li>
+                                <li>➤ Não permite novo implante no mesmo olho.</li>
+                            </ul>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-base-200 flex justify-between items-center">
+                            <span class="text-[10px] opacity-50 uppercase font-bold">Custo:</span>
+                            <span class="text-success font-black text-sm">4 Bilhões</span>
+                        </div>
+                    </div>
+
+                    <!-- Recuperação de Olhos -->
+                    <div class="bg-base-100 p-5 rounded-lg border border-base-300 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm uppercase mb-2 flex items-center gap-1">👁️ Recuperação de Olhos</h4>
+                            <ul class="text-xs space-y-1 opacity-80">
+                                <li>➤ Permite recuperar a visão de olhos cegos através do reimplante de um novo olho.</li>
+                                <li>➤ Não recupera dojutsus</li>
+                                <li>➤ Permite novo implante no mesmo olho.</li>
+                            </ul>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-base-200 flex justify-between items-center">
+                            <span class="text-[10px] opacity-50 uppercase font-bold">Custo:</span>
+                            <span class="text-success font-black text-sm">10 Bilhões</span>
+                        </div>
+                    </div>
+
+                    <!-- Adaptação de Olhos -->
+                    <div class="bg-base-100 p-5 rounded-lg border border-base-300 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm uppercase mb-2 flex items-center gap-1">⚙️ Adaptação de Olhos</h4>
+                            <ul class="text-xs space-y-1 opacity-80">
+                                <li>➤ Reduz o tempo de repouso de 3 dias para 24 horas.</li>
+                                <li>➤ Só pode ser feita após implante bem-sucedido.</li>
+                                <li>➤ Não melhora o dōjutsu, apenas adapta o uso.</li>
+                            </ul>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-base-200 flex justify-between items-center">
+                            <span class="text-[10px] opacity-50 uppercase font-bold">Custo:</span>
+                            <span class="text-success font-black text-sm">6 Bilhões</span>
+                        </div>
+                    </div>
+
+                    <!-- Fusão de Dojutsus -->
+                    <div class="bg-base-100 p-5 rounded-lg border border-base-300 flex flex-col justify-between">
+                        <div>
+                            <h4 class="font-bold text-sm uppercase mb-2 flex items-center gap-1">🔀 Fusão de Dōjutsus</h4>
+                            <ul class="text-xs space-y-1 opacity-80 mb-3">
+                                <li>➤ Permite possuir dois dōjutsus em um único olho, similar à habilidade de Urashiki.</li>
+                                <li>➤ Implanta a habilidade de um dōjutsu roubado em um já existente.</li>
+                            </ul>
+                            <div class="bg-base-200 p-2.5 rounded text-[10px] space-y-1 font-medium font-mono">
+                                <p class="font-bold opacity-60 uppercase text-[9px]">Alterações de legenda:</p>
+                                <p>• No dōjutsu original: {+200k de CK permite trocar de dōjutsu instantaneamente durante a luta}</p>
+                                <p>• No dōjutsu fusionado: {+400k de CK permite retornar ao dōjutsu original}</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 pt-3 border-t border-base-200 flex justify-between items-center">
+                            <span class="text-[10px] opacity-50 uppercase font-bold">Custo:</span>
+                            <span class="text-success font-black text-sm">7 Bilhões</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
