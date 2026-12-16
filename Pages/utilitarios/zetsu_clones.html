@@ -2,14 +2,16 @@
 <html lang="pt-br">
 <head>
     <script>
-        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
-            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
-            : '/';
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
         document.write(`<base href="${basePath}">`);
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zetsu e Clones - Okami no Tsuki</title>
+    <title>Zetsu e Clones - Tayo to Tsuki</title>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />

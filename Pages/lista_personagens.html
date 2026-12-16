@@ -4,12 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lista de Personagens Gennin - Okami no Tsuki</title>
+    <title>Lista de Personagens Gennin - Tayo to Tsuki</title>
     <link rel="preload" as="image" href="Assets/images/lista_personagens_gen.jpg">
     <script>
-        const basePath = window.location.pathname.includes('/okami-no-tsuki/')
-            ? window.location.pathname.split('/okami-no-tsuki/')[0] + '/okami-no-tsuki/'
-            : '/';
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
         document.write(`<base href="${basePath}">`);
     </script>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
@@ -24,7 +26,7 @@
         <nav class="navbar bg-slate-950/90 backdrop-blur-md text-white shadow-lg fixed top-0 left-0 right-0 z-50">
             <div class="flex-1">
                 <a href="index.html" class="px-3 text-xl font-extrabold tracking-wide text-white hover:text-orange-400 transition-colors flex items-center gap-2">
-                    🐺 Okami no Tsuki 🌙
+                    Tayo to Tsuki 🌙
                 </a>
             </div>
 
