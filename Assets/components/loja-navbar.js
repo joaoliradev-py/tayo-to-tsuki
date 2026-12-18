@@ -33,7 +33,6 @@
                             <ul class="bg-white text-black border border-orange-200 rounded-t-none p-2 w-64 shadow-xl">
                                 <li><a href="Pages/utilitarios/zetsu_clones.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Zetsus e Clones</a></li>
                                 <li><a href="Pages/utilitarios/teletransporte_marcas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Teletransporte e Marcas</a></li>
-                                <li><a href="Pages/utilitarios/ocultacoes.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Ocultação de Técnicas</a></li>
                                 <li><a href="Pages/utilitarios/evasao_e_contraataque.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Evasão e Contra-Ataque</a></li>
                             </ul>
                         </details>
@@ -77,9 +76,7 @@
                         <details>
                             <summary class="hover:bg-orange-500/20 hover:text-orange-300 rounded-lg">Chakra</summary>
                             <ul class="bg-white text-black border border-orange-200 rounded-t-none p-2 w-52 shadow-xl">
-                                <li><a href="Pages/chakra/manipulacao_chakra.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Manipulação de Chakra</a></li>
                                 <li><a href="Pages/chakra/aprendizado_jutsu.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Aprendizado de Jutsu</a></li>
-                                <li><a href="Pages/chakra/criacao_jutsu.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Criação de Jutsu</a></li>
                             </ul>
                         </details>
                     </li>
@@ -98,14 +95,11 @@
                                 <li><a href="Pages/sistemas/bingo_book.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Bingo Book</a></li>
                                 <li><a href="Pages/sistemas/susanoo.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Evolução Susanoo</a></li>
                                 <li><a href="Pages/sistemas/execucao.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Execução</a></li>
-                                <li><a href="Pages/sistemas/guerras_ninja.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Guerra Ninja</a></li>
-                                <li><a href="Pages/sistemas/jornal_shinobi.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Jornal Shinobi Global</a></li>
                                 <li><a href="Pages/sistemas/locomocao_caminhos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Locomoção &amp; Caminhos</a></li>
                                 <li><a href="Pages/sistemas/on_off.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">On/Off</a></li>
                                 <li><a href="Pages/sistemas/roubo_dojutsu.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Roubo de Dojutsu</a></li>
                                 <li><a href="Pages/sistemas/roubo_sangue.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Roubo de Sangue</a></li>
                                 <li><a href="Pages/sistemas/aliancas_entre_vilas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Alianças</a></li>
-                                <li><a href="Pages/sistemas/armadilhas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Armadilhas</a></li>
                                 <li><a href="Pages/sistemas/casamento.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Casamento</a></li>
                                 <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de UPs<br>(Cards e Ranks)</a></li>
                                 <li>
@@ -175,7 +169,6 @@
                         <ul>
                             <li><a href="Pages/utilitarios/zetsu_clones.html" class="hover:bg-orange-100 hover:text-orange-700">Zetsus e Clones</a></li>
                             <li><a href="Pages/utilitarios/teletransporte_marcas.html" class="hover:bg-orange-100 hover:text-orange-700">Teletransporte e Marcas</a></li>
-                            <li><a href="Pages/utilitarios/ocultacoes.html" class="hover:bg-orange-100 hover:text-orange-700">Ocultação de Técnicas</a></li>
                             <li><a href="Pages/utilitarios/evasao_e_contraataque.html" class="hover:bg-orange-100 hover:text-orange-700">Evasão e Contra-Ataque</a></li>
                         </ul>
                     </details>
@@ -219,9 +212,7 @@
                     <details>
                         <summary class="hover:bg-orange-100 hover:text-orange-700">Chakra</summary>
                         <ul>
-                            <li><a href="Pages/chakra/manipulacao_chakra.html" class="hover:bg-orange-100 hover:text-orange-700">Manipulação de Chakra</a></li>
                             <li><a href="Pages/chakra/aprendizado_jutsu.html" class="hover:bg-orange-100 hover:text-orange-700">Aprendizado de Jutsu</a></li>
-                            <li><a href="Pages/chakra/criacao_jutsu.html" class="hover:bg-orange-100 hover:text-orange-700">Criação de Jutsu</a></li>
                         </ul>
                     </details>
                 </li>
@@ -240,14 +231,11 @@
                             <li><a href="Pages/sistemas/bingo_book.html" class="hover:bg-orange-100 hover:text-orange-700">Bingo Book</a></li>
                             <li><a href="Pages/sistemas/susanoo.html" class="hover:bg-orange-100 hover:text-orange-700">Evolução Susanoo</a></li>
                             <li><a href="Pages/sistemas/execucao.html" class="hover:bg-orange-100 hover:text-orange-700">Execução</a></li>
-                            <li><a href="Pages/sistemas/guerras_ninja.html" class="hover:bg-orange-100 hover:text-orange-700">Guerra Ninja</a></li>
-                            <li><a href="Pages/sistemas/jornal_shinobi.html" class="hover:bg-orange-100 hover:text-orange-700">Jornal Shinobi Global</a></li>
                             <li><a href="Pages/sistemas/locomocao_caminhos.html" class="hover:bg-orange-100 hover:text-orange-700">Locomoção &amp; Caminhos</a></li>
                             <li><a href="Pages/sistemas/on_off.html" class="hover:bg-orange-100 hover:text-orange-700">On/Off</a></li>
                             <li><a href="Pages/sistemas/roubo_dojutsu.html" class="hover:bg-orange-100 hover:text-orange-700">Roubo de Dojutsu</a></li>
                             <li><a href="Pages/sistemas/roubo_sangue.html" class="hover:bg-orange-100 hover:text-orange-700">Roubo de Sangue</a></li>
                             <li><a href="Pages/sistemas/aliancas_entre_vilas.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Alianças</a></li>
-                            <li><a href="Pages/sistemas/armadilhas.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Armadilhas</a></li>
                             <li><a href="Pages/sistemas/casamento.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Casamento</a></li>
                             <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de UPs (Cards e Ranks)</a></li>
                             <li>
