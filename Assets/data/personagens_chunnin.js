@@ -182,7 +182,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Indra Otsutsuki",
     "img": "https://static.wikia.nocookie.net/naruto/images/7/7d/Indra_Infobox.png/revision/latest?cb=20200212173444&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/i/indra_chu.html"
   },
   {
     "name": "Ino Yamanaka",
