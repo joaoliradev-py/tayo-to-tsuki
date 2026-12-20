@@ -108,6 +108,7 @@
                                         <ul class="p-2 rounded-lg mt-1">
                                             <li><a href="Pages/sistemas/subsistemas/konohagakure.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Subsistema Konohagakure</a></li>
                                             <li><a href="Pages/sistemas/subsistemas/kirigakure.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Subsistema Kirigakure</a></li>
+                                            <li><a href="Pages/sistemas/subsistemas/hanagakure.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Subsistema Hanagakure</a></li>
                                         </ul>
                                     </details>
                                 </li>
@@ -135,6 +136,15 @@
                                             <li><a href="Pages/titulo/sannin_lendario/sannin_das_lesmas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sannin das Lesmas</a></li>
                                             <li><a href="Pages/titulo/sannin_lendario/sannin_dos_sapos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sannin dos Sapos</a></li>
                                             <li><a href="Pages/titulo/sannin_lendario/sannins_das_cobras.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sannin das Cobras</a></li>
+                                        </ul>
+                                    </details>
+                                </li>
+                                <li class="border-t border-slate-200 mt-2 pt-2">
+                                    <details>
+                                        <summary class="font-bold text-pink-500 hover:bg-orange-100 rounded-lg">Druidas</summary>
+                                        <ul class="p-2 rounded-lg mt-1">
+                                            <li><a href="Pages/titulo/druidas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema Geral</a></li>
+                                            <li><a href="Pages/titulo/druidas/loja_druidas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Loja de Druidas</a></li>
                                         </ul>
                                     </details>
                                 </li>
@@ -244,6 +254,7 @@
                                     <ul>
                                         <li><a href="Pages/sistemas/subsistemas/konohagakure.html" class="hover:bg-orange-100 hover:text-orange-700">Subsistema Konohagakure</a></li>
                                         <li><a href="Pages/sistemas/subsistemas/kirigakure.html" class="hover:bg-orange-100 hover:text-orange-700">Subsistema Kirigakure</a></li>
+                                        <li><a href="Pages/sistemas/subsistemas/hanagakure.html" class="hover:bg-orange-100 hover:text-orange-700">Subsistema Hanagakure</a></li>
                                     </ul>
                                 </details>
                             </li>
@@ -271,6 +282,15 @@
                                         <li><a href="Pages/titulo/sannin_lendario/sannin_das_lesmas.html" class="hover:bg-orange-100 hover:text-orange-700">Sannin das Lesmas</a></li>
                                         <li><a href="Pages/titulo/sannin_lendario/sannin_dos_sapos.html" class="hover:bg-orange-100 hover:text-orange-700">Sannin dos Sapos</a></li>
                                         <li><a href="Pages/titulo/sannin_lendario/sannins_das_cobras.html" class="hover:bg-orange-100 hover:text-orange-700">Sannin das Cobras</a></li>
+                                    </ul>
+                                </details>
+                            </li>
+                            <li>
+                                <details>
+                                    <summary class="font-bold text-pink-500">Druidas</summary>
+                                    <ul>
+                                        <li><a href="Pages/titulo/druidas.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema Geral</a></li>
+                                        <li><a href="Pages/titulo/druidas/loja_druidas.html" class="hover:bg-orange-100 hover:text-orange-700">Loja de Druidas</a></li>
                                     </ul>
                                 </details>
                             </li>

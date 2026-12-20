@@ -114,6 +114,7 @@
                                         <ul class="p-2 rounded-lg mt-1">
                                             <li><a href="Pages/sistemas/subsistemas/konohagakure.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Subsistema Konohagakure</a></li>
                                             <li><a href="Pages/sistemas/subsistemas/kirigakure.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Subsistema Kirigakure</a></li>
+                                            <li><a href="Pages/sistemas/subsistemas/hanagakure.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Subsistema Hanagakure</a></li>
                                         </ul>
                                     </details>
                                 </li>
@@ -141,6 +142,15 @@
                                             <li><a href="Pages/titulo/sannin_lendario/sannin_das_lesmas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sannin das Lesmas</a></li>
                                             <li><a href="Pages/titulo/sannin_lendario/sannin_dos_sapos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sannin dos Sapos</a></li>
                                             <li><a href="Pages/titulo/sannin_lendario/sannins_das_cobras.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sannin das Cobras</a></li>
+                                        </ul>
+                                    </details>
+                                </li>
+                                <li class="border-t border-slate-200 mt-2 pt-2">
+                                    <details>
+                                        <summary class="font-bold text-pink-500 hover:bg-orange-100 rounded-lg">Druidas</summary>
+                                        <ul class="p-2 rounded-lg mt-1">
+                                            <li><a href="Pages/titulo/druidas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema Geral</a></li>
+                                            <li><a href="Pages/titulo/druidas/loja_druidas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Loja de Druidas</a></li>
                                         </ul>
                                     </details>
                                 </li>
@@ -251,6 +261,7 @@
                                     <ul>
                                         <li><a @click="mobileOpen = false" href="Pages/sistemas/subsistemas/konohagakure.html" class="hover:bg-orange-100 hover:text-orange-700">Subsistema Konohagakure</a></li>
                                         <li><a @click="mobileOpen = false" href="Pages/sistemas/subsistemas/kirigakure.html" class="hover:bg-orange-100 hover:text-orange-700">Subsistema Kirigakure</a></li>
+                                        <li><a @click="mobileOpen = false" href="Pages/sistemas/subsistemas/hanagakure.html" class="hover:bg-orange-100 hover:text-orange-700">Subsistema Hanagakure</a></li>
                                     </ul>
                                 </details>
                             </li>
@@ -281,6 +292,15 @@
                                     </ul>
                                 </details>
                             </li>
+                            <li>
+                                <details>
+                                    <summary class="font-bold text-pink-500">Druidas</summary>
+                                    <ul>
+                                        <li><a @click="mobileOpen = false" href="Pages/titulo/druidas.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema Geral</a></li>
+                                        <li><a @click="mobileOpen = false" href="Pages/titulo/druidas/loja_druidas.html" class="hover:bg-orange-100 hover:text-orange-700">Loja de Druidas</a></li>
+                                    </ul>
+                                </details>
+                            </li>
                         </ul>
                     </details>
                 </li>
@@ -294,11 +314,11 @@
         <main class="min-h-screen bg-[url('Assets/images/juura-two-blue-vortex.jpg')] bg-cover bg-no-repeat bg-fixed bg-center p-4 md:p-8">
             <div class="max-w-7xl mx-auto mt-24">
                 <div class="text-center mb-10 text-white">
-                    <h1 class="text-3xl sm:text-4xl font-black uppercase tracking-tight"
+                    <h1 class="text-3xl sm:text-4xl font-black uppercase tracking-tight flex flex-col items-center gap-2 leading-tight"
                         style="text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000;">
-                        Lista de Personagens
+                        <span>Lista de<br>Personagens</span>
                         <a href="Pages/lista_personagens.html"
-                            class="inline-block px-4 py-1 ml-2 rounded-md text-xl sm:text-2xl font-black uppercase tracking-tight bg-gradient-to-r from-rose-500 to-red-600 hover:from-rose-400 hover:to-red-500 text-white shadow-lg hover:scale-105 active:scale-95 transition-all duration-200 align-middle">
+                            class="btn-rank-pulse inline-block px-4 py-1 rounded-md text-xl sm:text-2xl font-black uppercase tracking-tight bg-gradient-to-r from-rose-500 to-red-600 hover:from-rose-400 hover:to-red-500 text-white shadow-lg">
                             Chunnin+
                         </a>
                     </h1>

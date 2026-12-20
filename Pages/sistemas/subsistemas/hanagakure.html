@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subsistema Hanagakure - Tayo to Tsuki</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <script src="Assets/components/loja-navbar.js"></script>
+    <main class="p-4 md:p-8 bg-[url(Assets/images/hanagakure.jpeg)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">SUBSISTEMA HANAGAKURE</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Sub - Sistemas &gt; Hanagakure```</p>
+
+            <div class="space-y-4 text-left">
+                <p>Gnosis Elemental</p>
+                <p>Rank: SSS+</p>
+                <p>Suplementar</p>
+                <p>Ck p/ uso: 300.000</p>
+                <p>|| Um artefato místico contendo seiva da Grande Árvore de Hanagakure, permitindo com o portador, ressoar com um dos elementos que a árvore provém para aqueles ligados a ela. {Só é possível ressoar com um dos elementos por vez; É necessário ficar imóvel por alguns segundos para ressoar com qualquer elemento; Pode ressoar com cada elemento até 2 vezes, sendo necessário esperar pelo menos 2 turnos entre cada ressonância elemental} 🪷 [Necessário apresentar legenda do elemento ressonante ativo].||</p>
+                <p>[ Apenas o Hanakage pode usar. ]</p>
+
+                <hr>
+
+                <p>Morte Súbita</p>
+                <p>Rank: SSS+</p>
+                <p>Suplementar</p>
+                <p>Passiva</p>
+                <p>|| Essa habilidade aumenta em dez vezes as capacidades do usuário, dando-lhe mais força, velocidade e resistência, que ultrapassam o conhecimento humano. {Ao ativar, atk/def são multiplicados por 20; Movimentos se tornam no mínimo rank 1; Ao custo de 250k de ag pode se mover tão rápido que somente Byakugan consegue acompanhar; Dura 6 turnos} 🪷 [Se ativa automaticamente ao perder 50% de seu Hp; Quando esta técnica se ativa, para vencer a batalha, deverá derrotar todos em campo, sendo eles aliados ou inimigos; Mesmo o movimento rápido ainda é considerado rank 1].||</p>
+                <p>[ 97% de Chance; Obtido ao entrar na academia. ]</p>
+
+                <hr>
+
+                <p>Sensorial Sísmico</p>
+                <p>Rank: SSS+</p>
+                <p>Suplementar</p>
+                <p>Ck p/ativar: 300.000</p>
+                <p>|| Esta técnica permite ao usuário detectar vibrações no solo para perceber objetos, pessoas e outros aspectos do ambiente, dentro de qualquer elemento em que o usuário se especialize. {Localiza seres e objetos em contato com o solo ou elemento em toda a dimensão atual}.||1x</p>
+                <p>[ 90% de Chance; Obtido ao entrar na academia. ]</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

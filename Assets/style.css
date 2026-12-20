@@ -213,3 +213,35 @@ body {
     border: 1px solid #0f172a;
     cursor: not-allowed;
 }
+
+@keyframes rank-pulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35), 0 0 0 0 rgba(255, 255, 255, 0.35);
+    }
+    50% {
+        transform: scale(1.045);
+        box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45), 0 0 0 7px rgba(255, 255, 255, 0);
+    }
+}
+
+.btn-rank-pulse {
+    animation: rank-pulse 2.4s ease-in-out infinite;
+    transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-rank-pulse:hover,
+.btn-rank-pulse:focus-visible {
+    animation-play-state: paused;
+    transform: scale(1.07);
+    filter: brightness(1.12);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 14px rgba(255, 255, 255, 0.28);
+}
+
+.btn-rank-pulse:active {
+    animation-play-state: paused;
+    transform: scale(0.95);
+    filter: brightness(1.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}

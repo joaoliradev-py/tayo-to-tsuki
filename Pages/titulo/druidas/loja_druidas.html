@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Druidas - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar (Injetada automaticamente) -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-8 bg-[url(Assets/images/hanagakure.jpeg)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center">
+        <!-- Container Principal: todos os <p> e <hr> devem ser filhos diretos dele para manter o espaçamento (gap-7) -->
+        <div class="bg-base-100 rounded-xl p-6 mt-40 max-w-3xl mx-auto shadow-lg flex flex-col gap-7">
+
+            <h1 class="text-xl font-bold text-pink-500 text-center mb-2">Druidas (Hanagakure)</h1>
+            <h2 class="text-base font-semibold text-center text-base-content/60 mb-6">Loja de Druidas</h2>
+            <div class="divider"></div>
+
+            <p>Hydrocinese</p>
+            <p>Rank: S</p>
+            <p>Ck P/Ativar: 10.000</p>
+            <p>|| A Manipulação da Água é um poder de gerar, moldar e controlar água. {Ao ativar pode fazer uso de todas as técnicas elementais suiton; Ao custo de 25k de ck pode criar objetos, animais e afins feitos de água; Ao custo de 50k de ck pode aumentar o tamanho de seus construtos (a cada vez aumenta em 1 "nível" sendo Multi-Direcional, Semi-Global e Global); Pode-se também, ao custo de 75k de ck, alterar as propriedades da água já existente em campo, podendo mudar a direção de seu fluxo, sua velocidade em 1 rank ou até atribuir propriedades curativas a mesma, podendo regenerar danos até Ilimitados} 💧 {Formação dos construtos rank 3}.||1x</p>
+
+            <hr>
+
+            <p>Pyrocinese</p>
+            <p>Rank: S</p>
+            <p>Ck P/Ativar: 10.000</p>
+            <p>|| A Manipulação do Fogo é um poder cinético e elemental que concede ao usuário a capacidade de gerar e controlar o fogo. {Ao ativar pode fazer uso de todas as técnicas elementais Katon; Ao custo de 25k de ck pode criar objetos, animais e afins feitos de fogo; Ao custo de 50k de ck pode aumentar o tamanho de seus construtos (a cada vez aumenta em 1 "nível" sendo Multi-Direcional, Semi-Global e Global); Pode-se também, ao custo de 75k de ck, aumentar a temperatura das chamas em seus construtos para causar dano até Ilimitado} 🔥 {Formação dos construtos rank 3}.||1x</p>
+
+            <hr>
+
+            <p>Aerocinese</p>
+            <p>Rank: S</p>
+            <p>Ck P/Ativar: 10.000</p>
+            <p>|| A Manipulação do Ar é o poder de gerar e controlar o ar e os ventos. {Ao ativar pode fazer uso de todas as técnicas elementais fuuton; Ao custo de 25k de ck pode criar objetos, animais e afins feitos de vento; Ao custo de 50k de ck pode aumentar o tamanho de seus construtos (a cada vez aumenta em 1 "nível" sendo Multi-Direcional, Semi-Global e Global); Pode-se também, ao custo de 75k de ck, aumentar a densidade e velocidade de seus construtos para tornar seus ataques perfurantes, de forma que ignoram defesas corporais e resistências físicas} 🌪️ {Formação dos construtos rank 3}.||1x</p>
+
+            <hr>
+
+            <p>Eletrocinese</p>
+            <p>Rank: S</p>
+            <p>Ck P/Ativar: 10.000</p>
+            <p>|| A Manipulação de Eletricidade é um poder cinético e elemental que permite ao usuário gerar e manipular eletricidade. {Ao ativar pode fazer uso de todas as técnicas elementais raiton; Ao custo de 25k de ck pode criar objetos, animais e afins feitos de raio; Ao custo de 50k de ck pode aumentar o tamanho de seus construtos (a cada vez aumenta em 1 "nível" sendo Multi-Direcional, Semi-Global e Global); Pode-se também, ao custo de 75k de ck, aumentar a carga e a precisão de seus construtos para causar dano até 2xIlimitado e paralisar seus alvos por 1 turno} ⚡ {Formação dos construtos rank 3}.||1x</p>
+
+            <hr>
+
+            <p>Cryocinese</p>
+            <p>Rank: S</p>
+            <p>Ck P/Ativar: 10.000</p>
+            <p>|| A Manipulação do Gelo é um poder cinético e elemental que concede ao usuário a capacidade de reduzir a energia cinética dos átomos, diminuindo a temperatura para gerar e manipular gelo. {Ao custo de 25k de ck pode criar objetos, animais e afins feitos de gelo; Ao custo de 50k de ck pode aumentar o tamanho de seus construtos (a cada vez aumenta em 1 "nível" sendo Multi-Direcional, Semi-Global e Global); Pode-se também, ao custo de 75k de ck, diminuir ainda mais a temperatura de seus construtos para torná-los mais rígidos e causar ou defender danos até Ilimitado, bem como reduzir a velocidade de algo em até 1 rank} ❄️ {Formação dos construtos rank 3}.||1x</p>
+
+            <hr>
+
+            <p>Geocinese</p>
+            <p>Rank: S</p>
+            <p>Ck P/Ativar: 10.000</p>
+            <p>|| A Manipulação da Terra é o poder de manipular e controlar a terra ao seu favor, assim como os elementos relacionados a ela. {Ao ativar pode fazer uso de todas as técnicas elementais doton; Ao custo de 25k de ck pode criar objetos, animais e afins feitos de pedra; Ao custo de 50k de ck pode aumentar o tamanho de seus construtos (a cada vez aumenta em 1 "nível" sendo Multi-Direcional, Semi-Global e Global); Pode-se também, ao custo de 75k de ck, aumentar a densidade de seus construtos para torná-los mais rígidos e causar ou defender danos até 2xIlimitado} 🪨 {Formação dos construtos rank 3}.||1x</p>
+
+            <hr>
+
+            <p>Floracinese</p>
+            <p>Rank: SS</p>
+            <p>Ck P/Ativar: 10.000</p>
+            <p>|| A Manipulação de Plantas é o poder de controlar as plantas e outras formas de vida vegetal. {Ao ativar, sensorial de energia natural estará ativo, podendo sentir a presença de alvos até longo alcance; Ao custo de 25k de ck pode criar objetos, animais e afins feitos de plantas; Ao custo de 50k de ck pode aumentar o tamanho de seus construtos (a cada vez aumenta em 1 "nível" sendo Multi-Direcional, Semi-Global e Global); Pode-se também, ao custo de 75k de ck, usar a mesma madeira da Grande Árvore em seus construtos para torná-los mais rígidos e causar ou defender danos até 2xIlimitado; Ao custo de 100k de ck pode usar substâncias derivadas das plantas para atordoar, paralisar e até tomar controle temporário de seus alvos, ou curar aliados de danos letais} 🌲 {Formação dos construtos rank 3}.||1x</p>
+
+            <hr>
+
+            <p>Lembrando que, todas as cineses permitem controlar o elemento bruto já presente em campo de batalha, porém não permitem controlar aqueles criados por outras pessoas, animais ou afins. Como a manipulação dos elementos exige chakra apenas para controlar os mesmos, eles em si não possuem chakra e atuam como energia natural pura, semelhante ao Kirin.</p>
+
+        </div>
+    </main>
+
+    <footer class="footer footer-center p-4 bg-base-300 text-base-content mt-10">
+        <aside>
+            <p>Copyright © 2026 - Todos os direitos reservados por STAR RPG</p>
+        </aside>
+    </footer>
+</body>
+
+</html>

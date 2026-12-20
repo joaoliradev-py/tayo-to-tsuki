@@ -92,7 +92,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Deidara",
     "img": "https://static.wikia.nocookie.net/naruto/images/3/30/Deidara_%28Parte_II%29.PNG/revision/latest/scale-to-width-down/1000?cb=20150112171710&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/d/deidara_chu.html"
   },
   {
     "name": "Delta",
@@ -613,5 +613,10 @@ const PERSONAGENS_CHUNNIN = [
     "name": "Kurama",
     "img": "https://static.wikia.nocookie.net/naruto/images/0/09/Kurama.png/revision/latest?cb=20140810071148&path-prefix=pt-br",
     "url": "Pages/lojas_chu_jou/bijuus/kurama.html"
+  },
+  {
+    "name": "Jūbi (Dez-Caudas)",
+    "img": "https://static.wikia.nocookie.net/naruto/images/0/00/J%C5%ABbi.PNG/revision/latest?cb=20160415141801&path-prefix=pt-br",
+    "url": "Pages/lojas_chu_jou/bijuus/juubi.html"
   }
 ];

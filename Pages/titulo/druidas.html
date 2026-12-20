@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Druidas - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/hanagakure.jpeg)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center text-pink-500 mb-2 uppercase tracking-tighter">DRUIDAS — HANAGAKURE</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Título de Hanagakure```</p>
+
+            <div class="space-y-4 text-left">
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-pink-500">🌸 O que é?</code></p>
+                <p>A explicação para o significado de Druida é "aquele que tem o saber do Carvalho", em referência a essa árvore mãe muito antiga e única de Hana.</p>
+                <p>Os Druidas podiam ser homens ou mulheres (chamadas de Druidesas) e eram igualmente reconhecidos e respeitados por seus conhecimentos. Em especial, as Druidesas são vistas como uma representação das deusas e da força da natureza, são mulheres sábias, fortes, guerreiras e, ao mesmo tempo, representavam a feminilidade e a fertilidade vinda da natureza.</p>
+                <p>Seu conhecimento é baseado na força da natureza e de seus elementos. Cada druida tem um elemento do qual pode usufruir como bem entender, assim como poderá criar uma invocação que tenha ligação direta com o mesmo.</p>
+                <p><em>Obs: os elementos são hydro, pyro, anemo, electro, cryo, geo e dendro. Você só poderá escolher um e usufruir somente dele enquanto for portador do título.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-pink-500">🌳 Como me tornar um?</code></p>
+                <p><strong>Treinamento</strong></p>
+                <p>O treinamento será feito no interior da árvore mãe de Hanagakure.</p>
+                <p><strong>1° dia</strong> - Ao chegar ao local, deverá entrar por um buraco no tronco e se sentar na árvore mãe para meditar, descrevendo em um texto de 50 linhas os sentimentos que vêm pra você da natureza e como você pega isso pra si.</p>
+                <p><strong>2° Dia</strong> - Deverá buscar pelas escrituras cravadas no interior da árvore e contar tudo em cena.</p>
+                <p><em>"Somente verdadeiros guerreiros merecem acesso ao poder"</em></p>
+                <p><strong>Missão:</strong> Deverá derrotar 5 Jounnins, 4 Chunnins, 3 Gennins (Deixando claro na ficha que é uma missão para título, guarde prints para apresentar ao feudal regional).</p>
+                <p><strong>3° dia</strong> - Você irá se conectar a árvore mãe tocando nela para que receba um pouco de seu poder, descrevendo em um texto de 35 linhas como o poder da árvore flui por você.</p>
+
+                <p><strong>Julgamento da Árvore Mãe:</strong></p>
+                <p>Ao tocar na árvore durante o 3° dia uma dose imensa de chakra irá percorrer por suas veias, nesse momento a natureza irá decidir se você é digno de ser um Druida ou Druidesa. Sua sorte será decidida nos dados com 25% de chance de acerto, caso falhe a quantidade de chakra vai aumentando até que suas vias de chakra explodam causando a sua morte (Zerado em ryos e atributos, tendo que repetir o terceiro dia após uma semana de repouso).</p>
+                <p><em>Obs: se zerado depois de completar o treinamento terá que refazer a fase 3 para recuperar o poder.</em></p>
+                <p>Em caso de sucesso, ao concluir os dias anteriores do treinamento, deverá então escolher o elemento do qual deseja masterizar, e começar o treinamento para o mesmo.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-pink-500">✨ Elementos</code></p>
+                <p><strong>Hydro:</strong> manipulação da água</p>
+                <p><strong>Pyro:</strong> manipulação do fogo</p>
+                <p><strong>Anemo:</strong> manipulação do vento</p>
+                <p><strong>Electro:</strong> manipulação de raio</p>
+                <p><strong>Cryo:</strong> manipulação de gelo</p>
+                <p><strong>Geo:</strong> manipulação da terra</p>
+                <p><strong>Dendro:</strong> manipulação da natureza</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-pink-500">🌿 Treinamento para os elementos</code></p>
+
+                <p class="font-bold text-pink-500 mt-4">💦 Hydro</p>
+                <p>Deverá encontrar um caminho com uma fonte abundante de água para realizar o treinamento.</p>
+                <p><strong>1° dia:</strong> Através da concentração, fazer seu chakra fluir de seu corpo e em entrar em sintonia com a energia da natureza, permitindo assim que a água da fonte em específico se desloque para onde você quiser.</p>
+                <p><strong>2° dia:</strong> Deverá voltar ao caminho com a fonte de água. Em seguida você irá se concentrar novamente para que seu chakra flua pela água, então irá molda-lá em formatos diversos formatos de acordo com sua criatividade.</p>
+                <p><strong>3° dia:</strong> Irá colocar a prova toda sua dedicação com o treinamento. Ao mergulhar dentro da fonte de água irá meditar estando submerso, e usando sua concentração vai modificar próprio sistema respiratório se adaptando a respiração subaquática. Caso falhe nesse treinamento você se desconcentra e acaba se afogando.</p>
+                <p><em>Ao final desse treinamento você adquire a capacidade de controlar a água em seu estado natural e todas as suas propriedades.</em></p>
+
+                <hr>
+
+                <p class="font-bold text-pink-500 mt-4">🔥 Pyro</p>
+                <p>Deverá encontrar um local seco e sem nenhuma fonte de água próximo para realizar o treinamento.</p>
+                <p><strong>1° dia:</strong> Deverá ir até o caminho apropriado e meditar um pouco, então, através da concentração, fazer seu chakra fluir pelo seu corpo e se espalhar entrando em sintonia com a energia da natureza, aumentando a energia cinética dos átomos ao redor apenas para aquecer o local.</p>
+                <p><strong>2° dia:</strong> Deverá voltar ao caminho do dia anterior. Em seguida você irá se concentrar novamente para que seu chakra flua, mas dessa vez se concentrando em um ponto específico do local, então irá aumentar a energia cinética dos átomos nesse local até que aqueça ao ponto de criar chamas.</p>
+                <p><strong>3° dia:</strong> Irá colocar a prova toda sua dedicação com o treinamento. Dessa vez vai aumentar o alcance das chamas de pouco em pouco até que o local ao seu redor esteja tomado por chamas menos o centro onde você está. Caso falhe nesse treinamento as chamas saem de controle e você acaba morrendo carbonizado.</p>
+                <p><em>Ao final desse treinamento você adquire a capacidade de gerar e controlar as chamas em seu estado natural e todas as suas variações.</em></p>
+
+                <hr>
+
+                <p class="font-bold text-pink-500 mt-4">💨 Anemo</p>
+                <p>Deverá encontrar um local com Campo aberto para realizar o treinamento.</p>
+                <p><strong>1° dia:</strong> Através da concentração, fazer seu chakra fluir do seu corpo para o ar, entrando em sintonia com a energia da natureza, Permitido assim que uma ventania fraca se inicie, logo após você irá tornar os ventos mais fortes.</p>
+                <p><strong>2° dia:</strong> Deverá voltar no mesmo caminho. Em seguida você irá se concentrar novamente para que seu chakra flua pelo ar, então através das suas emoções vai moldar o ar a sua volta de acordo com sua criatividade.</p>
+                <p><strong>3° dia:</strong> Irá colocar a prova toda sua dedicação com o treinamento. Vai deixar fluir seu chakra e tentar controlar as correntes de ar do ambiente, gerando tornados com diversos níveis de extensão e de poder destrutivo. Caso falhe nesse treinamento o furacão irá sair do controle e te engolir junto com tudo no caminho.</p>
+                <p><em>Ao final desse treinamento você adquire a capacidade de controlar o Vento e todas as suas propriedades.</em></p>
+
+                <hr>
+
+                <p class="font-bold text-pink-500 mt-4">⚡ Electro</p>
+                <p>Deverá encontrar um caminho onde tenham muita névoa ou nuvens carregadas para iniciar o treinamento.</p>
+                <p><strong>1° dia:</strong> Ao chegar no local terá que meditar um pouco para limpar a mente, assim que relaxar irá deixar que o chakra flua de seu corpo para o ar ao seu redor, você vai se concentrar nas nuvens e movimentar os elétrons através do chakra gerando raios irregulares.</p>
+                <p><strong>2° dia:</strong> Deverá voltar ao caminho em que realizou a primeira etapa e repetir o mesmo processo de meditação e fluir o chakra, porém ao invés de raios aleatórios você irá tentar controlar a direção onde eles caem.</p>
+                <p><strong>3° dia:</strong> Irá colocar a prova toda sua dedicação com o treinamento. Ao repetir o invés de fluir o chakra pelo ar você irá fluir ele pelo próprio corpo usando o mesmo como canalizador de eletricidade para liberar a energia da forma que quiser. Caso falhe nesse treinamento acaba perdendo o controle se deixando levar pelas emoções, com a eletricidade instável você morre eletrocutado.</p>
+                <p><em>Ao final desse treinamento você adquire a capacidade de gerar e controlar qualquer fonte de eletricidade.</em></p>
+
+                <hr>
+
+                <p class="font-bold text-pink-500 mt-4">❄️ Cryo</p>
+                <p><em>Para poder adquirir esse elemento, deverá obrigatoriamente possuir fuuton e suiton com seu personagem base.</em></p>
+                <p>Deverá encontrar um caminho com clima antártico para iniciar o treinamento.</p>
+                <p><strong>1° dia:</strong> através da concentração deverá fluir o chakra pelo corpo fazendo com que ele se espalhe pelo ar ao redor entrando em sintonia com a energia da natureza, e então abaixando a energia cinética dos átomos nas gotículas de água presente no ar, deverá formar floquinhos de neve.</p>
+                <p><strong>2° dia:</strong> deverá voltar ao caminho do dia anterior. Em seguida ache uma fonte de água no local, você irá se concentrar novamente para que seu chakra flua pelas suas mãos enquanto foca a atenção em congelar a água e descongelar, moldando em várias formas até que obtenha controle.</p>
+                <p><strong>3° dia:</strong> Irá colocar a prova toda sua dedicação com o treinamento. Vai preparar seu corpo para que não sofra as consequências da própria habilidade, fluindo o chakra pelo corpo em calma total, irá reduzir ao poucos a própria temperatura para se acostumar com o frio. Caso falhe nesse treinamento acaba perdendo o controle e congela até a morte.</p>
+                <p><em>Ao final desse treinamento você adquire a capacidade de gerar e controlar o gelo e todas as suas propriedades.</em></p>
+
+                <hr>
+
+                <p class="font-bold text-pink-500 mt-4">🪨 Geo</p>
+                <p>Deverá encontrar um caminho Rochoso ou uma caverna para realizar o treinamento.</p>
+                <p><strong>1° dia:</strong> Chegando ao local do treinamento deverá se sentar calmamente e colocar as mãos no chão rochoso, através da concentração deverá fluir o chakra até às mãos onde será passado para o solo ao redor entrando em sintonia com a energia da natureza, aos poucos você começará a sentir tremores na terra e pequenos grãos flutuando.</p>
+                <p><strong>2° dia:</strong> Ao voltar para avançar o treinamento irá repetir o processo de fluir o chakra, irá se concentrar em sentir os grãos de terra e minérios e assim tentar molda-los em formas criativas porém pequenas.</p>
+                <p><strong>3° dia:</strong> Irá colocar a prova toda sua dedicação com o treinamento. Ao fluir o chakra por todo o terreno em volta você tentará modificar a geografia do local em grande escala alterando com forme a vontade contanto que ao final faça o mesmo voltar a ser como antes. Caso falhe nesse treinamento uma cratera se abre no chão te engolindo.</p>
+                <p><em>Ao final desse treinamento você adquire a capacidade de controlar a Terra e todas as suas propriedades.</em></p>
+
+                <hr>
+
+                <p class="font-bold text-pink-500 mt-4">🌱 Dendro</p>
+                <p><em>Para poder adquirir esse elemento, deverá obrigatoriamente possuir doton e suiton com seu personagem base.</em></p>
+                <p>Deverá encontrar uma floresta com solo e fauna fértil para realizar o treinamento.</p>
+                <p><strong>1° dia:</strong> Ao chegar na floresta deve se sentar, então, você irá encostar suas mãos na terra e através da concentração fazer seu chakra fluir de seu corpo e em entrar em sintonia com a energia da natureza no solo fazendo brotarem plantas e flores pelo local.</p>
+                <p><strong>2° dia:</strong> Vai voltar a floresta, desta vez vai deixar seu chakra fluir pela floresta, então, com muita concentração vai começar a controlar as plantas ao redor fazendo com que elas se movimentem de acordo com sua imaginação.</p>
+                <p><strong>3° dia:</strong> Irá colocar a prova toda sua dedicação com o treinamento. Ao se conectar a natureza através do seu chakra você irá tentar modificar a estrutura das plantas, (endurecer; criar espinhos; soltar gases tóxicos; etc..). Caso falhe nesse treinamento, as plantas começam a se enrolar em seu corpo te apertando até a morte.</p>
+                <p><em>Ao final desse treinamento você adquire a capacidade de controlar a vida vegetal e todas as suas propriedades.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-pink-500">📜 Como realizar os treinamentos elementares:</code></p>
+                <p><strong>1° dia</strong> - A cena tem que ter 50 linhas exatas na fonte padrão do whatsapp.</p>
+                <p><strong>2° dia</strong> - Será uma sequência, você mandará cenas diferentes no intervalo de 5 minutos (durante 30 minutos). Caso falhe nessa etapa terá que começar de novo do 1 dia.</p>
+                <p><strong>3° dia</strong> - A cena tem que ter 100 linhas exatas na fonte padrão do whatsapp. Caso falhe nesse dia a consequência é o zeramento dos ryos e atributos.</p>
+
+                <div class="my-8 text-center opacity-40">━────── •🧝‍♀️• ──────━</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-pink-500">⚖️ Deveres e Benefícios de um Druida:</code></p>
+                <p>- Podem ter até 25kk de atributos;</p>
+                <p>- Poder viajar as vilas e ficar 3 dias residindo nela;</p>
+                <p>- Pode executar sob permissão do feudal quando for de ameaça a vila;</p>
+                <p>- Ganha acesso a cinese de seu elemento natural + uma invocação relacionada ao mesmo de sua criação (aprovado pelos globais);</p>
+                <p>- Tem o dever de defender a vila de qualquer tipo de ameaças;</p>
+                <p>- Enquanto portar o título não podem quebrar a lealdade com a árvore mãe se rebelando contra a vila.</p>
+
+                <div class="my-8 text-center opacity-40">━────── •🧝‍♂️• ──────━</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-pink-500">🪪 Informações Card Druida</code></p>
+                <p>Além de suas informações habituais deve ter:</p>
+                <p>• Druidesa (Mulher) / Druida (homem) + um emoji representando o elemento dominado.</p>
+                <p>• Podem ter Nick no card.</p>
+
+                <div class="my-8 text-center opacity-40">°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°•°</div>
+
+                <p class="font-semibold text-pink-500">Só serão permitidos 7 portadores do título, um para cada elemento, sendo necessário ser ao menos Jounnin sem vínculo a outro título.</p>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
