@@ -93,14 +93,19 @@
                             <summary class="hover:bg-orange-500/20 hover:text-orange-300 rounded-lg">Sistemas</summary>
                             <ul class="bg-white text-black border border-orange-200 rounded-t-none p-2 w-64 shadow-xl max-h-[75vh] overflow-y-auto overflow-x-hidden overflow-x-hidden whitespace-normal">
                                 <li><a href="Pages/sistemas/bingo_book.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Bingo Book</a></li>
+                                <li><a href="Pages/sistemas/combate_logica.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Combate de Lógica</a></li>
                                 <li><a href="Pages/sistemas/susanoo.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Evolução Susanoo</a></li>
                                 <li><a href="Pages/sistemas/execucao.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Execução</a></li>
+                                <li><a href="Pages/sistemas/jutsus_supremos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Jutsus Supremos</a></li>
                                 <li><a href="Pages/sistemas/locomocao_caminhos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Locomoção &amp; Caminhos</a></li>
                                 <li><a href="Pages/sistemas/on_off.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">On/Off</a></li>
                                 <li><a href="Pages/sistemas/roubo_dojutsu.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Roubo de Dojutsu</a></li>
                                 <li><a href="Pages/sistemas/roubo_sangue.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Roubo de Sangue</a></li>
                                 <li><a href="Pages/sistemas/aliancas_entre_vilas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Alianças</a></li>
+                                <li><a href="Pages/sistemas/bijuus.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Bijuus</a></li>
                                 <li><a href="Pages/sistemas/casamento.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Casamento</a></li>
+                                <li><a href="Pages/sistemas/sistema_medico.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema Médico</a></li>
+                                <li><a href="Pages/sistemas/transferencia_vila.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Transferência de Vila</a></li>
                                 <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de UPs<br>(Cards e Ranks)</a></li>
                                 <li>
                                     <details>
@@ -239,14 +244,19 @@
                         <summary class="hover:bg-orange-100 hover:text-orange-700">Sistemas</summary>
                         <ul>
                             <li><a href="Pages/sistemas/bingo_book.html" class="hover:bg-orange-100 hover:text-orange-700">Bingo Book</a></li>
+                            <li><a href="Pages/sistemas/combate_logica.html" class="hover:bg-orange-100 hover:text-orange-700">Combate de Lógica</a></li>
                             <li><a href="Pages/sistemas/susanoo.html" class="hover:bg-orange-100 hover:text-orange-700">Evolução Susanoo</a></li>
                             <li><a href="Pages/sistemas/execucao.html" class="hover:bg-orange-100 hover:text-orange-700">Execução</a></li>
+                            <li><a href="Pages/sistemas/jutsus_supremos.html" class="hover:bg-orange-100 hover:text-orange-700">Jutsus Supremos</a></li>
                             <li><a href="Pages/sistemas/locomocao_caminhos.html" class="hover:bg-orange-100 hover:text-orange-700">Locomoção &amp; Caminhos</a></li>
                             <li><a href="Pages/sistemas/on_off.html" class="hover:bg-orange-100 hover:text-orange-700">On/Off</a></li>
                             <li><a href="Pages/sistemas/roubo_dojutsu.html" class="hover:bg-orange-100 hover:text-orange-700">Roubo de Dojutsu</a></li>
                             <li><a href="Pages/sistemas/roubo_sangue.html" class="hover:bg-orange-100 hover:text-orange-700">Roubo de Sangue</a></li>
                             <li><a href="Pages/sistemas/aliancas_entre_vilas.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Alianças</a></li>
+                            <li><a href="Pages/sistemas/bijuus.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Bijuus</a></li>
                             <li><a href="Pages/sistemas/casamento.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Casamento</a></li>
+                            <li><a href="Pages/sistemas/sistema_medico.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema Médico</a></li>
+                            <li><a href="Pages/sistemas/transferencia_vila.html" class="hover:bg-orange-100 hover:text-orange-700">Transferência de Vila</a></li>
                             <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de UPs (Cards e Ranks)</a></li>
                             <li>
                                 <details>

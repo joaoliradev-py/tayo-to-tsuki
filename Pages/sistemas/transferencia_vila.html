@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transferência de Vila - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">TRANSFERÊNCIA DE VILA</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Sistema de Troca e Transferência entre Vilas```</p>
+
+            <div class="space-y-4 text-left">
+                <p>Existem dois tipos de troca:</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🔄 1. Troca Equivalente</code></p>
+                <p><strong>Conceito:</strong> a troca equivalente é uma troca de lugar entre dois players. Um troca com o outro, sem perder suas principais coisas.</p>
+
+                <p class="font-bold text-primary mt-4">Requisitos</p>
+                <p>1. O player que quer sair precisa escolher a vila de destino.</p>
+                <p>2. Precisa existir um player da vila escolhida que aceite a troca com ele.</p>
+                <p>3. Os dois devem confirmar no pv de seus respectivos feudais regionais.</p>
+                <p>4. Nenhum dos dois pode estar em missão, combate, evento ou punição ativa.</p>
+                <p>5. Cada player só pode trocar de vila uma vez a cada 60 dias.</p>
+
+                <p class="font-bold text-primary mt-4">O que é trocado:</p>
+                <p>• Personagem</p>
+                <p>• Vila</p>
+
+                <p class="font-bold text-primary mt-4">O que é mantido:</p>
+                <p>• Ryos</p>
+                <p>• Atributos</p>
+                <p>• Título</p>
+                <p>• Trabalhos</p>
+                <p>• Dōjutsus/Sangues adquiridos <em>(Terá que implantar novamente caso a troca seja com um personagem diferente do qual você estava)</em>.</p>
+
+                <p class="font-bold text-primary mt-4">Passo a passo</p>
+                <p>1. <strong>Pedido:</strong> o player abre o pedido com nome, vila atual e vila desejada e manda no pv do seu feudal regional.</p>
+                <p>2. <strong>Busca:</strong> o pedido fica aberto para jogadores da vila de destino, com o feudal regional dessa vila anunciando o desejo de troca no quadro de avisos.</p>
+                <p>3. <strong>Aceite:</strong> um player da vila de destino aceita a troca.</p>
+                <p>4. <strong>Confirmação:</strong> os dois confirmam que entendem o que será trocado.</p>
+                <p>5. <strong>Aprovação:</strong> a administração valida os requisitos e confirma internamente.</p>
+                <p>6. <strong>Efeito:</strong> os dois assumem a vila do outro, com personagem trocado.</p>
+
+                <p><em>Obs: As trocas só poderá ocorrer com players da mesma patente. Então por exemplo: um Gennin só pode trocar com um Gennin, e etc.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🔁 2. Troca Independente</code></p>
+                <p><strong>Conceito:</strong> a transferência independente é uma troca de vila entre dois players, mas com algumas diferenças: Independentemente do que os players tenham, se ambos concordarem em trocar tudo, a troca ocorre.</p>
+
+                <p class="font-bold text-primary mt-4">Requisitos</p>
+                <p>1. O player que quer sair precisa escolher a vila de destino.</p>
+                <p>2. Precisa existir um player da vila escolhida que aceite a troca com ele.</p>
+                <p>3. Os dois devem confirmar no pv de seus respectivos feudais regionais.</p>
+                <p>4. Nenhum dos dois pode estar em missão, combate, evento ou punição ativa.</p>
+                <p>5. Cada player só pode trocar de vila uma vez durante toda a jogatina, e só poderá trocar de novo caso seja mandado pra academia.</p>
+
+                <p class="font-bold text-primary mt-4">O que é trocado:</p>
+                <p>• Personagem</p>
+                <p>• Patente</p>
+                <p>• Ryos</p>
+                <p>• Atributos</p>
+                <p>• Trabalhos</p>
+                <p>• Dōjutsu/Sangue Adquiridos</p>
+                <p>• Título</p>
+
+                <p class="font-bold text-primary mt-4">O que é mantido:</p>
+                <p>• Nada, não sobrou nada pro Betinha...</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><em>Obs: Ambas as formas de troca são inválidas pra Feudais regionais, kages, vice-kages e conselheiros. Caso desejem trocar de vila, devem se retirar do cargo.</em></p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

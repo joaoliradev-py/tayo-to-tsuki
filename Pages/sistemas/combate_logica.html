@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Combate de Lógica - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">COMBATE DE LÓGICA</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Sistema de Cenas, Turnos e Regras de Confronto```</p>
+
+            <div class="space-y-4 text-left">
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">📜 Combate de Lógica 📜</code></p>
+                <p>- No nosso sistema de combate de lógica, cada partida é uma cena de batalha composta por uma série de turnos. Durante esses turnos, os jogadores utilizam seus jutsus — ataque, defesa, habilidades especiais, e mais. O sucesso em cada ação depende da capacidade do jogador de fazer cenas.</p>
+
+                <p class="font-bold text-primary mt-4">⏱️ Tempo de ação</p>
+                <p>- Cada jogador terá 5 minutos para realizar sua ação.</p>
+                <p>- Caso não envie a cena dentro do prazo, perderá automaticamente a vez.</p>
+                <p><strong>Façam a cena toda em 1 texto só, se não suas últimas cenas vão ser desconsideradas, e lembre de encerrar ela.</strong></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">⚡ Utilização de técnicas</code></p>
+                <p>- Você só poderá usar as técnicas que escolheu 10 vezes. Se a técnica escolhida for um modo ou algo que em si já provém outras técnicas, elas irão contar nos 10 usos do Modo em questão.</p>
+                <p><em>Ex.: Teleporte do Karma Fase 2, Flash Amarelo do Modo Kurama...</em></p>
+                <p>- Dōjutsus seguem uma regra parecida, cada técnica proveniente dele gasta 1 uso dele também.</p>
+                <p>- Não é permitido jutsus supremos contra as bijus e nem transformações.</p>
+                <p>- Genjutsus serão permitidos apenas o do Sharingan.</p>
+                <p>- Qualquer confronto com biju o player só pode usar os 3 Jutsus escolhidos em grupo, sozinho são 6.</p>
+                <p>- <strong>Apenas Shinjutsus Suplementar pode ser usado</strong> &gt; Karma, Sukunahikona, Karma: Descontrole, Marcas de Garra e etc.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">⚠️ Consequências em Combates ⚠️</code></p>
+
+                <p class="font-bold text-primary mt-4">Derrota contra Bijū</p>
+                <p>- Caso um ninja seja derrotado em combate contra uma Bijū, deverá ser resgatado dentro de 24 horas.</p>
+                <p>- Caso não seja salvo nesse período, será enviado diretamente para a Academia.</p>
+                <p>- Após a derrota de um player pra uma biju ele pode ganhar cicatrizes e ferimentos permanentes que podem ou não gerar Karmas que só podem ser resolvidos por ninjas médicos experientes.</p>
+                <p>- Vale ressaltar que, em situações específicas, nem mesmo um ninja médico será capaz de salvar o player, principalmente em casos onde não houver mais um corpo para ser recuperado.</p>
+                <p>- Caso o selamento dê falho o player é mandado diretamente para a academia.</p>
+                <p>- Não é permitido fazer “amizade” com a biju e usá-la como objeto de poder.</p>
+                <p>- Se a biju for morta ela só volta quando o sistema resetar.</p>
+                <p>- Bijus seladas não retornam a não ser que seu Jinchuuriki seja morto.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🦊 Regras das Bijūs e das Vilas</code></p>
+                <p>- Jinchuurikis das bijus devem fazer treinamento com a biju para tentar controlá-la e obter controle sobre ela; as porcentagens são as mesmas de selamento (PP Jinchuuriki também podem evoluir sua biju caso derrote a versão dela no RPG).</p>
+                <p>- As defesas das vilas só poderão ser realizadas utilizando os 3 jutsus previamente escolhidos.</p>
+
+                <p class="font-bold text-primary mt-4">Ataques de Bijūs</p>
+                <p>- Bijūs só poderão atacar vilas das 09:00 às 20:00, todos os dias.</p>
+
+                <p class="font-bold text-primary mt-4">Consequências para as vilas</p>
+                <p>- Caso a defesa contra o ataque da Bijū não seja realizada com sucesso, a vila será enviada para a Academia.</p>
+                <p>- Apenas 10 integrantes poderão ser salvos, sendo escolhidos pelo Feudal/Kage responsável pela vila.</p>
+
+                <p class="font-bold text-primary mt-4">Fuga da destruição</p>
+                <p>- Caso o ataque do Bijū seja bem-sucedido, os ninjas presentes na vila terão apenas 1 minuto para fugir.</p>
+                <p>- A fuga deverá ser realizada por meio de uma cena lógica e coerente com a situação. Cenas sem coerência ou que não justifiquem a fuga poderão ser desconsideradas pelo mestre de cenas.</p>
+                <p>- Vilas destruídas por ataques de Bijūs ficarão temporariamente fora desse sistema, não podendo caçar Bijūs nem serem atacadas por elas no período de 3 dias até o sistema ser reiniciado.</p>
+                <p>- Caso todas as vilas sejam destruídas dentro de um período de 3 dias, o sistema inteiro ficará off por 15 dias. Após esse período, todas as vilas retornarão automaticamente ao sistema (as bijus serão espalhadas novamente pelos caminhos).</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">⏳ Ordem dos turnos</code></p>
+                <p>- Podem começar as cenas assim que isto for enviado/marcado: tendo 5 min para cada lado.</p>
+                <p><strong>Ordem para evitar o caos:</strong></p>
+                <p>》Bijū</p>
+                <p>》Invasores</p>
+                <p class="font-semibold">⏱️ 5min p/ Cena ⏱️</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🎲 Mestre de cenas e punições</code></p>
+                <p>- Ao fim de cada "turno" o "Mestre de cenas" vai escrever um texto explicando tudo o que aconteceu, o que não aconteceu e os motivos de tais coisas. Se caso alguma coisa que você acha que aconteceu não apareceu aqui, é simplesmente porque algo a impediu de ser feita e ficar reclamando ou agindo nas próximas cenas como se tivesse funcionado só vai te fazer falhar mais vezes.</p>
+                <p>- Lembre de contar os usos de suas técnicas.</p>
+                <p>- Erros como edição de texto, apagar mensagens ou time out têm punição direta na luta, muitas vezes resultando na morte do player.</p>
+
+                <p class="font-bold text-primary mt-4">Dado de punição (Erros):</p>
+                <p><strong>10</strong> — Sem penalidade, apenas anulação da cena.</p>
+                <p><strong>9 a 7</strong> — Penalidade leve como escorregar caindo no chão em um momento inconveniente (tipo quando uma biju dama tá a 2cm de você).</p>
+                <p><strong>6 a 4</strong> — Danos sérios, com possibilidade de morte.</p>
+                <p><strong>3 a 1</strong> — Morte do personagem.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">📌 Regras fundamentais do confronto</code></p>
+                <p>- Sobrevivam de forma lógica;</p>
+                <p>- Não façam idiotices e nem descrevam cenas como: "Chamo Kirin, bijuu cai, transformo ela em Chibaku e levo pra vila";</p>
+                <p>- Só será permitido o uso de 3 jutsus, tendo um limite de 10 usos cada. (Em caso do uso atingir + de 10 vezes, seu pp sofrerá pela falta de chakra);</p>
+                <p>- Os jutsus que serão usados deverão ser informados e aprovados pelo feudal regional e Global antes de sair da vila.</p>
+                <p>- Jutsus supremos e combijutsus são proibidos. Exemplos: Ame-no-tejikara, Amenominaka, Edo Tensei, Tsukuyomi Infinito, Kotoamatsukami, Tempencchi, Esferas da Busca da Verdade, Bastão da busca da verdade, 6 caminhos de Pain, Incalculáveis, Fatais, etc...</p>
+                <p>- Na luta de Cards, é a mesma coisa, porém não é permitido usar nenhum tipo de selamento no início da luta.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

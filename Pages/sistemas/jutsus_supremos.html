@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jutsus Supremos - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">JUTSUS SUPREMOS</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Lista Oficial de Jutsus Supremos```</p>
+
+            <div class="space-y-4 text-left">
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">👁️ Dōjutsus e Derivados</code></p>
+                <p>▪︎ Susanoo Perfeito</p>
+                <p>• Rinnegan Supremo</p>
+                <p class="pl-4">▪︎ Ame-no-tejikara</p>
+                <p>• Rinne Sharingan</p>
+                <p class="pl-4">▪︎ Amenominaka</p>
+                <p class="pl-4">▪︎ Tsukuyomi Infinito</p>
+                <p>• Outros Derivados:</p>
+                <p class="pl-4">▪︎ Espada de Totsuka</p>
+                <p class="pl-4">▪︎ Espelho Yata</p>
+                <p class="pl-4">▪︎ Limbo: Lado da Prisão</p>
+                <p class="pl-4">▪︎ Kotoamatsukami</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">⚡ Modos e Derivados</code></p>
+                <p>• Modo Pós Fruto</p>
+                <p class="pl-4">▪︎ Esfera da Busca da Verdade Expansiva</p>
+                <p>• Modo Rikudō</p>
+                <p class="pl-4">▪︎ Esferas da Busca da Verdade</p>
+                <p class="pl-4">▪︎ Bastão dos 6 caminhos</p>
+                <p>• Transformação em Sábio dos 6 Caminhos</p>
+                <p>• Modos Complexos em geral</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🦊 Bijūs e Derivados</code></p>
+                <p>• Todas as Bijūs</p>
+                <p class="pl-4">▪︎ Lojas das Bijūs</p>
+                <p class="pl-4">▪︎ Transformações em Bijūs</p>
+                <p class="pl-4">▪︎ Modos que dependem de bijūs <em>(Como Baryon por exemplo)</em></p>
+                <p>• Kurama de Ashura</p>
+                <p class="pl-4">▪︎ Seis Caminhos: Ultra-Grande Bola Rasenshuriken</p>
+                <p>• Susano'o de Indra</p>
+                <p class="pl-4">▪︎ Flecha de Indra</p>
+                <p class="pl-4">▪︎ Kagutsuchi: Chibaku Tensei</p>
+                <p>• Kunitsukamy</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🌌 Outros</code></p>
+                <p>• Edo Tensei</p>
+                <p>• 6 caminhos de Pain</p>
+                <p>• Tempencchi</p>
+                <p>• Incalculáveis em Geral</p>
+                <p>• 6 Caminhos: Shinra Tenkyō</p>
+                <p>• 6 Caminhos: Chibaku Tensei</p>
+                <p>• Tengai Ryūsei</p>
+                <p>• Técnica do Papel da Pessoa de Deus</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

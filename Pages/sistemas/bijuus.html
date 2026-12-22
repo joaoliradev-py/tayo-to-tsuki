@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Bijuus - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="bg-base-100 rounded-xl p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90">
+            <h1 class="text-3xl font-black text-center mb-2 uppercase tracking-tighter">SISTEMA DE BIJUUS</h1>
+            <p class="text-center font-mono opacity-60 mb-8">```Bestas com Caudas e Jinchuurikis```</p>
+
+            <div class="space-y-4 text-left">
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🌍 Caçada e Confronto</code></p>
+                <p>- Para iniciar uma caçada, será necessário obter autorização do Kage da vila.</p>
+                <p>- A caravana não terá limite de integrantes, podendo participar todos os membros autorizados.</p>
+                <p>- Cada caravana deverá possuir um líder, escolhido por meio de votação entre os próprios integrantes.</p>
+
+                <p class="font-bold text-primary mt-4">Caçada em grupo:</p>
+                <p>- Cada integrante poderá utilizar até 3 jutsus.</p>
+
+                <p class="font-bold text-primary mt-4">Caçada individual:</p>
+                <p>- O caçador poderá utilizar até 6 jutsus.</p>
+
+                <p class="font-bold text-primary mt-4">Jutsus permitidos:</p>
+                <p>- Jutsus do próprio personagem;</p>
+                <p>- Jutsus aprendidos;</p>
+                <p>- Dōjutsus implantados.</p>
+                <p>- Os caçadores deverão percorrer os caminhos para localizar a Bijū. A localização não será revelada, cabendo aos participantes investigar e encontrar a fera.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">⚔️ Sistema de Combate</code></p>
+                <p>- O confronto será realizado por meio de cenas, divididas em turnos, conduzidos pelos responsáveis pelo sistema.</p>
+                <p>- A Bijū será responsável por iniciar o combate.</p>
+
+                <p class="font-bold text-primary mt-4">Primeiro turno — Ativações</p>
+                <p>- O primeiro turno será destinado exclusivamente às ativações de habilidades, técnicas e recursos que serão utilizados durante o combate.</p>
+
+                <p class="font-bold text-primary mt-4">Segundo turno — Investidas</p>
+                <p>- A partir do segundo turno, serão permitidas investidas e ações ofensivas contra a Bijū.</p>
+
+                <p class="font-bold text-primary mt-4">Sistema de dados:</p>
+                <p>- Para cada ação realizada durante o combate, será necessário girar um dado de 1 a 10, determinando o resultado da ação:</p>
+                <p>1–3: Deu errado.</p>
+                <p>4–6: Mais ou menos certo.</p>
+                <p>7–10: Deu certo.</p>
+
+                <p>- Cada jutsu possui um limite de 10 usos durante a caçada. Após atingir esse limite, a técnica não poderá mais ser utilizada naquele confronto.</p>
+                <p>- Cada Bijū possui suas próprias habilidades, que serão utilizadas contra os caçadores. Os responsáveis pelo sistema conduzirão o combate e avaliarão as ações e reações de ambos os lados.</p>
+                <p>- Ao final da luta, caso os caçadores vençam, terão a oportunidade de tentar selar ou capturar a Bijū.</p>
+                <p><em>Obs: Não será permitido capturar Bijūs na base do diálogo, argumentação, discurso no jutsu e etc.</em></p>
+                <p>- Cabe aos jogadores observar os caminhos e se manifestar onde acreditam que exista uma Bijū.</p>
+                <p>- Personagens que já possuem uma Bijū não poderão obter outra para si.</p>
+                <p>- Players não poderão caçar Bijūs controladas por membros da própria vila.</p>
+                <p>- Após o término da luta, os Feudais analisarão todo o combate. Caso seja detectada qualquer armação, combinação ou favorecimento, a Bijū, os lutadores envolvidos e o juiz responsável serão zerados em tudo.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">⛓️ Captura ⛓️</code></p>
+                <p>- Para capturar a Bijū, é necessário lutar com a mesma e enfraquecê-la, para poder usar um jutsu de selamento que possa ser desfeito pelo usuário futuramente. Com isso, você tem duas opções:</p>
+                <p>1: Você tenta selar a Bijū nos caminhos;</p>
+                <p>2: Leva para vila e lá o conselho decide quem será Jinchūriki da mesma.</p>
+                <p><em>(Selamento por dimensão não é permitido.)</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🌀 Jinchūriki 🌀</code></p>
+                <p>- Para se tornar Jinchūriki, primeiramente o selo deve ser feito com sucesso. Cada Bijū possui uma porcentagem de êxito:</p>
+
+                <p class="font-bold text-primary mt-4">Taxa Base de Selamento</p>
+                <p>Shukaku: 40%</p>
+                <p>Matatabi: 35%</p>
+                <p>Isobu: 35%</p>
+                <p>Son Goku: 30%</p>
+                <p>Kokuō: 25%</p>
+                <p>Chōmei: 20%</p>
+                <p>Gyūki: 10%</p>
+                <p>Kurama: 5%</p>
+                <p>Jūbi: 3%</p>
+
+                <p class="font-bold text-primary mt-4">Bônus por Patente</p>
+                <p>Gennin: +5%</p>
+                <p>Chunnin: +10%</p>
+                <p>Jounnin: +15%</p>
+
+                <p>- O sorteio será realizado por meio de dados, considerando a taxa de êxito da Bijū e o bônus da patente do personagem.</p>
+                <p class="text-warning font-semibold">⚠️ Em caso de falha no selamento, o player será zerado em tudo, retornando à Academia.</p>
+                <p>- Após a falha, a Bijū terá 5 minutos para fugir pelos caminhos e mudar de localização.</p>
+                <p>- Após se tornar Jinchūriki, a luta continua. Assim como no anime, você poderá viver tentando suprimir a Bijū ou tentar controlar seu poder.</p>
+                <p>- Também poderão tentar roubar a mesma de você. Ter a Bijū extraída causa a morte permanente, zerando em tudo e fazendo você voltar para a Academia.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">📜 Como controlar sua Bijū 📜</code></p>
+                <p>- É uma longa jornada até que você possa usufruir dos poderes de sua Bijū completamente. Para isso, o primeiro passo é encontrar a Cachoeira da Verdade. Sem conseguir passar dessa etapa, é impossível controlar a mesma.</p>
+                <p>- Após isso, o Templo da Besta com Cauda será onde você travará uma luta com a Bijū.</p>
+                <p><em>Obs: A cada 4 meses o sistema será resetado. Utilize o tempo disponível para controlar sua Bijū. As habilidades adquiridas enquanto Jinchūriki serão mantidas.</em></p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold">🧧 Exemplos de Selos 🧧</code></p>
+                <p>- Selo de Oito Trigramas, Correntes Adamantinas, Selo de Quatro Símbolos, Selo da Armadura de Ferro e Selamento do Poder Budista: selam a Bijū em si mesmo.</p>
+                <p>- Técnica de Selamento na Chaleira e Chibaku Tensei: selam a Bijū para que possa ser levada até a vila, onde será decidido quem será seu Jinchūriki.</p>
+                <p class="text-warning font-semibold">⚠️ Atenção: Todos os selos se enfraquecem com o tempo. Portanto, a partir de 10 dias na vida real (equivalentes a 90 dias no RPG), tome cuidado: o selo enfraquecido significa que a Bijū poderá tentar se libertar.</p>
+
+                <div class="my-8 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p><code class="bg-base-200 px-1 rounded text-lg font-bold text-error">🚫 Brecado</code></p>
+                <p>- Fugir pra outra dimensão.</p>
+                <p>- Mandar a vila pra outra dimensão.</p>
+                <p>- Bijū não anda em grupo.</p>
+                <p>- Qualquer método que envolva outra dimensão.</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
