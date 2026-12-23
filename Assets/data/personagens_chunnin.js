@@ -160,6 +160,11 @@ const PERSONAGENS_CHUNNIN = [
     "url": ""
   },
   {
+    "name": "Hizashi Hyūga",
+    "img": "https://static.wikia.nocookie.net/naruto/images/9/96/Hizashi.png/revision/latest?cb=20130727222155",
+    "url": "Pages/lojas_chu_jou/h/hizashi_chu.html"
+  },
+  {
     "name": "Hidan",
     "img": "https://static.wikia.nocookie.net/naruto/images/d/db/Hidan_%28Infobox_-_Anime%29.PNG/revision/latest?cb=20230826164757&path-prefix=pt-br",
     "url": ""
@@ -432,7 +437,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Rock Lee",
     "img": "https://static.wikia.nocookie.net/naruto/images/8/81/Rock_Lee.png/revision/latest?cb=20130729004436&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/r/rock_lee_chu.html"
   },
   {
     "name": "Rōshi",
@@ -467,7 +472,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Shikamaru Nara",
     "img": "https://static.wikia.nocookie.net/naruto/images/5/5e/Shikamaru_Nara_%28Infobox_-_Parte_II%29.PNG/revision/latest?cb=20141109154344&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/s/shikamaru_chu.html"
   },
   {
     "name": "Shinki",
