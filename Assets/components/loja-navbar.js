@@ -356,7 +356,14 @@
             if (el.tagName === 'P') {
                 const t = el.textContent.trim();
                 if (!t) continue;
-                if (t.includes('||') || t.startsWith('|') || /^(pre[çc]o|valor):/i.test(t)) continue;
+                if (/^(\*》\s*)?restri[çc][õo]es/i.test(t)) break;
+                if (
+                    t.includes('||') ||
+                    t.startsWith('|') ||
+                    t.startsWith('[') ||
+                    t.startsWith('{') ||
+                    /^(pre[çc]o|valor):/i.test(t)
+                ) continue;
                 jutsuAtual.push(t);
             }
         }
