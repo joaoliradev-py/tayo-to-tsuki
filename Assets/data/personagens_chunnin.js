@@ -232,7 +232,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Kakashi Hatake",
     "img": "https://static.wikia.nocookie.net/naruto/images/c/ca/Kakashi_Hatake_%28Infobox_-_Naruto%29.PNG/revision/latest?cb=20221012051237&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/k/kakashi_chu.html"
   },
   {
     "name": "Kakuzu",

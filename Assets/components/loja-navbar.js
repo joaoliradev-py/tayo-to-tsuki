@@ -355,23 +355,25 @@
             if (el.id === 'restricoes' || el.classList.contains('restricoes') || el.classList.contains('restricoes-container')) break;
             if (el.tagName === 'P') {
                 const t = el.textContent.trim();
-                if (t) jutsuAtual.push(t);
+                if (!t) continue;
+                if (t.includes('||') || t.startsWith('|') || /^(pre[çc]o|valor):/i.test(t)) continue;
+                jutsuAtual.push(t);
             }
         }
         if (jutsuAtual.length) resultado.push(jutsuAtual.join('\n'));
-        navigator.clipboard.writeText(resultado.join('\n\n══════════════════════════════════════════════════════\n\n'));
+        navigator.clipboard.writeText(resultado.join('\n\n'));
     }
 
     window.addEventListener('DOMContentLoaded', () => {
         const h2 = document.querySelector('main .max-w-3xl h2');
         if (h2 && h2.textContent.toLowerCase().includes('loja de')) {
             const btnCopy = document.createElement('button');
-            btnCopy.textContent = 'Copiar loja';
+            btnCopy.textContent = 'Copiar legendas';
             btnCopy.className = 'btn btn-primary btn-md font-bold text-base mx-auto mb-2';
             btnCopy.addEventListener('click', () => {
                 copiarLoja();
                 btnCopy.textContent = 'Copiado!';
-                setTimeout(() => { btnCopy.textContent = 'Copiar loja'; }, 2000);
+                setTimeout(() => { btnCopy.textContent = 'Copiar legendas'; }, 2000);
             });
             h2.insertAdjacentElement('afterend', btnCopy);
         }
