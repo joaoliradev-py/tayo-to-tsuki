@@ -97,7 +97,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Delta",
     "img": "https://static.wikia.nocookie.net/naruto/images/7/7c/Delta_Infobox.png/revision/latest?cb=20210813151341",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/d/delta_chu.html"
   },
   {
     "name": "Fū",
@@ -222,7 +222,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Juugo",
     "img": "https://static.wikia.nocookie.net/naruto/images/c/ce/Juugo.png/revision/latest?cb=20130804224438&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/j/juugo_chu.html"
   },
   {
     "name": "Kabuto Yakushi",
@@ -237,7 +237,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Kakashi Hatake",
     "img": "https://static.wikia.nocookie.net/naruto/images/c/ca/Kakashi_Hatake_%28Infobox_-_Naruto%29.PNG/revision/latest?cb=20221012051237&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/k/kakashi_chu.html"
   },
   {
     "name": "Kakuzu",
@@ -252,7 +252,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Karin Uzumaki",
     "img": "https://static.wikia.nocookie.net/naruto/images/5/5f/Karin_%28Shippuden%29.png/revision/latest?cb=20151118215405&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/k/karin_chu.html"
   },
   {
     "name": "Kashin Koji",

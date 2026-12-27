@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karin Uzumaki - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
     <script>
         const basePath = window.location.pathname.includes('/Pages/')
             ? window.location.pathname.split('/Pages/')[0] + '/'
@@ -9,112 +14,122 @@
                 : '/');
         document.write(`<base href="${basePath}">`);
     </script>
-<meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karin Uzumaki - Tayo to Tsuki</title>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
     <link rel="stylesheet" href="Assets/style.css">
 </head>
+
 <body>
-    <!-- NavBar -->
+    <!-- NavBar (Injetada automaticamente) -->
     <script src="Assets/components/loja-navbar.js"></script>
     <!-- fim NavBar -->
+
     <main class="p-8 bg-[url(Assets/images/personagens.jpg)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center">
+        <!-- Container Principal -->
         <div class="bg-base-100 rounded-xl p-6 mt-40 max-w-3xl mx-auto shadow-lg flex flex-col gap-7">
+
             <!-- Título principal -->
-            <h1 class="text-xl font-bold text-blue-500 text-center mb-2">Karin Uzumaki</h1>
+            <h1 class="text-xl font-bold text-rose-500 text-center mb-2">Karin Uzumaki</h1>
+
             <!-- Subtítulo -->
             <h2 class="text-base font-semibold text-center text-base-content/60 mb-6">Loja de Karin Uzumaki</h2>
             <div class="divider"></div>
-            <!-- Conteúdo aqui -->
-            <p>É uma subordinada de Orochimaru, uma ex-kunoichi de Kusagakure, e um membro do clã Uzumaki. Ela ajudou Orochimaru em seus experimentos, e foi deixada no comando de seu Esconderijo do Sul enquanto ele estava fora. Mais tarde, ela foi recrutada para a equipe de Sasuke Uchiha, Taka, que inicialmente foi chamada de "Hebi" no momento de sua criação, como a ninja sensorial e a curadora do grupo.</p>
+
+            <!-- Lore / Biografia do personagem -->
+            <p>Karin (香燐, Karin) é uma subordinada de Orochimaru, uma ex-kunoichi de Kusagakure, e um membro do clã Uzumaki. Ela ajudou Orochimaru em seus experimentos, e foi deixada no comando de seu Esconderijo do Sulenquanto ele estava fora. Mais tarde, ela foi recrutada para a equipe de Sasuke Uchiha, Taka, que inicialmente foi chamada de "Hebi" no momento de sua criação, como a ninja sensorial e a curadora do grupo.</p>
             <hr>
+
+            <!-- JUTSUS E HABILIDADES -->
+
+            <p>Técnica de Cintilação Corporal</p>
+            <p>Rank: D</p>
+            <p>Def: Suplementar</p>
+            <p>Ck p/uso: 25.000</p>
+            <p>|| É uma técnica básica de movimento em alta velocidade, permitindo que um ninja mova-se de uma curta para uma longa distância a uma velocidade quase indetectável.🩸{+30k de ck para ir a um local em curto alcance; +70k de ck para ir a um local a média distância e +100k de ck para ir a um local a longa distância}🩸{Ela é realizada usando chakra para vitalizar temporariamente o corpo e se mover em velocidades extremas e escapar de Atks até o Rank 3}.||4x</p>
+            <p>Preço: 60.000.000</p>
+            <hr>
+
             <p>Técnica da Palma Mística</p>
             <p>Rank: A</p>
             <p>Def: Regeneração</p>
             <p>Ck p/uso: 35.000</p>
-            <p>|| Este ninjutsu médico permite ao usuário acelerar o processo de cura natural do corpo, enviando chakra de suas mãos em uma ferida ou aflições das partes do corpo. {Pode Regenerar de atks até Ilimitados; Necessita pagar +90k de Ck p/Regenerar de Globais, demorando 2 turnos para ser completa}.||5x</p>
-            <p>Preço: 10.000.000</p>
+            <p>|| Este ninjutsu médico permite ao usuário acelerar o processo de cura natural do corpo, enviando chakra de suas mãos em uma ferida ou aflições das partes do corpo.🩸{Pode Regenerar de atks até Ilimitados; Não funciona com globais}.||5x</p>
+            <p>Preço: 220.000.000</p>
             <hr>
-            <p>Transferência de Chakra</p>
-            <p>Rank: A</p>
-            <p>Suplementar</p>
-            <p>Ck p/uso: Variável</p>
-            <p>|| Essa técnica foi originalmente criada por Hagoromo Ōtsutsuki, a fim de "ligar" as energias espirituais de cada pessoa viva. Sua intenção era para que pudesse ser usada para construir e manter a paz através de sua religião de ninshū, mas esta técnica acabou se tornando mais uma ferramenta para a guerra, quando a humanidade armou o chakra. Essa técnica é utilizada por muitos shinobi, cada um deles mostrando uma maneira diferente de uso. {Limite de transferência: 2kk de Ck}.||3x</p>
-            <p>Preço: 10.000.000</p>
-            <hr>
-            <p>Bofetada Abrupta</p>
-            <p>Rank: C</p>
-            <p>Atk: Letal</p>
-            <p>Ag p/uso: 9.000</p>
-            <p>|| O usuário dá um forte e inesperado tapa no rosto de seu oponente, que o derruba ou o lança para longe. (Qualquer método de escapatória escapa).||5x</p>
-            <p>Preço: 5.000.000</p>
-            <hr>
-            <p>Chute em Míssil</p>
-            <p>Rank: C</p>
-            <p>Atk: Letal</p>
-            <p>Ag p/uso: 20.000</p>
-            <p>|| Karin corre contra o oponente e pula com ambos os pés contra o peito dele, lançando-o a metros de distância no chão. O impacto é ainda maior se bater na parede, já que ela possui direcionamento vertical. (Teleportes e Teletransportes Escapam).||5x</p>
-            <p>Preço: 10.000.000</p>
-            <hr>
-            <p>Modo Médico</p>
+
+            <p>Regeneração em vigor</p>
             <p>Rank: S</p>
-            <p>Atk: +2.000.000</p>
-            <p>Def: +2.000.000</p>
-            <p>Hp: Regeneração</p>
-            <p>Ag: +2.000.000</p>
-            <p>Ck: +2.000.000</p>
-            <p>Ck p/Ativar: 110.000</p>
-            <p>Ck p/Turno: 200.000</p>
-            <p>|| Este modo envolve o usuário em um fluxo de chakra branco e lhes permite curar-se constantemente no meio da batalha, ao mesmo tempo, aumentando a sua força e velocidade. Com o tempo, este modo consome o chakra do usuário até que finalmente desaparece por si só. {Só pode ser afetado por Jutsus Rank: S ou superior; A Regeneração desse modo não funciona com dimensional}.||1x</p>
-            <p>Preço: 20.000.000</p>
+            <p>Regeneração</p>
+            <p>Ck p/uso: 250.000</p>
+            <p>Hp p/uso: 500.000</p>
+            <p>||A Regeneração de Vigor é uma habilidade única de Karin, que ela herdou de sua mãe. Essa habilidade foi muito cobiçada por Kusagakure, que estava tendo muitas baixas durante as guerras e não tinha meios para curar seus feridos.Ao ter a sua pele mordida e seu chakra Uzumaki sugado, o usuário pode curar as feridas dos outros, bem como as de si mesmo. Esta habilidade foi mostrada sendo capaz de curar até mesmo feridas mortais em um curto período de tempo, e é capaz de energizar rapidamente aqueles que o usuário cura.🩸{Regenera ferimentos letais e ilimitados instantâneamente}.||8x</p>
+            <p>Preço: 330.000.000</p>
             <hr>
-            <p>Super Bofetada Abrupta</p>
+
+            <p>Chute Míssil</p>
+            <p>Rank: D</p>
+            <p>Atk: Letal</p>
+            <p>Ag p/uso: 50.000</p>
+            <p>[Necessário Curta distância]</p>
+            <p>|| O Chute Míssil (ミサイルキック, Misairu Kikku) é uma técnica caracterizada por Karin Kanzuki, personagem da série Street Fighter. Neste movimento, Karin realiza um salto para frente, executando uma voadora com ambos os pés direcionados ao rosto do adversário o derrubando no chão,deixando o mesmo inconsciente.🩸{Quando utilizado com sucesso; o usuário pode combar com uma técnica adicional sem que o oponente possa defender}🩸(Teleportes e Teletransportes Rank 2 escapam).||3x</p>
+            <p>Preço: 60.000.000</p>
+            <hr>
+
+            <p>Tapa com Ardência</p>
             <p>Rank: B</p>
-            <p>Atk: 2x Letal</p>
+            <p>Atk:  2× Letal</p>
             <p>Ag p/uso: 25.000</p>
-            <p>|| Karin dá um tapa em seu oponente a fim de anexar um papel explosivo a seu rosto. Quando o oponente cai longe, o selo é detonado automaticamente. (Teleportes e Teletransportes Escapam).||5x</p>
-            <p>Preço: 8.000.000</p>
+            <p>|| Karin se aproxima rapidamente do oponente e inicia a sequência com uma série de chutes diretos e rápidos,  direcionados às pernas, atingindo pontos específicos para causar desequilíbrio. Em seguida, ela desferre uma sucessão de murros no peito, aplicados com força e precisão, interrompendo qualquer tentativa de reação. Por fim, ela finaliza o ataque com um tapa lateral, direcionado ao rosto, que gera impacto suficiente para projetar o oponente para trás, encerrando a investida com eficiência. (Teleportes e Teletransportes Rank 4 escapam).||5x</p>
+            <p>Preço: 150.000.000</p>
             <hr>
+
+            <p>Modo médico</p>
+            <p>Rank: A</p>
+            <p>Atk: +3.000.000</p>
+            <p>Def: +3.000.000</p>
+            <p>Hp: Regeneração</p>
+            <p>Ag: +3.000.000</p>
+            <p>Ck: +3.000.000</p>
+            <p>Ck p/Ativar: 75.000</p>
+            <p>Ck p/Turno: 150.000</p>
+            <p>|| Este modo envolve o usuário em um fluxo de chakra branco e lhes permite curar-se constantemente no meio da batalha, ao mesmo tempo, aumentando a sua força e velocidade. Com o tempo, este modo consome o chakra do usuário até que finalmente desaparece por si só, apesar do usuário ou, mais especificamente, Sakura e Ino, poderem cancelá-lo sempre que desejar. Shizune e Karin, no entanto, não podem.🩸{Quando ativo reduz um turno em técnicas de cura}🩸{Quando ativo o usuário têm movimentos no mínimo rank 4; Ao custo de 100k de Ck o usuário se regenera de ataques letais e ilimitados.6x; Ao custo de 30k de Ag o usuário se move a rank 3.}.||1x</p>
+            <p>Preço: 220.000.000</p>
+            <hr>
+
             <p>Pontapé Serial</p>
-            <p>Rank: B</p>
-            <p>Atk: Letal</p>
-            <p>Ag p/uso: 30.000</p>
-            <p>|| O usuário chuta seu oponente várias vezes em rápida sucessão e termina com um chute poderoso que envia o adversário à voo. (Teleportes e Teletransportes Escapam).||5x</p>
-            <p>Preço: 5.000.000</p>
+            <p>Rank: D</p>
+            <p>Atk: 4x Letal</p>
+            <p>Ag p/Uso: 45.000</p>
+            <p>|| O lutador desfere vários chutes em rápida sucessão, cada golpe fluindo para o próximo com precisão e força. A velocidade dos ataques deixa o oponente incapaz de reagir ou se defender adequadamente. Ao final da sequência, Karin concentra toda sua energia em um chute poderoso, que acerta o alvo em cheio, lançando o adversário pelos ares em um voo curto, mas impressionante. (Teleporte e Teletransporte Rank 3 escapam).||5x</p>
+            <p>Preço: 60.000.000</p>
             <hr>
-            <p>Formação do Quadrado Kagura</p>
+
+            <p>Técnica de Recuperação</p>
             <p>Rank: A</p>
-            <p>Def: Suplementar</p>
-            <p>Ck p/uso: 45.000</p>
-            <p>|| Karin se envolve em uma esfera luminosa de tom rosado a fim de se defender. {Imobiliza quem fizer curto e médio alcance com Karin} 👓 (Ativação: Rank 3; dura 4 Turnos).|| 3x</p>
-            <p>Preço: 10.000.000</p>
+            <p>Regeneração</p>
+            <p>Ck p/ativar: 100.000</p>
+            <p>Ck p/turno: 50.000</p>
+            <p>|| A Técnica de Recuperação é um ninjutsu médico que consiste no usuário produzir chakra curativo ao realizar um selo de mão e então liberá-lo nas proximidades como uma barreira. Aliados que estiverem dentro do perímetro da barreira, incluindo o próprio usuário, terão sua barra de saúde restaurada. Karin utiliza uma forma aprimorada deste jutsu, a Super Recuperação (超回復, Chou Kaifuku), que exibe uma capacidade de cura superior ao ponto de recuperar completamente a barra de saúde de aliados, mesmo que esteja quase esgotada.🩸{Quando ativo, barreira tem sua área de médio alcance. Regenera de ataques letais instantâneamente turno, ilimitado em 1 turno e globais em 2 turnos.}.||5x</p>
+            <p>Preço: 220.000.000</p>
             <hr>
-            <p>Regeneração de Vigor</p>
-            <p>Rank: A</p>
-            <p>Def: Regeneração</p>
-            <p>Ck p/uso: 20.000</p>
-            <p>Hp p/uso: 15.000</p>
-            <p>|| Ao ter a sua pele mordida e seu chakra Uzumaki sugado, o usuário pode curar as feridas dos outros, bem como as de si mesmo. Esta habilidade foi mostrada sendo capaz de curar até mesmo feridas mortais em um curto período de tempo, e é capaz de energizar rapidamente aqueles que o usuário cura. (Não Regenera de Incalculáveis, Atks que anulam regeneração ou Globais) 👓 {Com Modo Médico Ativo, É Possível Se Regenerar de Globais}.|| 5x</p>
-            <p>Preço: 15.000.000</p>
-            <hr>
-            <p>Habilidade Sensorial  Kagura Shingan</p>
+
+            <p>Personificação de Chakra</p>
             <p>Rank: S</p>
-            <p>Def: Sensorial</p>
-            <p>Ck p/Ativar: 15.000</p>
-            <p>|| A habilidade sensorial de Karin permite detectar assinaturas de chakra a enormes distâncias com extrema precisão. Diferente de sensores normais, ela consegue sentir chakra passivamente, sem precisar concentrar energia antes. {Identificar pessoas específicas pelo chakra; Detectar quantidades e intensidade de chakra; Rastrear alvos a grandes distâncias os localizando em qualquer lugar dentro a dimensão atual; Perceber Genjutsus.} 👓 {+200k de CK pode ocultar o próprio chakra para não ser detectada por sensoriais inimigos, nessa forma somente Sensorial negativo pode reagir ou detectar seus movimentos, no entanto, não é possível usar outros Jutsus neste estado}.|| 1x</p>
-            <p>Preço: 25.000.000</p>
-            <hr>
-            <p>Correntes Adamantinas</p>
-            <p>Rank: S</p>
-            <p>Atk/Def: Ilimitado/selamento</p>
-            <p>Ck p/ativar: 200.000</p>
-            <p>|| Essa é a versão ofensiva usada por Karin, derivada das Correntes Adamantinas originais. Em vez de focar apenas em selamento, ela utiliza as correntes para ataque direto, esmagando e destruindo alvos massivos. { +100k de CK As correntes podem crescer de tamanho ficando multi-direcional para golpear múltiplos inimigos; ao Imobilizar alguém o  chakra é neutralizado; pode destruir estruturas enormes com força bruta rompendo despesas inferiores a Ilimitado} 👓 (Teleporte e Teletransportes Rank 3 escapam).|| 3x</p>
-            <p>Preço: 45.000.000</p>
-            <!-- fim conteúdo -->
+            <p>Suplementar</p>
+            <p>Ck p/Ativar: 200.000</p>
+            <p>Ck p/Turno: 50.000</p>
+            <p>|| A Personificação de Chakra é uma rara técnica utilizada com a finalidade de distorcer a forma como ninjas tipo sensor detectam o chakra do usuário e de seus colegas. Essa habilidade permite ao usuário disfarçar seu chakra, podendo suprimi-lo ao ponto de torná-lo completamente indetectável. Isso torna impossível para os ninjas tipo sensor rastreá-lo através do chakra. Como notado por Shikamaru, esta técnica é muito útil no sentido de permitir que o usuário se infiltre na área inimiga sem ser detectado.🩸{Quando ativo, o usuário só pode ser localizado visualmente tendo seu chakra oculto no meio do campo de batalha, no entanto quando está em êxito técnicas sensoriais e olho de Kagura se desativam}🩸(Quando atacar somente Teletransportes e Teleportes com rank 3 escapam.).||3x</p>
+            <p>Preço: 330.000.000</p>
+
         </div>
     </main>
+
+    <footer class="footer footer-center p-4 bg-base-300 text-base-content mt-10">
+        <aside>
+            <p>Copyright © 2026 - Todos os direitos reservados por Tayo to Tsuki</p>
+        </aside>
+    </footer>
 </body>
+
 </html>
