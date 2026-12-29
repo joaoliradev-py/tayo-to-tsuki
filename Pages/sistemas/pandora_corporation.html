@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pandora Corporation (Ferraria) - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="flex flex-col bg-base-100 rounded-xl p-6 md:p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90 gap-6">
+            <h1 class="text-3xl font-black text-center mb-1 uppercase tracking-tighter">🏢 Pandora Corporation</h1>
+            <p class="text-center font-mono opacity-60 mb-4">```Comércio, Fabricação e Exploração```</p>
+
+            <div class="flex flex-col gap-6 text-left">
+
+                <!-- 1º Andar — Ferraria -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">⚒️ 1º Andar — Ferraria</h2>
+                    <hr>
+                    <p>Local destinado à comercialização e fabricação de armas.</p>
+                    <p>• Venda de armas convencionais e especiais.</p>
+                    <p>• Fabricação de armas sob encomenda.</p>
+                    <p>• Personalização e aprimoramento de equipamentos.</p>
+                </div>
+
+                <!-- 2º Andar — Pet Shop -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">🐾 2º Andar — Pet Shop</h2>
+                    <hr>
+                    <p>Local destinado à comercialização e criação de animais.</p>
+                    <p>• Venda de pets.</p>
+                    <p>• Encomendas de animais específicos.</p>
+                </div>
+
+                <!-- 3º Andar — Concessionária -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">🚘 3º Andar — Concessionária</h2>
+                    <hr>
+                    <p>Local destinado à comercialização de meios de transporte.</p>
+                    <p>• Venda de automóveis.</p>
+                    <p>• Encomendas de veículos específicos.</p>
+                    <p>• Negociação de veículos especiais.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- 4º Andar — Dungeon -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">☠️ 4º Andar — Dungeon</h2>
+                    <hr>
+                    <p>Uma estrutura misteriosa dividida em três andares, cada um possuindo sua própria história, enigmas, charadas, NPCs e desafios.</p>
+
+                    <p class="font-bold text-error mt-2">🩸 1º Andar — Crossed</p>
+                    <p>Um ambiente contaminado pela doença Crossed, repleto de shinobis que tentaram atravessar a Dungeon, mas acabaram infectados e se tornaram parte daquele cenário de horror.</p>
+
+                    <p class="font-bold mt-2">⚫ 2º Andar — Gantz</p>
+                    <p>Um ambiente misterioso inspirado no universo Gantz, repleto de desafios, enigmas e acontecimentos inexplicáveis. Os exploradores precisarão descobrir como sobreviver e avançar.</p>
+
+                    <p class="font-bold mt-2">☠️ 3º Andar — ???</p>
+                    <p>O último andar. Ninguém sabe o que habita aquele lugar, tampouco o que aguarda aqueles que conseguirem chegar até lá.</p>
+
+                    <p class="font-semibold text-amber-400 mt-2">🎁 Recompensa Final: Aqueles que conseguirem concluir a Dungeon encontrarão uma surpresa inimaginável.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Regras da Dungeon -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">📜 Regras da Dungeon</h2>
+                    <hr>
+                    <p>• Necessário um grupo de <strong>5 jogadores</strong> para iniciar a exploração.</p>
+                    <p>• Cada shinobi poderá utilizar apenas <strong>10 jutsus</strong> durante toda a Dungeon.</p>
+                    <p>• O chakra não será recuperado após o encerramento de uma luta.</p>
+                    <p>• Os recursos utilizados deverão ser administrados durante toda a exploração.</p>
+                    <p>• Mortes dentro da Dungeon resultarão em <strong>zeramento de ryos e atributos</strong>.</p>
+                    <p>• A exploração deverá respeitar a sequência dos andares.</p>
+                    <p>• A conclusão dependerá da resolução dos enigmas, desafios e confrontos apresentados.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p class="text-center font-bold tracking-wide">PANDORA CORPORATION</p>
+                <p class="text-center italic opacity-80">Você pode encontrar tudo o que procura. Mas cuidado com aquilo que pode encontrar procurando.</p>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

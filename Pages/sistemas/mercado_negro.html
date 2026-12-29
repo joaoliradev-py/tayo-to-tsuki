@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Negro - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/execucao.jpg)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="flex flex-col bg-base-100 rounded-xl p-6 md:p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90 gap-6">
+            <h1 class="text-3xl font-black text-center mb-1 uppercase tracking-tighter">🏴‍☠️ Mercado Negro</h1>
+            <p class="text-center font-mono opacity-60 mb-4">```Rede Clandestina de Comércio e Empréstimos```</p>
+
+            <div class="flex flex-col gap-6 text-left">
+
+                <!-- Visão Geral -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🩸 Mercado Negro</h2>
+                    <hr>
+                    <p>Uma rede clandestina de comércio espalhada pelos caminhos, onde não existem leis, hierarquias ou restrições. Tudo possui um preço e qualquer coisa pode ser negociada, desde que exista alguém disposto a pagar.</p>
+
+                    <p class="font-bold text-primary mt-2">Mercadorias disponíveis:</p>
+                    <p>• Dōjutsus.</p>
+                    <p>• Sangues, corpos, órgãos e partes corporais.</p>
+                    <p>• Animais raros e criaturas especiais.</p>
+                    <p>• Armas, equipamentos e ferramentas ninja.</p>
+                    <p>• Pergaminhos e itens especiais.</p>
+                    <p>• Informações, segredos e localizações.</p>
+                    <p>• Pessoas, prisioneiros e mercenários.</p>
+                    <p>• Contratos de assassinato, sequestro e espionagem.</p>
+                    <p>• Sistemas.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Funcionamento -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⏳ Funcionamento</h2>
+                    <hr>
+                    <p>• O link do mercado será liberado em seu respectivo caminho.</p>
+                    <p>• O mercado abrirá <strong>2 vezes por semana</strong>.</p>
+                    <p>• As datas e os horários serão anunciados no Quadro Global.</p>
+                    <p>• Cada abertura terá duração de <strong>3 horas</strong>.</p>
+                    <p>• Após esse período, o acesso será encerrado.</p>
+                    <p>• Caso um jogador venda seu próprio Dōjutsu, ficará impossibilitado de utilizá-lo pelo período de <strong>7 dias</strong>.</p>
+                    <p class="text-warning font-semibold mt-2">☠️ Regra de Fechamento: Quem permanecer dentro do mercado no momento do fechamento será transformado em mercadoria, ficando disponível para negociação e venda.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Empréstimos -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">💰 Empréstimos</h2>
+                    <hr>
+                    <p>O Mercado Negro também oferece empréstimos para jogadores e organizações.</p>
+                    <p>• Os valores serão definidos durante a negociação.</p>
+                    <p>• Os juros serão negociáveis entre credor e devedor.</p>
+                    <p>• O prazo de pagamento deverá ser estabelecido no acordo.</p>
+                    <p>• O não pagamento poderá resultar em cobranças, apreensão de bens ou inclusão do devedor no estoque do mercado. <em>(Coisas sobrenaturais acontecem com aqueles que não pagam)</em></p>
+
+                    <p class="font-bold mt-2">Registro:</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>Devedor:
+Credor:
+Valor:
+Juros:
+Prazo:
+Total da dívida:</code></pre>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Ausência de Leis -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⚖️ Ausência de Leis</h2>
+                    <hr>
+                    <p>Dentro do Mercado Negro não existem patentes, títulos ou proteção por parte das vilas. Qualquer indivíduo poderá negociar, comprar, vender ou contratar serviços clandestinos.</p>
+                    <p class="text-center italic opacity-80 mt-2">No Mercado Negro, tudo está à venda. Inclusive aqueles que acreditam estar apenas comprando.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

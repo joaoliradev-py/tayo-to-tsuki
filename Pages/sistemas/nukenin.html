@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Nukenin - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/execucao.jpg)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="flex flex-col bg-base-100 rounded-xl p-6 md:p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90 gap-6">
+            <h1 class="text-3xl font-black text-center mb-1 uppercase tracking-tighter">💀 Sistema de Nukenin</h1>
+            <p class="text-center font-mono opacity-60 mb-4">```Ninja Renegado, Organizações e Comandos Criminosos```</p>
+
+            <div class="flex flex-col gap-6 text-left">
+
+                <!-- Introdução -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">💀 Nukenin — Ninja Renegado</h2>
+                    <hr>
+                    <p>Nukenins são shinobis que abandonaram suas respectivas vilas, rompendo seus vínculos e deixando de responder às autoridades que anteriormente os comandavam. Geralmente, tornam-se criminosos procurados, mercenários ou integrantes de organizações independentes, agindo conforme seus próprios interesses.</p>
+
+                    <p class="font-bold text-primary mt-2">💀 Vantagens e características</p>
+                    <p><strong>1. Liberdade Total:</strong> Não possuem obrigações com nenhuma vila e podem circular por territórios, países e organizações por conta própria e risco.</p>
+                    <p><strong>2. Risco Máximo:</strong> Caso executem alguém: mandam diretamente para a academia (caso vençam).</p>
+                    <p><strong>3. Mercenários:</strong> Podem oferecer serviços, cobrar por proteção, realizar contratos e estabelecer acordos com vilas, países e organizações.</p>
+                    <p><strong>4. Acesso aos Comandos:</strong> Possuem acesso aos comandos exclusivos de atividades criminosas e operações independentes.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Como se tornar Nukenin -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⚔️ Como se Tornar Nukenin</h2>
+                    <hr>
+                    <p><strong>Requisito:</strong> Executar um membro ativo da própria vila que possua a mesma patente.</p>
+                    <p>Caso não existam membros da mesma patente disponíveis, será seguida a seguinte ordem de prioridade:</p>
+                    <p class="font-semibold">Título Especial &gt; Kage &gt; Conselho &gt; Feudal.</p>
+
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>"/Executar @Fulano"
+
+⏳ 5 minutos p/Defender
+
+@Adms</code></pre>
+
+                    <p>Após a vitória, o jogador deverá realizar uma cena obrigatória riscando sua bandana, oficializando sua deserção. A ausência da cena resultará em prisão.</p>
+                    <p>• Caso apenas um jogador tente desertar, o confronto será exclusivamente entre ele e seu alvo, sem interferências externas.</p>
+                    <p>• Caso vários jogadores tentem desertar utilizando o mesmo comando, todos os membros da vila poderão participar da defesa.</p>
+                    <p><em><strong>Restrições:</strong> Apenas jogadores a partir de Chunnin poderão se tornar Nukenins. A deserção também libera o acesso à Loja Jounnin.</em></p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Organizações -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🏴 Organizações e Afiliações</h2>
+                    <hr>
+                    <p>Nukenins poderão fundar ou integrar organizações independentes, seguindo o exemplo de grupos como a Akatsuki.</p>
+                    <p class="font-bold text-primary mt-2">Requisitos para criação:</p>
+                    <p>• Mínimo de 2 integrantes.</p>
+                    <p>• Líder oficialmente definido.</p>
+                    <p>• Símbolo ou imagem representativa.</p>
+                    <p>• Nome da organização.</p>
+                    <p>• Objetivo estabelecido, podendo ser simples ou complexo.</p>
+                    <p>Os integrantes poderão substituir a antiga afiliação de seus cards pelo nome da organização.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Card de Apresentação -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🪪 Card de Apresentação — Nukenin</h2>
+                    <hr>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>Nome:
+Rank:
+Patente:
+Afiliação:
+Atributos: 33kk
+Kanji + Título da Organização (caso possua):</code></pre>
+                    <p class="font-bold text-primary mt-2">Observações:</p>
+                    <p>• O jogador poderá manter o título que possuía antes da deserção.</p>
+                    <p>• A antiga vila poderá permanecer como referência histórica, mas deverá aparecer riscada no card de apresentação.</p>
+                    <p>• Caso integre uma organização, deverá utilizar o nome dela como afiliação.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Sequestro -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⛓️ Sequestro</h2>
+                    <hr>
+                    <p>Comando utilizado para capturar shinobis, transportando-os contra sua vontade. Pode envolver resgates, negociações, interrogatórios, extração de informações e experimentos.</p>
+                    <p class="font-bold text-primary mt-2">Regras:</p>
+                    <p>• O alvo não poderá realizar a própria defesa caso esteja sendo capturado por uma ação válida.</p>
+                    <p>• Apenas aliados presentes poderão intervir na tentativa de captura.</p>
+                    <p>• O sequestrador deverá possuir condições coerentes para realizar a captura.</p>
+                    <p>• Caso nenhum aliado consiga impedir a ação, o alvo será considerado capturado.</p>
+                    <p>• O sequestrador deverá determinar o destino e as condições da captura.</p>
+                    <p>• O comando somente poderá ser utilizado contra personagens acompanhados.</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>"/Sequestrar @Fulano"
+
+⏳ 5 minutos p/Defender
+
+@Adms</code></pre>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Roubo -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">💰 Roubo</h2>
+                    <hr>
+                    <p>Comando utilizado para tomar posse de objetos, equipamentos, armas, ferramentas ninja, pergaminhos, ryōs e demais propriedades pertencentes a outros personagens.</p>
+                    <p class="font-bold text-primary mt-2">Regras:</p>
+                    <p>• O ladrão deverá especificar exatamente o que pretende roubar.</p>
+                    <p>• O alvo poderá se defender normalmente.</p>
+                    <p>• Aliados presentes poderão interferir.</p>
+                    <p>• Caso o ladrão vença, poderá tomar posse do objeto especificado.</p>
+                    <p>• Caso o alvo vença, a tentativa será impedida.</p>
+                    <p>• Métodos furtivos poderão ser utilizados mediante uma cena detalhada.</p>
+                    <p>• O ladrão terá 5 minutos para executar a ação furtiva.</p>
+                    <p>• O alvo deverá possuir alguma possibilidade coerente de perceber e reagir à tentativa.</p>
+                    <p>• Armas lendárias, itens especiais e ferramentas ninja deverão respeitar suas respectivas regras de aquisição e utilização.</p>
+                    <p>• Liberado roubar NPC.</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>"/Roubar @Fulano"
+
+Objeto:
+
+Condições: Luta × Furtividade
+
+⏳ 5 minutos p/Defender
+
+@Adms</code></pre>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Invasão -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🏯 Invasão</h2>
+                    <hr>
+                    <p>Comando utilizado para invadir vilas, esconderijos, bases militares, instalações, territórios de clãs e demais estruturas controladas por shinobis ou organizações.</p>
+                    <p class="font-bold text-primary mt-2">Regras:</p>
+                    <p>• O comando afetará diretamente o local invadido e seus ocupantes.</p>
+                    <p>• Jogadores presentes poderão participar da defesa.</p>
+                    <p>• Os defensores poderão formar grupos para proteger o território.</p>
+                    <p>• O invasor deverá estabelecer seus objetivos antes do início da operação.</p>
+                    <p>• Barreiras, selamentos, sensores e técnicas defensivas poderão dificultar a invasão.</p>
+                    <p>• O resultado do confronto determinará as consequências da operação.</p>
+
+                    <p class="font-bold text-primary mt-2">Caso os invasores vençam:</p>
+                    <p>• Armas, equipamentos e pergaminhos poderão ser roubados.</p>
+                    <p>• Documentos e informações confidenciais poderão ser obtidos.</p>
+                    <p>• Instalações poderão ser destruídas.</p>
+                    <p>• Prisioneiros poderão ser libertados.</p>
+                    <p>• Shinobis poderão ser capturados.</p>
+                    <p>• Recursos e propriedades poderão ser saqueados.</p>
+                    <p>• A influência política e militar da vila poderá ser afetada.</p>
+
+                    <p class="font-bold text-primary mt-2">Caso os defensores vençam:</p>
+                    <p>• A invasão será interrompida.</p>
+                    <p>• Os invasores poderão ser derrotados ou expulsos.</p>
+                    <p>• Os defensores poderão capturar os invasores.</p>
+                    <p>• Consequências poderão ser aplicadas conforme o resultado do confronto.</p>
+
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>"/Invadir [Nome da Vila/Local]"
+
+Objetivo:
+
+⏳ 10 minutos p/Defender
+
+@Adms</code></pre>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Dominação Territorial -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">👑 Dominação Territorial</h2>
+                    <hr>
+                    <p>Comando utilizado para conquistar e assumir o controle de vilas, territórios, instalações, esconderijos e regiões pertencentes a outras organizações ou autoridades shinobi.</p>
+                    <p class="font-bold text-primary mt-2">Regras:</p>
+                    <p>• O jogador ou organização deverá declarar formalmente a intenção de domínio.</p>
+                    <p>• A vila, organização, clã ou autoridade responsável pelo território poderá organizar sua defesa.</p>
+                    <p>• A disputa ocorrerá através de um conflito oficial.</p>
+                    <p>• Barreiras, selamentos e técnicas defensivas poderão ser utilizados.</p>
+                    <p>• Caso os invasores vençam, o território poderá passar para seu controle.</p>
+                    <p>• Caso os defensores vençam, a tentativa de domínio será anulada.</p>
+                    <p>• O novo controlador poderá exercer os direitos territoriais estabelecidos pelo sistema.</p>
+                    <p>• A conquista de vilas e territórios importantes estará sujeita à aprovação administrativa.</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>"/Dominar [Nome do Território]"
+
+⏳ 15 minutos p/Defender
+
+@Adms</code></pre>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Trap -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">🪤 Trap — Armadilhas e Emboscadas</h2>
+                    <hr>
+                    <p>Comando utilizado para preparar armadilhas e emboscadas em vilas, florestas, estradas, edifícios, esconderijos e demais territórios.</p>
+                    <p class="font-bold text-primary mt-2">Regras:</p>
+                    <p>• A armadilha deverá ser preparada previamente através de uma cena.</p>
+                    <p>• O jogador deverá informar o local e o funcionamento da armadilha.</p>
+                    <p>• Toda armadilha deverá possuir uma condição de ativação.</p>
+                    <p>• Poderá ser utilizada contra shinobis, organizações, invocações e demais alvos.</p>
+                    <p>• O alvo poderá reagir conforme suas capacidades de percepção, velocidade e habilidades.</p>
+                    <p>• Selamentos, explosivos, fios ninja, venenos, barreiras e técnicas poderão compor a armadilha, respeitando suas regras.</p>
+                    <p>• Não serão permitidas armadilhas com efeitos inevitáveis sem justificativa.</p>
+                    <p>• A efetividade dependerá da preparação, das condições de ativação e das possibilidades de reação do alvo.</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>"/Trap"
+
+Local:
+
+Efeito:
+
+Preparação:
+
+Condição de ativação:
+
+@Adms</code></pre>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <p class="text-center italic opacity-80">O mundo ninja não possui leis para aqueles que abandonaram suas vilas. Entretanto, a liberdade dos renegados possui um preço: qualquer território pode se tornar seu campo de batalha, e qualquer shinobi pode se tornar seu caçador.</p>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
