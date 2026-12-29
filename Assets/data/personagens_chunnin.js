@@ -77,7 +77,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Danzou Shimura",
     "img": "https://static.wikia.nocookie.net/naruto/images/0/08/Danzo_Shimura.png/revision/latest?cb=20130505010755&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/d/danzou_chu.html"
   },
   {
     "name": "Darui",
@@ -537,7 +537,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Tsunade Senju",
     "img": "https://static.wikia.nocookie.net/naruto/images/e/e1/Aparência_de_Tsunade.png/revision/latest?cb=20230831124219&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/t/tsunade_chu.html"
   },
   {
     "name": "Urashiki Ōtsutsuki",

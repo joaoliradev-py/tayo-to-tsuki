@@ -1,1433 +1,431 @@
-Kakashi Hatake (はたけカカシ, Hatake Kakashi) é um shinobi de Konohagakure. Ele recebeu um Sharingan de seu ex-companheiro de equipe, Obito Uchiha, quando era mais jovem, fazendo-o ser conhecido como Kakashi o Ninja Copiador (コピー忍者のカカシ, Kopī Ninja no Kakashi) e Kakashi do Sharingan (写輪眼のカカシ, Sharingan no Kakashi). Seu prodigioso talento, habilidades e destreza com o Sharingan fizeram dele um dos mais capazes ninjas da aldeia, sendo reconhecido em todo o mundo ninja. Logo um tempo após a Quarta Guerra Mundial Shinobi, Kakashi ocupa o cargo público como o Sexto Hokage (六代目火影, Rokudaime Hokage; Literalmente significa "Sexta Sombra do Fogo"
+Tsunade (綱手) é uma dos Sannin Lendários de Konohagakure. Embora seja considerada a kunoichi mais forte do mundo e a maior ninja médica, Tsunade abandonou a vida de shinobi por muitos anos em busca de outros objetivos. Ela acaba sendo convencida a voltar para Konoha e se torna a Quinta Hokage (五代目火影, Godaime Hokage; literalmente significa: "Quinta Sombra do Fogo"), onde ela usa sua força para reprimir os inimigos da vila e seu conhecimento médico para manter os moradores a salvo. Eventualmente, ela renuncia de seu cargo e passa sua posição para Kakashi Hatake.
 
-*Loja Gennin*
-
-Força Sobre-Humana
-
-Rank: A
-
-Suplementar
-
-Ck p/Uso: 50.000
-
-|| Utilizando o chakra, é possível aumentar a capacidade física do usuário momentaneamente e, quanto mais habilidoso é o ninja em converter o chakra, mais ele é capaz de elevar sua capacidade física em pouco tem. 🌀 {Multiplica atk/def do usuário por 2}.||5x
-
-Valor: 1.000.000
-
-Chidori
-
-Rank: A
-
-Atk: Ilimitado
-
-Ag p/uso: 25.000
-
-Ck p/uso: 30.000
-
-|| Esta técnica canaliza uma grande quantidade de chakra de Liberação de Relâmpago na mão do usuário. A quantidade de chakra é tão grande que se torna visível. A alta concentração de energia elétrica produz um som que lembra muitos pássaros cantando. Esta técnica é classificada como uma técnica de assassinato por causa da velocidade a que ela é realizada, Kakashi observou que ele criou esta técnica por causa de sua incapacidade de combinar a transformação da forma do Rasengan com sua mudança de relâmpago na natureza de chakra. 🌀 (Teleporte e Teletransporte Escapa).||4x
-
-Preço: 8.000.000 
-
-Dança Selvagem do Fluxo de Fogo
-
-Rank: B
-
-Atk: Letal
-
-Ag p/uso: 30.000
-
-|| Trata-se de uma técnica que incorpora o uso simultâneo de várias habilidades do taijutsu. O usuário inicia com um chute, seguido por um soco e outro chute. 🌀 (Teleporte e teletransporte escapam).||5x
-
-Preço: 3.000.000
-
-
-Lâmina da Luz Branca
-
-Rank: A
-
-Atk: 3xLetal
-
-Ag p/uso: 35.000
-
-[Necessita de Sabre de Chakra da Luz Branca] 
-
-|| Usando o Sabre de Chakra da Luz Branca, o usuário desfere um poderoso corte diagonal descendente, que deixa um rastro de chakra branco. 🌀 (Teleporte e teletransporte escapa).||4x
-
-Preço: 3.000.000
-
-
-Sabre de Chakra da Luz Branca
-
-Rank: C
-
-Atk: Letal
-
-Ag p/Empunhar: 60.000
-
-|| O Sabre de Chakra da Luz Branca foi um Tantō que originalmente pertencia a Sakumo Hatake, que passou para seu filho, Kakashi. Foi um tantō que possuía uma lâmina reta com um pequeno circulo à guarda mão. Ele exalava um traço branco de chakra, quando era balançado, dando assim a Sakumo o título de "Presa Branca da Folha" 木ノ葉の白い牙, Konoha no Shiroi Kiba. 🌀 {Pode ser utilizada de forma suplementar em taijutsus; Cada atk com o Sabre gasta 30k Ag}.||1x
-
-Preço: 6.000.000
-
-Liberação de Fogo: Técnica da Grande Bola de Fogo
-
-Rank: C
-
-Atk: Ilimitado/Multi-Direcional 
-
-Ck p/uso: 35.000
-
-|| Após formar os selos de mão necessários, o usuário amassa seu chakra dentro do corpo e o converte em natureza de fogo e, em seguida, o expulsa da boca. O fogo expelido pode tomar a forma de uma esfera de fogo maciça ou de um lança-chamas contínuo. O alcance do ataque é alterado através do controle do volume de chakra que está sendo reunido. As chamas lançadas vão engolir o seu alvo, e deixar uma cratera na superfície da terra. 🌀 (Teleporte e teletransporte escapam).||5x
-
-Preço: 5.000.000
-
-Liberação de Terra: Corte da Presa de Broca
-
-Rank: C
-
-Atk: Letal
-
-Ag p/uso: 45.000
-
-|| Aproveitando-se de uma manobra surpresa, o usuário, em um momento de distração do oponente, executa um soco vindo do chão. O usuário também pode utilizar uma kunai ao invés do soco para aumentar a fatalidade da técnica. 🌀 (Teleporte e teletransporte com sensorial ativo escapam).||5x
-
-Preço: 3.000.000
-
-Ataque do Parafuso de Relâmpago
+Byakugou no In
 
 Rank: S
 
-Atk: 3xLetal
-
-Ag p/uso: 80.000
-
-|| O usuário soca o oponente duas vezes com o seu punho. Logo em seguida, lança-o para o alto. O usuário, então, salta para cima dele e soca-o novamente, lançando-o para baixo. Em seguida, o usuário desabilita o oponente com grande shuriken vinda do alto, aterrando vários golpes poderosos e girando semelhante a uma broca, perfurando o oponente no chão. 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 4.000.000
-
-Técnica de Invocação: Ninken
-
-Rank: S
-
-Atk: 9.000.000
-
-Def: 6.000.000
-
-Hp: 7.000.000
-
-Ag: 11.000.000
-
-Ck: 8.000.000
-
-Ck p/Invocar: 300.000
-
-|| Ninken (忍犬; literalmente significa "Cães Ninja") são essencialmente cães que têm elevados sentidos e habilidades e, como tal, são capazes de trabalhar com ninja. Kakashi invoca seus ninken principalmente para fins de rastreamento. os cães podem viajar através do solo seguindo o aroma de seu alvo, emergindo quando o alvo é encontrado e os imobilizando no lugar. 🌀 {Enquanto em campo, o faro dos Ninken's pode localizar o oponente em qualquer lugar da dimensão atual, passando a informação para Kakashi, assim prevenindo ataques supresas; Movimentos dos Ninken's = rank 4}.||1x
-
-Preço: 3.000.000
-
-
-Técnica de Manipulação de Fios
-
-Rank: B
-
 Suplementar
 
-Ag p/uso: 50.000
+Ck p/Ativar: 120.000
 
-|| Esta é uma técnica extremamente versátil que emprega o uso de fios de aço em uma ampla variedade de formas. Utilizando fios altamente resistentes, o usuário pode manipulá-los como bem entende, como guiar projéteis, restringir oponentes, amarrar alvos simultâneos, mudar a posição de objetos,distrair o oponente, sendo usado para diversas finalidades. {Os fios podem ser utilizados para prender alvos ou utilizar em conjunto com shurikens tornando elas perseguidoras} 🌀 (Teleportes e teletransportes rank 5 escapam).||5x
-
-Preço: 2.000.000
-
-Espada
-
-Rank: C
-
-Atk: 2xLetal
-
-Ag p/Empunhar: 25.000
-
-Ag p/Uso: 10.000
-
-|| Espada é uma arma de longa lâmina utilizada para o combate. Enquanto a maioria das espadas em Naruto são as tradicionais katana, Tantou ou ninjatou japonesa. 🌀 (Teleportes e Teletransportes rank 4 escapam).||1x
-
-Valor: 1.000.000
-
-Rasengan
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 70.000
-
-|| É a manipulação de chakra puro, em forma de uma esfera espiral de chakra. A natureza compactada e a velocidade do movimento do chakra permite ao Rasengan moer em tudo o que entrar em contato como a infligir grandes danos. 🌀 (Teleportes e teletransportes escapam).||2x
-
-Preço: 5.000.000
-
-Papéis da Resma Explosiva
-
-Rank: B
-
-Atk: Suplementar 
-
-Ag p/uso: 30.000
-
-|| O usuário anexa um papel explosivo em uma kunai e lança como um projétil contra o oponente, Alguns usuários são capazes de anexar mais de um selo em uma única kunai ou lançar várias kunai com papéis explosivos.{+25k Ck p/explodir papel bomba com dano Multi-Direcional/3xLetal} 🌀 (Teleportes e teletransportes rank 4 escapam}.||7x
-
-Preço: 2.500.000
-
-Genjutsu: Sharingan
-
-Rank: A
-
-Atk: Genjutsu
-
-Ck p/uso: 40.000
-
-|| Embora não seja uma técnica tão poderosa quanto o Tsukuyomi, é uma técnica bem versátil. Ao estabelecer contato visual com um alvo, o usuário do Sharingan prende-o dentro de um genjutsu para uma de várias finalidades. 🌀 {Pode causar: Inconsciência instantânea, com duração de 2 turnos; Paralisia instantânea; Extração forçada de qualquer informação que o alvo possua; Transmitir memórias para o alvo; Remover genjutsu colocado no alvo por outros; Criar imagens intangíveis para ilustrar um acontecimento; Criar ilusão de falsas lutas; Torturar causando dano 2xLetal; Criar pequenas ilusões para transmitir estratégias de combate; Controlar as ações do alvo}.||6x
-
-Preço: 10.000.000
-
-[Apenas chu+ conseguem utilizar para inconsciência]
-
-Técnica dos Clones das Sombras 
-
-Rank: B
-
-Atk: 400.000 
-
-Def: 400.000 
-
-Hp: 400.000 
-
-Ag: 400.000 
-
-Ck: 400.000 
-
-Ck p/Clone: 60.000
-
-|| Semelhante à Técnica de Clonagem básica, esta técnica cria cópias do usuário. No entanto, os clones são fisicamente reais, em vez de ilusões. O chakra do usuário é uniformemente distribuído entre cada clone, dando a cada um deles uma fração igual à do poder total do usuário. {Os clones podem ser usados de forma ofensiva, defensiva e suplementar além de poderem usar jutsus do original exceto jutsus supremos} 🌀 {Clones da sombra não podem ser distinguidos do original com Sharingan, Byakugan ou Sensorial} 🌀 {Faz 15 clones}.||5x
+|| O Selo das Cem Forças é um fuuinjutsu que existe desde a época do Rikudou Sennin e com muitos mistérios a serem compreendidos. O selo conhecido por ser o auge do controle de chakra é formado após o usuário concentrar uma parcela de seu chakra em um ponto da testa durante algum tempo, a fim de liberá-lo para performar técnicas que seriam impossíveis sem esta quantidade de chakra. Enquanto o chakra é armazenado, o selo não se manifesta visualmente na testa do usuário, no entanto, após terminar de armazenar uma quantidade suficiente de chakra, a marcação na testa ganha uma forma de losango lilás, que desaparece quando todo o chakra do selo é utilizado. {Enquanto o selo está ativo, ele absorve constantemente 500k de Ck do usuário.}.|| 2x
 
 Preço: 2.000.000
 
-꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭  ꯭꯭
-
-*Loja Chunnin*
-
-Mangekyō Sharingan {Kakashi Hatake}
-
-Rank: ?
-
-Dōjutsu
-
-Hp p/Turno: 400.000
-
-Ck p/Ativar: 300.000
-
-Ck p/Turno: 400.000
-
-|| Depois de testemunhar Rin Nohara morrer nas mãos de Kakashi, Obito Uchiha despertou o Mangekyō Sharingan em seu olho direito, simultaneamente com Kakashi, que possuía o olho esquerdo de Obito. O referido olho possui uma variação de longo alcance de Kamui, sendo capaz de teletransportar alvos dentro da sua linha de visão. {O Mangekyō Sharingan dá um poder aprimorado para as habilidades genéricas do Sharingan, aumentando o nível de percepção do usuário o suficiente para reagir e acompanhar a trajetória visualmente de movimentos até o rank 2 sem nenhum problema e impedindo assim ocultação de genjutsus exceto Tsukuyomi, Kotoamatsukami e Izanami; Enquanto o usuário ataca não pode kawarimi; Previne atks surpresas e age como "sensorial visual"}.||2x
-
-Preço: 60.000.000
-
-Kamui: Dimensão Celestial
+Yin: Liberar
 
 Rank: SS
 
-Atk/Def: Suplementar 
+Atk: +15.000.000
 
-Ck p/uso: 300.000
+Def: +15.000.000
 
-|| O olho esquerdo de Obito é capaz de utilizar uma versão de longo alcance do Kamui, que pode transportar alvos de qualquer lugar dentro do campo de visão do usuário. O alvo é cercado por uma barreira espacial, onde a localização e o tamanho da barreira varia, e quando o usuário foca no alvo, o espaço no centro da barreira distorce e transporta tudo dentro para outra dimensão. Sendo o próprio usuário, ou até mesmo inimigos. {Pode ser usado para escapar de ataques até o rank 3 ou enviar um alvo para a dimensão do kamui, o selando} 🌀 (Apenas Teletransportes rank 3 escapam).||3x
+Hp: +15.000.000
 
-Preço: 30.000.000
+Ag: +15.000.000
 
-Crueldade
+Ck: +15.000.000
 
-Rank: A
+Ck p/Ativar: 250.000
 
-Atk: Suplementar/Letal
+|| A técnica Selo Yin: Liberar é a chave necessária para liberar o chakra armazenado no Selo das Cem Forças. O Selo das Cem Forças — que tem a forma de um diamante sobre a testa — é usado para construir e armazenar gradualmente o chakra do usuário ao longo do tempo, de forma que o Selo Yin: Liberar sirva para abrir o Selo das Cem Forças, dando acesso ao chakra acumulado pelo usuário. Quando o selo é liberado, um padrão de desenhos se forma a partir do selo, espalhando-se pela testa e potencialmente pelo resto do corpo. {Movimentos e Reação se tornam Rank 2; O usuário recebe em adicional todo o chakra acumulado pelo "Byakugou no In" ao ativar essa técnica; Golpes físicos causam 25% de dano adicional.}.|| 2x
 
-Ck p/uso: 120.000
+Regeneração da Criação
 
-|| O usuário faz uso do Kamui para se teletransportar em uma posição acima de seu alvo, desferindo um golpe para baixo, acertando o inimigo desprevenido.  A fim de aumentar a letalidade da técnica, pode se fazer uso de armas laminadas como uma kunai. {O dano da técnica pode ser potencializado por armas brancas} 🌀 (Com sensorial de emoções negativas ou byakugan em êxito, teleportes e teletransportes Rank 2 escapam).||3x
+Rank: SSS
 
-Preço: 14.000.000
+Hp: Regeneração
 
-Corte Relâmpago
+Ck p/Uso: 500.000
 
-Rank: A
+|| A Regeneração da Criação é vista como o auge total do ninjutsu médico, isto é, a técnica de regeneração final criada através dos esforços da melhor Ninja Médica, Tsunade. O usuário do Selo da Força de Uma Centena libera sua reserva de chakra e consegue tomar vantagem dessa reserva na utilização desta outra. Quando ativa-se esta técnica, o usuário força a estimulação da criação de proteínas, resultando na fragmentação celular do organismo, reconstituindo todos os tecidos e órgãos danificados do usuário, revitalizando ao seu estado ileso. Caso o usuário tiver uma reserva de chakra ou mesmo chakra comum, torna-se inviável à ele ser morto de alguma maneira, como tal, ele ganha uma forma de "imortalidade" em toda a duração da técnica, como afirma Tsunade. {Se regenera de quase quaisquer atks, exceto os que separam a cabeça do corpo e separam o corpo do usuário.}.|| 2x
 
-Atk: 2xIlimitado
+Preço: 2.000.000
 
-Ck p/uso: 90.000
+Ninpou Souzou Saisei — Byakugou no Jutsu
 
-|| O Corte Relâmpago é uma forma melhorada e concentrada do Chidori com os mesmos efeitos e desvantagens. sendo uma versão melhorada, requer uma concentração de chakra avançada, que é exemplificado em sua aparência. De acordo com Might Guy, essa técnica ganhou seu nome após Kakashi dividir um raio com ela. {Rompe barreiras ilimitadas, exceto as globais} 🌀 (Teleporte e teletransporte escapa).||4x
+Rank: SSS+
 
-Preço: 7.000.000
+Hp: Regeneração
 
-Corte da Kunai da Lâmina Relâmpago
+Ck p/Ativar: 1.000.000
 
-Rank: A
+[ Requer "Regeneração da Criação" e "Selo Yin: Liberar" em êxito. ]
 
-Atk: Ilimitado
+|| A Arte Ninja da Regeneração da Criação — Técnica das Cem Forças é um kinjutsu acessível somente aos usuários da técnica da Regeneração da Criação. O usuário do Selo das Cem Forças usa o Selo Yin: Liberar, mas ao invés de alastrar as "fitas" somente em seu rosto, elas se alastram por todo seu corpo. Ao ativar a técnica, ela acelera a fragmentação celular, objetivando regenerar feridas com um efeito contínuo automático, curando instantaneamente todo ferimento sem a menor necessidade de ativar a cura com um esforço consciente ou selos de mão. A técnica possui um alto nível de cura, conseguindo até mesmo regenerar em segundos o ventre de Tsunade atravessada com duas espadas gigantescas. {Todos os taijutsus do usuário causam dano equivalente ao “Atk” e deixam os inimigos incapacitados de se mexer por 2 turnos; Taijutsus rompe barreiras, exceto Espelho de Yata} 🪷 {Se regenera de quaisquer atks mesmo de forma inconsciente. Durante o combo, o usuário não precisa marcar ou citar a regeneração; O usuário só é morto selado ou se tiver 100% do corpo desintegrando}.|| 1x
 
-Ck p/uso: 45.000
+Valor: 40.000.000
 
-Ag p/uso: 30.000
-
-|| O usuário carrega o seu chakra relâmpago em sua kunai, acrescentando poder de corte e perfuração. O usuário também pode lançar a kunai. {+35k Ck, mais chakra relâmpago é adicionado à técnica, fazendo com que a kunai penetre qualquer coisa que ela consiga, sem qualquer perda de dinamismo ou mudança na trajetória; Quebra barreiras, até mesmo as Ilimitadas} 🌀 (Teleporte e teletransporte Rank 2 Escapam).||3x
-
-Preço: 5.000.000
-
-Corte Relâmpago: Perfuração das Luzes Gêmeas
-
-Rank: S
-
-Atk/Def: 2xIlimitado
-
-Ck p/uso: 250.000
-
-|| Kakashi forma dois Corte Relâmpago, um em cada mão para fins diversos. A técnica mostrou-se útil de forma defensiva e ofensiva, bem como poderosa o suficiente para rivalizar contra a Liberação de Relâmpago: Gian de Kakuzu. Kakashi ao utilizar essa técnica tem um poder bruto muito elevado a médio alcance, desferindo golpes consecutivos  no alvo a fim de perfurá-lo. {Também pode ser usado defensivamente, onde Kakashi cria uma barreira em suas mãos, poderosa o suficiente para repelir ataques de seu oponente; Não repele multi-direcionais e superiores e atks com dano superior à Ilimitado} 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 3.000.000
-
-Liberação de Relâmpago: Raiton Roxo
-
-Rank: B
-
-Atk: Multi-Direcional/Ilimitado
-
-Ck p/uso: 70.000
-
-|| Essa técnica foi originalmente concebida por Kakashi, a fim de substituir o Corte Relâmpago, ela consiste em reunir chakra de relâmpago em sua mão e então aplicar a transformação da forma para controlar a forma, direção, escopo e força da técnica. Por manter as propriedades padrões da Liberação de Relâmpago, a Eletricidade Roxa possui capacidades de condução e interação elétrica elevadas, podendo ser conduzida através de líquidos.  {Ao ser adicionado a uma técnica Suiton Global, a eletricidade é intensificada, e ataca de forma que nem mesmo o usuário pode controlar} 🌀 (Teleporte e teletransporte rank 5 escapam; Se utilizado em um ambiente aquático, apenas outra dimensão escapa).||3x
-
-Preço: 13.000.000
-
-Liberação de Relâmpago: Rastreamento de Presa da Besta Relâmpago
-
-Rank: S
-
-Atk: Perseguidor/Ilimitado
-
-Ck p/uso: 170.000
-
-|| Ao aplicar a Mudança da Forma em seu Raikiri, Kakashi consegue moldar uma besta canina feita de relâmpago que persegue os seus alvos.A besta canina é altamente rápida e seus movimentos são imprevisíveis, tornando muito difícil evitá-la. Como a mão de Kakashi permanece conectada ao cão por um fio elétrico, ajustar a quantidade de chakra usada para a técnica permite que ele manipule livremente sua velocidade e alcance para impedir que sua presa escape. {Persegue o alvo até que o mesmo fique à longa distância de Kakashi; Se atingido, caso o alvo não morra, o mesmo ficará 2 turnos paralisado} 🌀 (Teleportes e teletransportes rank 1 escapam).||3x
-
-Preço: 6.000.000
-
-Transmissão Relâmpago
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 150.000
-
-[Necessita de 1 Clone]
-
-|| Usando o auxílio de um clone, cada um dos dois Kakashi realizam a técnica Corte Relâmpago em mãos opostas. Conectando as suas técnicas em conjunto, eles formam uma corrente de relâmpagos entre si que é capaz de cortar através de objetos como braços de chakra de bestas com cauda com grande facilidade. Kakashi também foi capaz de envolver o relâmpago em torno de um alvo, assim restringindo efetivamente os seus movimentos. {Alvos atingidos que não morrerem ficarão paralisados por 2 turnos} 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 3.000.000
-
-Combo do Corte Relâmpago
-
-Rank: S
-
-Atk: Ilimitado
-
-Ag p/uso: 30.000
-
-Ck p/uso: 70.000
-
-|| Este combo começa com uma série de cotoveladas no oponente, então socando-o no rosto, dando uma rasteira nos seus pés, chutando-o com as duas pernas e jogando-o bem alto, então usando o Corte Relâmpago na queda da vítima e derrubando-o no chão. 🌀 (Teleporte e teletransporte rank 2 escapam).||3x
-
-Preço: 7.000.000
-
-Corte Relâmpago: Ápice Único
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 60.000
-
-|| Kakashi aparece embaixo de seu oponente e o chuta para o alto. Em seguida, aparece acima dele e acerta o Corte Relâmpago em seu peito, jogando-o para o chão de volta. 🌀 (Teleporte e teletransporte rank 4 escapam).||2x
-
-Preço: 7.000.000
-
-Corte Relâmpago: Duplo Terremoto Relâmpago
-
-Rank: S
-
-Atk: Ilimitado
-
-Ck p/uso: 230.000
-
-|| Kakashi forma dois Corte Relâmpago em suas duas mãos e corre contra o adversário, eletrocutando-o com um dos ataques e lançando-o para cima. Logo em seguida, Kakashi persegue o oponente em zigue-zague, deixando um rastro de relâmpagos e luz, finalizando então com o segundo Corte Relâmpago em seu adversário, levando-o para o chão. Ela aparenta ser uma técnica muito difícil de esquivar devido a sua ampla área de ataque, ainda podendo deixar o oponente imobilizado por certo tempo. {Paralisa por 1 turno aqueles que sobreviverem ao ataque} 🌀 (Teleporte e teletransporte rank 2 com sensorial ativo escapam).||3x
-
-Preço: 6.000.000
-
-Velocidade da Luz
-
-Rank: A
-
-Atk Ilimitado
-
-Ck p/uso: 70.000
-
-|| Kakashi usa o Raikiri em ziguezague ao redor do inimigo ganhando uma grande velocidade, evitando ataques e finalizando o oponente com sua técnica. {Durante o avanço Kakashi pode desviar de ataques que não sejam Multi-Direcionais ou acima até o rank 2} 🌀 (Teleportes e teletransportes rank 2 escapam).||5x
-
-Preço: 5.000.000
-
-Chidori: Trovão
-
-Rank: A
-
-Atk: Multi-Direcional/Ilimitado 
-
-Ck p/Uso: 100.000
-
-|| Uma variante do Chidori, onde primeiro o usuário concentra a técnica em sua mão e depois libera uma descarga elétrica que cria uma tempestade com relâmpagos provindos do Chidori, devastando a área e finalizando inimigos mesmo no ar. 🌀 (Teleportes e teletransportes rank 3 escapam).||6x
-
-Valor: 2.500.000
-
-Técnica de Ocultação na Névoa
+Força Sobre-Humana
 
 Rank: S
 
 Suplementar
 
-Ck p/Uso: 100.000
+Ck p/Ativar: 100.000
 
-|| Após realizar os selos de mão necessários o usuário cospe uma névoa por todo o campo de batalha. {O usuário só pode ser localizado por sensorial ou dōjutsus} 🌀 {Ao custo de 25k de Ck, o usuário pode adicionar seu próprio chakra à névoa, podendo ser localizado somente por sensorial negativo ou Byakugan}.||2x
-
-Preço: 3.500.000
-
-Cintilação Corporal na Névoa
-
-Rank: D
-
-Suplementar
-
-Ck p/uso: 50.000
-
-[Nescessita névoa em campo]
-
-|| Permite locomoverem-se entre a névoa sem serem detectados, podendo assim desferir ataques furtivos e eliminar seus alvos com a guarda baixa. Quando em ambientes pobres de névoa, é possível utilizar a Técnica de Ocultação na Névoa, assim gerando uma névoa artificial para tornar a técnica possível. Assim com bastante mobilidade, Atacando ou escapando de Atks. 🌀 {Considerado rank 2}.||5x
-
-Preço: 3.500.000
-
-Matança Silenciosa
-
-Rank: A
-
-Atk: Fatal
-
-Ag p/uso: 80.000
-
-|| A Matança Silenciosa, como o nome sugere, é simplesmente um método muito tranquilo de matar um oponente, geralmente por trás com uma lâmina. Além disso, uma vez que o usuário se desloca em silêncio, seus ataques não podem ser defendidos, já que não podem ser previstos. O usuário, muitas vezes, corta a garganta do oponente, impedindo qualquer grito que ele passa dar. 🌀 (Com sensorial ativo, teleporte e teletransporte escapam).||4x
-
-Preço: 7.000.000
-
-
-Método de Selamento do Mal
-
-Rank: A
-
-Atk: Letal/Selamento
-
-Ck p/uso: 140.000
-
-|| Essa técnica é usada para suprimir marcas induzidas por uma técnica numa pessoa. Marcas de poder mais fraco podem ser completamente suprimidas por essa técnica, mas marcas de poder mais alto como o Selo Amaldiçoado do Céu de Sasuke são suprimidas parcialmente. Esse selo requer um grande número de selos de mão e uma grande quantidade de chakra na sua realização. {Necessita de 1 turno de preparação; Esse selo pode ser removido a qualquer momento pelo usuário; É capaz de selar marcas de poder, certas kekkei genkai e Fūinjutsu} 🌀 {Não sela Bijus} 🌀 (Teleporte e teletransporte Rank 5 escapam).||3x
-
-Preço: 7.000.000
-
-Invocação: Liberação de Terra: Técnica da Presa Rastreadora
-
-Rank: B
-
-Atk: Letal/Imobilização
-
-Ck p/uso: 70.000
-
-[Necessita dos "Ninken's" em campo]
-
-|| Depois que o usuário marca um adversário com o seu sangue, ele o coloca entre as mãos e faz os selos antes de bater o pergaminho no chão. Os ninken são invocados e percorrem através do solo seguindo o cheiro do sangue. Quando o alvo é encontrado, eles saem do chão, Perseguem e mordem o adversário e o mantém pressionado com suas bocas. No entanto, se o pergaminho de invocação for danificado, a técnica é desfeita e os cães voltam para seu habitat de origem. 🌀 (Teletransporte rank 4 com sensorial ativo escapam).||2x
-
-Preço: 7.500.000
-
-Lua Obscura
-
-Rank: A
-
-Atk: Ilimitado
-
-Ag p/uso: 70.000
-
-|| Kakashi invoca todos seus oito ninken para segurar o oponente, logo em seguida, ele entrega um corte mortal rapidamente com sua espada. {Ao utilizar este ataque todos os Ninken's são invocados; Necessário apresentar a legenda dos Ninken's ao usar} 🌀 (Teleporte e teletransporte rank 4 escapam).||3x
+|| Utilizando o chakra, é possível aumentar a capacidade física do usuário momentaneamente e, quanto mais habilidoso é o ninja em converter o chakra, mais ele é capaz de elevar sua capacidade física em pouco tempo. {Multiplica atk/def do usuário por 2} 🪷 {Com “Selo Yin: Liberar” liberado, atk/def de Tsunade aumentam em 200x}.||5x
 
 Preço: 12.000.000
 
-Presa Sobre Presa
-
-Rank: B
-
-Atk: Ilimitado 
-
-Ag p/uso: 90.000
-
-[Precisa de pelo menos 1 ninken em campo]
-
-|| O usuário e seu parceiro ninken rotacionam a uma velocidade feroz e desferem muitos ataques poderosos como bestas quando o contato é feito com o alvo. A força desse ataque é forte o suficiente para perfurar uma pedra. Este ataque também pode ser realizado individualmente. 🌀 (Teleporte e teletransporte rank 2 escapam).||3x
-
-Preço: 2.000.000
-
-Liberação de Água: Formação da Parede de Água
-
-Rank: A
-
-Def: Ilimitada
-
-Ck p/uso: 90.000
-
-|| Esta técnica defensiva cria uma parede de água ao redor do usuário. Ataques inimigos são completamente interceptados por uma cerca de água soprada para fora da boca, e é disparado para baixo com tremenda força. A água é soprada para fora na forma de um círculo em torno do usuário, e faz uma defesa, sem aberturas. É também possível para o utilizador controlar a quantidade de água e duração à vontade. Além disso, já que o campo de visão é mantido mesmo enquanto a defesa pode facilmente ir para o próximo passo, é uma grande vantagem. {A barreira pode ser mantida ao longo de vários turno, gerando um custo de 50k de ck por turno} 🌀 {Não defende semi-globais e superiores; Formação da parede = Rank 2}.||3x
-
-Preço: 10.000.000
-
-
-Liberação de Água: Técnica da Grande Cachoeira
-
-Rank: S
-
-Atk: Global/Ilimitado 
-
-Ck p/uso: 300.000
-
-|| Um grande volume de água é direcionado de uma fonte pré-existente, ou expelido pela boca. Manipular tanta água de uma só vez requer uma grande quantidade de chakra. Uma vez estando alto o suficiente, o usuário pode usar a técnica liberando-a como uma cascata na área do alvo, lembrando uma cachoeira gigante. Como visto no combate entre Zabuza e Kakashi, ao usar uma fonte de água na formação do jutsu, um grande vórtex é criado e direcionado contra o alvo, cuja força é grande o suficiente para danificar o solo, lavando tudo na área. {Ataques raiton utilizados em conjunto com a técnica se tornam global/ilimitado} 🌀 (Apenas outra dimensão escapa).||2x 
-
-Valor: 14.000.000
-
-Liberação de Água: Técnica do Projétil do Tubarão de Água
-
-Rank: C
-
-Atk/Def: Suplementar/Letal
-
-Ck p/uso: 50.000
-
-|| O usuário molda a água na forma de um grande tubarão e, empurrando a sua mão para a frente, envia-o para o oponente em alta velocidade, resultando em um impacto poderoso. {Ao custo de 60k Ck, o usuário pode também montar no tubarão dentro de água para aumentar drasticamente a sua velocidade de natação, agindo como um teleporte rank 2} 🌀 (Teleporte e teletransporte rank 4 escapam).||4x
-
-Preço: 5.000.000
-
-
-Liberação de Terra: Múltiplas Paredes do Estilo Terra
-
-Rank: S
-
-Def: Ilimitada/360°
-
-Ck p/uso: 150.000
-
-|| Esta Técnica cria uma parede de terra reforçada para ser usada como um mecanismo defensivo. No entanto, utilizando uma fonte pré-existente de terra, esta permite ao usuário criar múltiplas paredes de terra, fortificando ainda mais suas defesas, assim, mesmo que as paredes de fora sejam destruídas, as de dentro ainda permanecem intactas. {Não defende semi-globais e superiores} 🌀 {Formação das paredes = Rank 3}.||3x
-
-Preço: 4.500.000
-
-
-Liberação de Terra: Parede do Estilo Terra
-
-Rank: B
-
-Def: Ilimitada
-
-Ck p/uso: 40.000
-
-|| O chakra é convertido em terra no interior do corpo e, em seguida cuspido para formar a parede, ou o utilizador pode manipular a terra pré-existente de modo à formar a parede. A terra então, imediatamente se levanta e toma forma. A barreira em si também é revestida com chakra, tornando a sua força incomparável à de uma parede de lama normal. {Não defende, Semi-Globais, Globais, Globais/Ilimitados e Atks de elemento raiton} 🌀 {Formação da parede = Rank 3}.||5x
-
-Preço: 4.500.000
-
-
-Liberação de Terra: Técnica da Onda de Terra
-
-Rank: C
-
-Suplementar
-
-Ck p/uso: 70.000
-
-|| O usuário bate com a palma da mão no chão abaixo de seus pés, fazendo-o se mover, semelhante às ondas. Assim afastando inimigos, escapando de ataques. É mencionado que esta técnica exige uma quantidade considerável de chakra. 🌀 {Pode ser utilizada pra impedir ataques curtos até o rank 3 sem auxílio de teletransportes}.||3x
-
-Preço: 3.000.000
-
-
-Liberação de Terra: Técnica de Esconder-se Como uma Toupeira
-
-Rank: C
-
-Suplementar 
-
-Ck p/uso: 40.000
-
-|| Essa técnica muda a terra em areia fina, canalizando chakra nela, permitindo ao usuário cavar através dela como uma toupeira. Este efeito vai ao redor do corpo, tornando-se grande o suficiente para uma pessoa poder percorrer. O usuário pode localizar seu inimigo, apesar de estar no subsolo, ao sentir as forças magnéticas. {Pode ser usado pra escapar de atks ou atacar o oponente de surpresa} 🌀 (Com Sensorial, byakugan ou capacidade de vôo, Teleportes e Teletransportes Rank 4  Escapam).||3x
-
-Preço: 4.000.000 
-
-Liberação de Vento: Grande Destruição
-
-Rank: A
-
-Atk: Ilimitado 
-
-Ck p/uso: 35.000
-
-|| Esta Liberação de Vento permite criar uma súbita rajada de vento em escala variável, dependendo da maestria do usuário, a técnica poderá ter um poder destrutivo suficiente para derrubar uma árvore de grande porte. A rajada de vento pode soprar todas as coisas na linha de vista do usuário. Uma variação da técnica envolve uma explosão menor de vento que se inflama com uma técnica de fogo.  {O usuário pode adicionar Katon a Técnica, tornando ela Global/Ilimitada} 🌀  (Teleporte e teletransporte rank 3 escapa).||3x
-
-Preço: 3.000.000
-
-Liberação de Fogo: Névoa de Água
-
-Rank: A
-
-Atk: Ilimitado/Perseguidor 
-
-Ck p/uso: 50.000
-
-|| A partir de seu corpo, Kakashi é capaz de emitir um enorme pássaro de fogo, que ele controla para atacar seus alvos. Contrariando a fraqueza natural das técnicas de fogo, o calor gerado pelo pássaro é tal que, ao invés de se apagar ao entrar em contato com a água, ele a evapora em um instante. Adicionalmente, o pássaro é capaz de expelir um fluxo de chamas a partir de sua boca. {Técnicas do estilo água inferiores à semi-globais não defendem este jutsu; Ao custo 80k de ck, o pássaro lança uma rajada de fogo de sua boca que causa dano 2xLetal} 🌀 (Teletransportes rank 2 escapa).||3x
-
-Preço: 2.000.000
-
-Liberação de Água: Besta de Água
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 60.000
-
-|| O usuário manipula a água e a transforma em um lobo gigante de coloração amarela. A besta pode lançar poderosas correntes de água de sua boca inundando todo campo de batalha, ou varrer o campo de batalha com suas garras para deixar uma poderosa torrente de água para lançar os inimigos para longe. {Ao custo de 70k de Ck, o usuário pode fazer a besta perseguir seus oponentes} 🌀 (Teleporte e teletransporte rank 4 escapam).||3x
-
-Preço: 1.200.000
-
-Liberação de Gelo: Narval Albino
-
-Rank: S
-
-Atk/Def: Ilimitado/Suplementar 
-
-Ck p/uso: 800.000
-
-|| Esta técnica permite que o usuário crie uma baleia monstruosa com um longo chifre narval de preexistência de gelo para atacar seu oponente. O utilizador pode usar o tamanho da invocação para destruir barreiras. O grande volume desta técnica é capaz de criar uma grande destruição em cima de uma aterragem. No entanto, devido ao seu tamanho e falta de velocidade, esta técnica é utilizada mais como uma distração, ou para bloquear movimentos de um oponente ao invés de ataque. {Ao atacar causa dano Ilimitado e rompe barreiras Ilimitadas} 🌀 {Quando utilizado para defesa, apenas Globais/Ilimitados conseguem atravessar o narval} 🌀 (Teleportes e teletransportes rank 4 escapam).||2x
-
-Preço: 5.000.000
-
-Liberação de Fogo: Projétil de Chama do Dragão de Fogo
-
-Rank: B
-
-Atk: Ilimitado
-
-Ck p/uso: 35.000
-
-|| O usuário amassa seu chakra em chamas, que são manipuladas na aparência de um dragão e direcionadas para atacar um alvo a partir de múltiplas direções. As investidas são focadas, rapidamente, reduzindo o alvo em cinzas ao tocar. Devido ao poder desta técnica, bem como a habilidade necessária para controlar as chamas, pouquíssimos ninjas foram capazes de performá-la. 🌀 (Teleporte e teletransportes rank 4 escapam).||5x
-
-Preço: 6.000.000
-
-
-Liberação de Fogo: Projétil de Chamas
-
-Rank: B
-
-Atk: Letal
-
-Ck p/uso: 20.000
-
-|| Esta técnica é executada pela reunião de óleo que é criado pelo chakra na boca do usuário, cuspindo-o fora, e inflamando-o. Essa técnica simplesmente dispara um míssil de fogo no inimigo. 🌀 (Teleporte e teletransporte escapam).||5x
-
-Preço: 7.000.000
-
-Técnica dos Clones de Relâmpago
-
-Rank: A
-
-Atk: 600.000
-
-Def: 600.000
-
-Hp: 600.000
-
-Ag: 600.000
-
-Ck: 600.000
-
-Ck p/Clone: 70.000
-
-|| Esta técnica permite ao usuário fazer um clone da sombra infundido com relâmpago. Se o clone é ferido, ele voltará ao seu estado de relâmpago natural, ao mesmo tempo eletrocutando tudo o que é tocado. 🌀 {Clones podem utilizar todas as técnicas do usuário exceto jutsus supremos e derivados de dōjutsus; Ao receberem dano eles retornam ao estado de elemento raiton, eletrificando, paralisando por 1 turno e causando dano Letal à oponentes à curto alcance}.||5x
-
-Preço: 12.000.000
-
-Técnica dos Múltiplos Clones da Sombra
-
-Rank: A
-
-Atk: 400.000
-
-Def: 400.000
-
-Hp: 400.000
-
-Ag: 400.000
-
-Ck: 400.000
-
-Ck p/uso: 300.000
-
-|| Esta técnica é essencialmente uma versão massiva da Técnica dos Clones das Sombras. Em vez de apenas alguns clones como sua técnica mãe, ele cria algumas centenas de clones. {Os clones podem ser usados de forma ofensiva, defensiva e suplementar além de poderem usar jutsus do original exceto jutsus supremos} 🌀 {Clones da sombra não podem ser distinguidos do original por dōjutsus ou sensoriais} 🌀 {Faz 50 clones}.||4x
-
-Preço: 5.000.000
-
-Técnica do Clone de Água
-
-Rank: A
-
-Atk: 350.000
-
-Def: 350.000
-
-Hp: 350.000
-
-Ag: 350.000
-
-Ck: 350.000
-
-Ck p/Clone: 45.000
-
-|| Semelhante aos clones das sombras, exceto que os clones de água têm um décimo do poder da pessoa original. Tal como outras técnicas de clones sólidos, os clones podem ser usados para executar as tarefas do usuário que estiver incapaz ou não quiser fazer por si mesmo. No entanto, o alcance do clone é limitado, uma vez que não podem viajar muito longe do corpo original sem perder o controle. {Clones da água não podem ser distinguidos do original por dōjutsus ou sensoriais} 🌀 [Max 8 Clones].||
-
-Preço: 3.000.000
-
-Emissão de Chakra
-
-Rank: S
-
-Def: +2.000.000
-
-Ck p/Uso: 120.000
-
-|| A Emissão de Chakra é uma técnica defensiva de fluxo de chakra. O usuário libera chakra através de seus tenketsu e o acumula pela superfície do corpo, condensando-o e criando uma camada fina e rígida que serve para proteger contra ataques físicos. 🌀 {Enquanto ativo, o usuário não sofre dano abaixo de Letais e reduz Ilimitados a Letais, exceto semi-globais e superiores; Atks cortantes e perfurantes ultrapassam essa técnica}.||1x
-
-Preço: 3.000.000
-
-Técnica de Arrombamento de Fechadura
-
-Rank: B
-
-Suplementar
-
-Ck p/uso: 30.000
-
-|| Mediante situações em que um ninja se depara com uma fechadura trancada e vê-se na necessidade de abri-la, é comum o uso de ninjutsu para o arrombamento, sendo que cada um possui seus próprios meios para fazer isso. 🌀 {Pode ser usado para quebrar barreiras simples, desde que faça sentido, exceto as Ilimitadas}.||5x
-
-Preço: 500.000
-
-Técnica da Divisão do Terreno
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 45.000
-
-|| Depois de executar os selos de mão necessários, o usuário bate as mãos no chão, o que faz com que a terra entre em erupção debaixo dos pés de seus oponentes. Essa técnica é efetiva ao criar barricadas que levam algum tempo para uma pessoa normal transpor. 🌀 (Teleporte, teletransporte e capacidade de vôo ativa antes escapam).||3x
-
-Preço: 2.000.000
-
-Deus das Chamas
-
-Rank: S
-
-Atk: Global/Ilimitado
-
-Ck p/uso: 120.000
-
-|| Primeiro o usuário lança uma técnica de vento contra o inimigo, logo então ele a incendeia, criando um turbilhão de chamas que se torna ainda mais mortal. Há uma diferença do uso da técnica de vento de Kakashi Hatake e Momoshiki Ōtsutsuki, uma vez que o Ōtsutsuki lança um tornado de vento já formado e o Hatake lança uma explosão de vento que se torna um pequeno redemoinho em contato com o fogo. 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 10.000.000
-
-
-Liberação de Terra: Corte da Presa de Broca
-
-Rank: C
-
-Atk: Letal
-
-Ag p/uso: 30.000
-
-[Necessita de Liberação de Terra: Técnica de Esconder-se Como uma Toupeira]
-
-|| Aproveitando-se de uma manobra surpresa, o usuário, em um momento de distração do oponente, executa um soco vindo do chão. O usuário também pode utilizar uma kunai ao invés do soco para aumentar a fatalidade da técnica. 🌀 (Teleporte, teletransporte e Capacidade de Vôo com sensorial ativo escapam).||3x
-
-Preço: 6.000.000
-
-
-Personificação da Sakura Interior
-
-Rank: A
-
-Atk: +400.000
-
-Def: +400.000
-
-Ag: +400.000
-
-Ck p/Ativar: 200.000
-
-|| Esta técnica consiste basicamente na manifestação da personalidade oculta de Sakura Haruno no usuário. Kakashi é capaz de exteriorizar a personalidade oculta de Sakura a fim de aplicar genjutsu ou desferir golpes de taijutsu nas mais diversas combinações. {Aumenta a força de Kakashi fazendo seus taijutsus terem dano Letal} 🌀 {Dura 2 turnos}.||2x
-
-Preço: 4.000.000
-
-Técnica de Imitação pela Sombra
-
-Rank: B
-
-Atk/Def: Suplementar
-
-Ck p/uso: 150.000
-
-|| Depois de performar o único selo de mão necessário, o usuário tem a sua sombra estendida por uma área considerável e em qualquer superfície. Assim que a sombra do usuário entrar em contato com a outra sombra, o alvo é paralisado e os movimentos da vítima se tornam exclusivos do usuário desta técnica, repetindo, assim, qualquer ação que o usuário fizer também será imitada. 🌀 (Teleportes e teletransportes rank 3 escapam).||3x
-
-Preço: 7.000.000
-
-
-Técnica de Procura
-
-Rank: B
-
-Suplementar
-
-Ck p/uso: 10.000
-
-|| Tem sido mostrados várias formas para o uso dessa técnica, que geralmente consistem em analisar mudanças não-naturais no ambiente circundante para encontrar rastros deixados por um fugitivo. 🌀 {Encontra oponentes em qualquer lugar na dimensão atual através de pistas; Requer especificação do que foi usado pra localizar o oponente}.||1x
-
-Preço: 3.000.000
-
-
-Técnica de Troca da Mente do Corpo
-
-Rank: A
-
-Atk: Suplementar 
-
-Ck p/uso: 60.000
-
-|| Originalmente, esse ninjutsu foi adequado para missões de recolha de informações ao invés de batalha. Com ela, um ninja envia sua mente como energia espiritual ao corpo de um alvo implantando a mente do alvo com a sua própria. {O usuário transfere sua consciência para o alvo, dando-lhe controle total do corpo do alvo por 2 turnos, mas assim deixando o corpo do usuário desprotegido} 🌀 (Teleporte e teletransporte rank 2 escapam).||3x
-
-Preço: 7.000.000
-
-Técnica de Ignição da Nuvem de Poeira
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 45.000
-
-[Necessita de 1 Clone]
-
-|| Esta é uma técnica de colaboração onde um usuário de Liberação de Fogo engole o oponente em chamas que são então complementadas por um usuário de Liberação de Vento, aumentando o alcance e poder das chamas. 🌀 (Teleportes e teletransporte escapa).||3x
-
-Preço: 2.000.000
-
-
-Arte Ninja: Cópia de Ninjutsu
-
-Rank: S
-
-Atk: Global/Ilimitado
-
-Ck p/uso: 300.000
-
-[Necessita de 2 Clones]
-
-|| Kakashi e seus Clones saltam, logo em seguida fazem selos de mão necessários simultaneamente: um dos clones utiliza a Liberação de Vento: Grande Destruição, o original utiliza a Liberação de Água: Técnica do Projétil do Dragão de Água e o último clone utiliza a Liberação de Fogo: Técnica da Grande Bola de Fogo, as técnicas se chocam causando uma enorme explosão massiva sobre o oponente. 🌀 (Apenas outra dimensão rank 4 escapa).||2x
-
-Preço: 26.000.000
-
-Espada Relâmpago
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 35.000
-
-[Necessita de Yūgao em campo]
-
-|| Kakashi joga o oponente no ar, onde Yūgao chuta-o e em seguida, ataca-o com sua espada, logo Kakashi finaliza com o Corte Relâmpago, assim dando duplo dano no alvo. 🌀 (Teleporte e teletransporte rank 4 escapam).||3x
-
-Preço: 7.000.000
-
-Fluxo da Palma de Madeira e Relâmpago
-
-Rank: S
-
-Atk: Ilimitado
-
-Ck p/uso: 60.000
-
-[Necessita de Yamato] 
-
-|| Yamato ataca o oponente com a Liberação de Madeira: Técnica da Grande Floresta e em seguida Kakashi ataca a madeira com Corte Relâmpago que atinge o oponente. 🌀 (Teleporte e teletransporte rank 3 escapa).||3x
-
-Preço: 50.000.000
-
-Mestre e Aluno: Rasengan
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 75.000
-
-[Necessita de 1 Clone em campo]
-
-|| Uma técnica colaborativa utilizada por dois usuários do Rasengan, um dos quais era o professor, que ensinou o Rasengan para o outro. Em simultâneo, cada um deles formam um Rasengan e atacam seu oponente em conjunto, fazendo duas vezes o dano do que um único Rasengan faria. 🌀 (Teleporte ou teletransporte escapam).||4x
-
-Preço: 10.000.000
-
-Técnica da Chegada da Fênix com Incêndio Elétrico
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 40.000
-
-[Necessita de 1 Clone]
-
-|| Uma técnica de colaboração usada entre um usuário de Liberação de Relâmpago e outro de Liberação de Fogo. Usando do relâmpago, o inimigo é eletrocutado, antes de ser, logo após, carbonizado com o fogo expelido. O contato do relâmpago com o fogo gera uma explosão. 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 7.000.000
-
-Técnica da Mina Terrestre de Lança-ificação
-
-Rank: A
-
-Atk: Ilimitado/Suplementar
-
-Ck p/uso: 70.000
-
-[Necessita de 1 Clone]
-
-|| Uma técnica de colaboração realizada por usuários de Liberação de Terra e Liberação de Relâmpago. O usuário de Liberação de Terra usa seu chakra para criar uma lança feita de areia e terra, que é posicionada perto do usuário, protegendo o mesmo. O usuário de Liberação de Relâmpago então eletrifica a lança, que ao fazer contato curto causa graves danos ao oponente. 🌀 (Teleporte e teletransporte rank 3 escapam; Da lança apenas Teleportes e teletransportes ranks 2 escapam).||3x
-
-Preço: 13.000.000
-
-
-Técnica de Calamidade da Descarga Relâmpago
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 80.000
-
-[Necessita de 1 Clone] 
-
-|| Uma técnica de colaboração usada por um usuário de Liberação de Água e um usuário de Liberação de Relâmpago. O usuário de Liberação de Água cria uma grande poça de água, em seguida, o usuário de Liberação de Relâmpago eletrocuta a água conduzindo rapidamente a eletricidade em direção ao alvo, causando uma explosão. 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 10.000.000
-
-Técnica de Erupção Selvagem da Terra Derretida
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 55.000
-
-[Necessita de 1 Clone] 
-
-|| Uma técnica colaborativa realizada por um usuário de Liberação de Terra e um usuário de Liberação de Fogo. Um estoura pedaços de terra do chão, enquanto o outro queima os pedaços de terra, e assim explodem sobre o oponente. 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 12.000.000
-
-Técnica do Deus do Vento e Deus do Trovão
-
-Rank: A
-
-Atk: Ilimitado
-
-Ck p/uso: 45.000
-
-[Necessita de 1 Clone]
-
-|| Uma técnica de colaboração usada por um usuário de Liberação de Vento e Liberação de Relâmpago. O usuário de Liberação de Vento cria um tornado gigante que gira em direção ao oponente, após o qual o usuário de Liberação de Relâmpago passa uma corrente elétrica através do tornado. {Causa paralisia de 1 turno aos alvos atingidos que sobreviverem ao ataque} 🌀 (Teleporte e teletransporte rank 3 escapam).||3x
-
-Preço: 8.000.000
-
-
-Técnica do Incêndio Elétrico do Lótus Carmesim
-
-Rank: S
-
-Atk: 3xIlimitado
-
-Ck p/uso: 80.000
-
-[Necessita de Obito]
-
-|| Obito expele uma grande quantidade de fogo a partir de sua boca em espiral, que forma um torno para, em seguida, Kakashi adiciona seu chakra relâmpago. O tornado, logo, ganha força e velocidade para se expandir rapidamente por toda a área até o oponente, de modo a incinerar o oponente. {Oponentes atingidos que não morrerem receberão dano letal por 2 turnos graças as queimaduras} 🌀 (Teletransporte rank 4 e capacidade de vôo ativa antes escapa).||2x
-
-Preço: 30.000.000
-
-Trindade
-
-Rank: S
-
-Atk: 3xIlimitado
-
-Ck p/uso: 300.000
-
-[Necessita de Obito e Minato]
-
-|| Obito usa a Liberação de Fogo: Técnica da Fênix Sábia de Fogo e Minato joga algumas Kunai do Deus Voador do Trovão no oponente. Kakashi aproveita e forma um Chidori, dando tempo para Obito ativar seu Sharingan e Minato teleportar os dois usando a Técnica do Deus Voador do Trovão. Kakashi acerta o oponente com seu Chidori e Obito chuta o oponente, em seguida, Kakashi dá uma breve corrida e volta com um novo Chidori que acerta novamente o oponente. Minato então se teleporta até o oponente e os três atacam em conjunto, Obito esfaqueando com uma kunai, Minato cortando o oponente com sua kunai e Kakashi com o Sabre de Chakra da Luz Branca. 🌀 (Apenas teleportes e teletransportes rank 1 escapam).||2x
-
-Preço: 15.00.000
-
-
-Trio Impecável
-
-Rank: S
-
-Atk: Ilimitado
-
-Ck p/uso: 300.000
-
-[Necessita de Obito e Rin]
-
-|| Kakashi, Obito e Rin avançam em direção ao oponente. Kakashi dá alguns cortes no oponente com sua Sabre de Chakra da Luz Branca, Obito acerta um golpe de kunai e Rin chuta o adversário. Enquanto o oponente está atordoado, Rin torce por Kakashi e Obito. Em seguida, Obito atira várias bolas de fogo contra o oponente e Kakashi finaliza com mais um corte de seu Sabre de Chakra da Luz Branca. 🌀 (Teleporte e teletransporte rank 2 escapam).||2x
-
-Preço: 6.000.000
-
-Técnica do Projétil do Dragão de Terra
-
-Rank: B
-
-Atk: Letal
-
-Ck p/uso: 75.000
-
-[Necessita de 1 Clone]
-
-|| Uma técnica de colaboração entre um usuário de Liberação de Água e um usuário de Liberação de Terra onde água e terra são misturadas criando um dragão de lama que ataca o oponente cuspindo Lama. {Ao custo de 40k de Ck, o dragão se desfaz atacando o alvo com toda sua lama, tornando o ataque Multi-Direcional} 🌀 (Teleporte e teletransporte rank 4 escapam).||3x
-
-Preço: 3.000.000
-
-
-Técnica Sensual
-
-Rank: A
-
-Atk: Suplementar
-
-Ck p/uso: 30.000
-
-|| A Técnica Sensual é simplesmente uma Técnica de Transformação usada para transformar o usuário em uma mulher bonita, nua de uma forma muito sedutora com pose, névoas de fumaça cobrindo suas partes íntimas. {Imobiliza qualquer shinobi por 1 turno; Não funciona contra kunoichis e Ōtsutsukis } 🌀 {Não pode ser usado 2x seguidas}.||3x
-
-Preço: 7.000.000
-
-
-Transferência de Chakra
-
-Rank: A
-
-Suplementar
-
-Ck p/uso: Variável
-
-|| Essa técnica foi originalmente criada por Hagoromo Ōtsutsuki, a fim de "ligar" as energias espirituais de cada pessoa viva. mas esta técnica acabou se tornando mais uma ferramenta para a guerra, quando a humanidade armou o chakra. Essa técnica é utilizada por muitos shinobi, cada um deles mostrando uma maneira diferente de uso. 🌀 {O chakra gasto é equivalente ao chakra transferido}.||3x
-
-Preço: 6.000 000
-
-Retorno do Espelho
-
-Rank: A
-
-Atk: Genjutsu/Suplementar
-
-Ck p/uso: 100.000
-
-|| Após fazer com que o oponente olhe para a fonte do genjutsu, o usuário coloca a vítima em uma ilusão que a obriga utilizar seus golpes ou ferramentas em si enquanto pensa estar usando no inimigo assim recendo todo o dano na qual Kakashi "iria" receber. 🌀 {Pode ser usado como um contra ataque a ataques não surpresas até o rank 2}.||4x
-
-Preço: 8.000.000
-
-Técnica do Templo de Nirvana
-
-Rank: S
-
-Atk: Genjutsu/Semi-Global 
-
-Ck p/uso: 130.000
-
-|| Quando ativo, uma chuva de penas brancas ilusórias cai. Quem vê-las caindo, acumulando e cobrindo toda a área em volta, vai cair em um estado de sono tranquilo. Não importa o quanto alguém resiste ao encanto hipnótico, o desejo de dormir é instintivo, e não há como lutar contra isso. 🌀 {Precisa de 1 turno de preparação}.||3x
-
-Preço: 10.000.000
-
-Ilusão Demoníaca: Técnica da Visão do Inferno
-
-Rank: B
-
-Atk: Genjutsu
-
-Ck p/uso: 35.000
-
-|| Este é um genjutsu que revela os medos que habitam dentro do coração das pessoas. Todo mundo tem uma imagem da única coisa que não quer nunca ver. Este genjutsu é uma técnica que chama para fora essa tal imagem a partir de dentro do coração e o modifica para a realidade. Primeiro, um círculo imaginário de folhas vai girar ao redor e envolver o alvo, fazendo-o cair logo depois. Após um curto período, a ilusão começará. 🌀 {Leva o alvo a inconsciência por 3 turnos}.||4x
-
-Preço: 3.600.000
-
-Genjutsu: Liberar
-
-Rank: A
-
-Def: Suplementar 
-
-Ck p/Uso: 120.000
-
-|| Ao cair em um genjutsu, o chakra no cérebro do alvo segue o fluxo da ilusão do seu inimigo. Interrompendo a circulação do chakra por um curto período de tempo, é possível quebrar a ilusão. Apesar disso, para que isso seja efetivo é necessário usar mais poder do que a pessoa que está aplicando o genjutsu. {Necessita saber que está sob efeito de um genjutsu; Pode ser usado para libertar aliados} 🌀 {Não dissipa Tsukuyomi Infinito, Tsukuyomi, Genjutsu Rinnegan e Izanami; Se usado em si mesmo, também é ineficaz contra genjutsus que paralisam o corpo do alvo}.||5x
-
-Valor: 1.000.000
-
-Kubikiribouchou
-
-Rank: S
-
-Atk: 3xLetal
-
-Ag p/empunhar: 80.000
-
-|| A Kubikiribouchou é uma espada enorme em forma de uma faca gigante de açougueiro, ganhando o título de "Espada Decepadora" (断刀, Dantou). Como as outras armas que pertencem aos Sete Espadachins Ninja da Névoa, a espada é passada de geração em geração entre os membros do grupo. {A espada possui capacidades regenerativas; Caso ela seja destruída o usuário pode utilizar sangue para que a espada possa se regenerar através do ferro presente no sangue; +80k de ck, Kakashi pode canalizar chakra raiton na espada, tornando o dano Ilimitado e paralisando seus alvos por 2 turnos ao atingi-los} 🌀 {Movimentos com a espada consomem 50k de Ag}.||1x
-
-Preço: 15.0000.000
-
-Tantō
-
-Rank: C
-
-Atk: Letal
-
-Ag p/Empunhar: 25.000
-
-Ag p/Uso: 10.000
-
-||A Tantou é simplesmente uma pequena katana. Vários chuunin, ninjas médicos e shinobi de Konohagakure usam-na amarrada inferiormente em suas costas quando vão para a batalha. 🌀 (Teleportes e Teletransportes rank 4 escapam).||1x
-
-Valor: 10.000.000
-
-Primeiro Portão: Portão de Abertura
-
-Rank: S
-
-Suplementar 
-
-Ag p/Ativar: 50.000
-
-|| O Portão de Abertura (開門, Kaimon), localizado no cérebro, remove as restrições do cérebro sobre os músculos para que 100% da força do usuário possa ser usada enquanto que normalmente, uma pessoa só pode usar 20% da força de seus músculos para preveni-los de se desintegrar. Desbloquear este portão permite que o usuário use a Lótus Frontal. 🌀 {Concede 5x de atk/def; Movimentos do usuário serão no mínimo rank 4; Taijutsus usados pelo usuário são capazes de romper barreiras simples não ilimitadas}.||3x
-
-Preço: 8.000.000
-
-Entrada Dinâmica
-
-Rank: B
-
-Atk: Letal
-
-Ag p/uso: 20.000
-
-|| A Entrada Dinâmica consiste em um movimento de taijutsu em que o objetivo é basicamente que o usuário execute um chute direcionado ao rosto do oponente impulsionado por um salto. Kakashi usa uma arma, como uma kunai, para distrair o inimigo enquanto ele tira vantagem de seu ponto cego. 🌀 (Teleporte e teletransporte escapam).||5x
-
-Valor: 2.000.000
-
-Combo do Leão
-
-Rank: B
-
-Atk: 3xLetal
-
-Ag p/uso: 45.000
-
-|| Primeiro, o adversário é chutado para o ar e sombreado com a Sombra da Folha Dançante. Ao infligir um golpe, a pessoa aproveita o contra-ataque do oponente para girar e subir novamente para ataques posteriores. Já que a queda é aumentada na velocidade a cada golpe, o dano feito quando oponente é eventualmente atirado no chão é inconcebível. 🌀 (Teleporte e teletransporte rank 4 escapam).||5x
-
-Preço: 2.000.000
-
-Tática de Ataque Surpresa
-
-Rank: C
-
-Atk: Letal
-
-Ag p/uso: 25.000
-
-|| Após distrair o inimigo, o usuário move-se para debaixo dele e salta desferindo um poderoso golpe, podendo restringi-lo ou acertar um gancho no queixo, nocauteando-o. 🌀 (Teleporte e teletransporte com sensorial ativo escapam).||5x
-
-Preço: 1.000.000
-
-Abraço Ardente da Juventude
-
-Rank: B
-
-Atk: 5xLetal
-
-Ag p/uso; 20.000
-
-|| O usuário soca seu oponente, e em seguida, como uma de suas artimanhas, ele o abraça. O abraço é forte o suficiente para fraturar as costas de seu oponente. 🌀 (Teleporte e teletransporte rank 5 escapam).||5x
-
-Preço: 400.000
-
-Sombra da Folha Dançante
-
-Rank: S
-
-Atk: Suplementar
-
-Ag p/uso: 40.000
-
-|| Uma técnica onde se segue o adversário ou o movimento do seu corpo, tal como uma folha que dança no ar que é seguida pela sua sombra. A técnica é geralmente iniciada por um chute alto que irá lançar o alvo no ar. É usado principalmente para mudar a posição do oponente em uma posição vulnerável aérea. 🌀 (Teleporte e teletransporte com sensorial ativo escapam).||4x
-
-Preço: 3.000.00
-
-Lótus Frontal
+Bisturi de Chakra
 
 Rank: A
 
 Atk: 4xLetal
 
-Ag p/uso: 40.000
+Ck p/ativar: 25.000
 
-[Necessita do "Primeiro Portão: Portão de Abertura" Ativo]
-
-|| Esta técnica requer a abertura do primeiro dos Oito Portões, dando ao utilizador cinco vezes a sua força normal. O utilizador lança o oponente para o ar e depois usa a Sombra da Folha Dançante para chegar até as costas do oponente. Uma vez atrás do oponente, o usuário o prende e leva-o girando em alta velocidade de cabeça para baixo em direção ao chão, soltando-o no último minuto. 🌀 (Teleporte e teletransporte escapam).||3x
-
-Preço: 4.500.000
-
-Mil Anos de Morte
-
-Rank: B
-
-Atk: Letal/Paralisia
-
-Ag p/uso: 25.000
-
-|| Uma técnica muito simples, com um nome excessivamente dramático, Mil Anos de Morte, no qual o usuário simplesmente insere os dedos médios semelhante ao selo de mão do Tigre no ânus do adversário, causando constipação, dor e/ou constrangimento. {A técnica pode ser muito útil se usada corretamente, assim paralisando o alvo de dor por 2 Turnos} 🌀 (Teleporte e teletransporte escapam).||5x
-
-Preço: 1.000.000
-
-Ataque Contra os Pontos Fracos
-
-Rank: S
-
-Atk: Letal/Suplementar
-
-Ag P/Uso: 25.000 
-
-|| Consiste em desferir uma leve pancada no encosto do pescoço do alvo, fazendo-o adormecer de forma natural, sem que qualquer dor seja sentida. Esse golpe é especialmente útil para tirar potenciais inimigos de cena e prevenir conflitos. {Leva o alvo a inconsciência temporária que dura 2 turnos} 🌀 (Teleportes e teletransportes escapam).||3x
-
-Preço: 4.000.000
-
-Punho Forte {Kakashi}
-
-Rank: S
-
-Estilo de Luta
-
-Ag p/Assumir o Estilo: 220.000
-
-|| O Punho Forte (剛拳, Gōken) é o estilo de luta característico de Might Guy e Rock Lee, que foi utilizado por Obito nos games da franquia. cujo objetivo é causar danos externos e quebrar ossos. Este estilo de luta envolve esmagar o seu adversário, e geralmente é usado somente por shinobi extremamente poderosos e dominadores em seus atributos físicos. {Cada atk desse estilo incapacita o alvo por 1 turno se pego; Dano equivalente ao Atk do usuário; Rank dos Atks: 4} 🌀 {90k de Ag p/Soco; 120k de Ag p/Chute Alto; 100k de Ag p/Chute lateral; 200k de Ag p/Mover-se rapidamente contra o alvo ou escapar de atks até o rank 2; 340k de Ag p/Série de chutes e socos com dano 8xLetal; 150k de Ag p/Bloqueio que ignora Atks Letais abaixo de S; 180k de Ag p/Saltar escapando de atks até o rank 2 exceto globais; 460k de Ag p/Chute que afeta o vigor do alvo removendo 3kk de Ag que ele tenha; 520k de Ag p/Chute esmagador que incapacita o alvo por 3 turnos caso ele não tenha Regeneração}.||1x
-
-Preço: 7.000.000
-____________________________________________________
-
-*Loja Jounnin*
-
-Kamui Raikiri
-
-Rank: SSS
-
-Atk: Ilimitado/Selamento
-
-Ck p/uso: 300.000
-
-|| Utilizando o efeito de intangibilidade do Kamui em si mesmo enquanto se aproxima, ele materializa sua mão e ataca o alvo com o Corte Relâmpago diretamente, sem qualquer vulnerabilidade para um contra-ataque sobre a abordagem, permitindo-o atravessar o adversário e mandar a área atingida por esse golpe para outra dimensão, selando o alvo imediatamente ao acertar o golpe. {Graças a intangibilidade utilizada em conjunto com a técnica, Kakashi fica imune a contra ataques e imobilizações} 🌀 (Com sensorial ativo, teleporte e teletransporte escapa).||2x
+|| Esta pode então ser utilizada para incisões altamente precisas necessárias para cirurgias e dissecações anatômicas. Ao contrário de bisturis regulares, o bisturi de chakra pode fazer cortes no interior do corpo, sem realmente criar uma ferida aberta, limitando os riscos de uma infecção. O bisturi de chakra também pode ser usado ofensivamente, porém, requer grande precisão para ser eficaz. Devido a esse requisito, usar o bisturi de chakra ofensivamente é altamente incomum. {Velocidade = Velocidade do Usuário}.|| 5x
 
 Preço: 15.000.000
 
-Leitura Visual da Mente
+Choque da Desorientação
 
-Rank: A
+Rank: SS
 
-Suplementar 
+Atk: Paralisia/4xLetal
 
-Ck p/Uso: 300.000
+Ck p/Uso: 100.000
 
-|| Usando essa técnica, o usuário olha para um alvo e tece um sinal com seu olho, coletando informações sem que ele perceba. O usuário ainda é capaz de executar esta técnica nele mesmo para restaurar ou remover informações em sua própria mente. Isto pode também ser usado em um alvo que está atualmente lendo a mente do utilizador. 🌀 {Pode ser usado para antecipar quaisquer ataques que o oponente for desferir contra o alvo; Requer curto alcance e contato visual com o alvo; Não pode ser usado no primeiro turno}.||3x
+Ag p/Uso: 75.000
+
+|| O Choque da Desorientação é um ninjutsu médico de dificuldade muito alta que passa uma corrente elétrica pelo sistema nervoso do inimigo e corta seus sinais. O jutsu é uma aplicação marcial das técnicas médicas. O chakra é convertido em eletricidade e um impulso elétrico é mandado para o sistema nervoso do inimigo, o que embaralha o controle dos seus movimentos. Como o corpo humano é controlado pelos sinais enviados pelo cérebro, quem tem essas ondas afetadas por esse jutsu não consegue mais se mover como pretende. {Por afetar o sistema nervoso, a técnica deixa o inimigo paralisado por 3 turnos; Regenerações diminuem em 2 turnos} 🪷 (Velocidade equivalente a do usuário).||2x
+
+Valor: 70.000.000
+
+Chute da Lança do Céu
+
+Rank: S
+
+Atk: Ilimitado 
+
+Ag p/Uso: 80.000
+
+|| Chute da Lança do Céu — saltando à grandes alturas, Tsunade desce colidindo contra seu inimigo usando sua força monstruosa, desferindo um chute poderoso o suficiente para quebrar a caixa torácica do Susanoo de Madara Uchiha. {Rompe barreiras Ilimitadas} 🪷 (Teleportes e Teletransportes escapam).
+
+Valor: 4.500.000
+
+Genjutsu de Paralisia
+
+Rank: S
+
+Suplementar/Paralisia 
+
+Ck p/Uso: 15.000
+
+|| Como o nome sugere, o usuário prende o adversário em um genjutsu, tornando-o incapaz de se movimentar. Como demonstrado por Tsunade quando ela enfrenta os Lendários Irmãos Estúpidos, este genjutsu pode ser utilizado em mais de um alvo, ao mesmo tempo. Uma vez que o alvo é preso, o usuário ou um aliado pode correr até o inimigo e desferir um golpe fatal. {+30k de Ck permite o usuário pôr mais de uma pessoa no genjutsu} 🪷 {Genjutsu Kai ou "Atk" maior que o do usuário quebram a paralisia}||2x
 
 Valor: 100.000.000
 
-Duplo Mangekyō {Kakashi}
-
-Rank: SS
-
-Atk: +4.000.000
-
-Def: +4.000.000
-
-Hp: +4.000.000
-
-Ag: +4.000.000
-
-Ck: +4.000.000
-
-Hp p/Turno: 500.000
-
-Ck p/Turno: 200.000
-
-Ck p/Ativar: 400.000
-
-|| Dentro do subconsciente de Kakashi, Obito insiste que Kakashi se torne o sexto Hokage. Como presente de despedida, Obito transfere seu chakra e poderes Sharingan para Kakashi, permitindo que o jōnin consiga manifestar o Mangekyou Sharingan em cada um dos seus olhos. Com seu novo poder, Kakashi tem domínio da Intangibilidade, Susano'o Perfeito e seus derivados. {Com este modo ativo,  Kakashi pode utilizar a intangibilidade, Susano'o Perfeito e torna o kamui rank 1} 🌀 {Após 10 turnos com esse modo ativo ambos os mangekyō sharingan são desativados}.||1x
-
-Preço: 150.000.000
-
-Kamui Duplo
-
-Rank: SS
-
-Atk: Ilimitado
-
-Ck p/uso: 200.000
-
-[Necessita de "Obito" em Campo] 
-
-|| Usando o Kamui, Kakashi e Obito desaparecem no ar e, em seguida, Kakashi surge na frente de seu oponente e lhe dá um soco que o manda para longe, enquanto Obito, que surge logo atrás, avança contra o alvo e abre sua guarda para que Kakashi o ataque novamente. Após isso, Obito e Kakashi o atacam simultaneamente com uma kunai e finalizam infundindo um Receptor Negro com o Corte Relâmpago, que é atirado em direção ao alvo. {Por Meio do "Receptor Negro", pode-se pagar 80k Ck p/Anular Regeneração} 🌀 (Com sensorial ativo teletransporte rank 4 escapa).||2x
-
-Preço: 30.000.000
-
-Toque Indesejado 
+Golpe Nocauteador
 
 Rank: A
 
-Def: Intacta
+Atk: Ilimitado 
 
-Ck p/uso: 120.000
+Ag p/Uso: 15.000
 
-[Necessário "Duplo Mangekyō" em Êxito]
+|| O usuário desfere um Golpe Nocauteador forte, rápido e imperceptível no oponente, que o faz cair de joelhos no chão. Devido à grande velocidade em que o movimento é executado, o golpe sequer pode ser visto, deixando o adversário sem reação. {Requer curto alcance com o alvo} 🪷 {Teleportes e Teletransportes rank 1 com sensorial ativo antes escapam}.||6x
 
-|| Com ambos os olhos de Obito, Kakashi conseguiu dominar a Intangibilidade, Conseguindo até criar Técnicas como o "Kamui Raikiri". Quando ativado o usuário não pode atacar. Qualquer parte do corpo do usuário que se sobrepõe a outro objeto tem sua consistência física teletransportada para a dimensão do Kamui, permitindo ao usuário atravessar objetos sólidos, ficando invulnerável à esses ataques. {Ao custo de 200k de Ck p/Turno pode estender a Intangibilidade por vários turnos, com o máximo de 3 turnos; Enquanto intangível, o usuário não pode atacar} 🌀 {Ativar e desativar a técnica no mesmo turno mantém a contagem de "3 turnos no máximo"; Velocidade de Ativação: Instantânea}.||5x
+Valor: 120.000.000
 
-Preço: 10.000.000
-
-Konoha: Milhares de Mãos de Hokage Verdadeiras
+Invocação: Katsuyu
 
 Rank: SSS
 
-Atk: Global/Incalculável 
+Atk: 40.000.000
 
- Ck p/uso: 200.000
+Def: 40.000.000
 
-[Necessita de todos os Hokages até a 5°]
+Hp: Regeneração
 
-|| Em seu Modo Sábio, Hashirama utiliza sua gigantesca estátua de madeira. Os outros cinco Hokage canalizam seu chakra na estátua, fazendo-a resplandecer com poder. Hashirama separa a estátua de suas incontáveis mãos, e aterra uma sequência de seis socos aprimorados com chakra, rapidamente movendo a estátua para a frente do oponente após cada ataque para acertar o próximo. O último soco é um uppercut, lançando o oponente para o céu, e criando um incêndio na forma do kanji para fogo. 🌀 (Outra dimensão rank 2 escapa).||1x
+Ag: 20.000.000
 
-Preço: 40.000.000
+Ck: 30.000.000
 
+Ck p/Invocar: 400.000
 
-Susano'o Perfeito: Kamui Raikiri
+[Necessita do Selo das Cem Forças]
 
-Rank: SS
+|| Katsuyu (カツユ) é uma moradora da Floresta Shikkotsu a invocação pessoal de Tsunade e Sakura Haruno. Katsuyu é muito grande em estatura e é tão alta quanto o maior edifício em Konoha. {Por ser uma lesma Katsuyu é capaz de amortecer impactos independente do dano ou escala; Só pode ser afetada por Atks perfurantes, Atks que desintegram o corpo, ou Selamentos; Ao custo de 100k de Ag Katsuyu pode "absorver" pessoas em seu corpo, protegendo-as de impactos físicos usando sua própria durabilidade} 🪷 {Katsuyu pode ser invocada tanto em sua totalidade quanto em uma versão menor} 🪷 {Tem seus movimentos Rank 5}.||1x
 
-Atk: Incalculável/Selamento
+Valor: 200.000.000
 
-Ck p/uso: 600.000
+Grande Divisão da Lesma
 
-[Necessita de Susanoo Perfeito]
+Rank: SSS
 
-|| Após possuir o Mangekyō Sharingan em ambos os olhos, Kakashi forma o Corte Relâmpago do Kamui na mão direita do Susano'o Perfeito. Em seguida, ele descarrega a técnica em seu adversário, culminando em uma explosão de eletricidade e enviando o alvo ao Kamui. {Sela qualquer coisa} 🌀 (Teleportes e Teletransportes rank 2 escapam; Se pego pelo ataque apenas outra Dimensão escapa do selamento).||3x
+Suplementar
 
-Preço: 70.000.000
+Ck p/Lesma: 10.000
 
-Susano'o: Chidori 
+|| Por causa do seu corpo desossado, Katsuyu tem a capacidade de dividir todo o seu corpo em lesmas menores, e reuni-lo à vontade. Esta técnica faz com que seja impossível capturar Katsuyu. Todos os ataques físicos sem corte também são anulados antes desta técnica, pois não importa o quão violento é o ataque, não será mais do que uma tentativa inútil. Katsuyu pode dividir para outros fins. Apesar de as lesmas serem tipicamente lentas, os clones de Katsuyu foram rápidos o suficiente para se jogar na frente de Shizune, Ino e Inoichi antes que o rinoceronte invocado do Caminho Animal conseguisse atingi-los. {Ao custo de 2kk de Ck, Katsuyu pode se dividir em centenas de lesmas de forma global; Os clones possuem telepatia entre si; Clones tem seus movimentos Rank 3} 🪷 {Essa técnica não possuí um limite de divisão, Katsuyu pode se dividir até seu chakra terminar}.||
 
-Rank: SS
+Preço: 150.000.000
 
-Atk: 2xIlimitado/Multi-Direcional
+Katsuyu: Imensa Rede de Cura
 
-Ck p/uso: 250.000
+Rank: SSS
 
-[Necessita de Susanoo Perfeito]
+Def: Regeneração/Global
 
-|| Susano`o: Chidori é uma técnica utilizada por Kakashi Hatake, que emprega o uso do Chidori ao Susanoo Perfeito. Kakashi, demonstrou a capacidade de aplicar seu Chidori através de seu Susanoo completo em sua mão esquerda primária, que é forte o suficiente para destruir uma Esfera da Busca da Verdade e uma Bola da Besta com Cauda. {Quebra barreiras, até mesmo as Ilimitadas} 🌀 (Teleporte e Teletransportes Rank 2 ou acima Escapam).||3x
+Ck p/Turno: 200.000
+
+[Necessita da técnica de divisão]
+
+|| Uma técnica utilizada pela colaboração de Katsuyu e seu invocador, onde Katsuyu divide o seu corpo em vários clones menores, e em seguida liga-se cada um a uma pessoa. Então o usuário canaliza seu chakra médico através de Katsuyu, que transfere para a pessoa ferida, curando-a. {Permite ao usuário curar um grande número de pessoas ao mesmo tempo de ferimentos inferiores a incalculáveis, independente da distância; Cura todos os seres presentes na dimensão} 🪷 {O chakra gasto também é descontado do invocador}.||3x
+
+Preço: 100.000.000
+
+Pé da Dor Celestial
+
+Rank: A
+
+Atk: Ilimitado 
+
+Ag p/Uso: 20.000
+
+|| Esta técnica é simplesmente um chute machado que concentra a força absurda no calcanhar e acerta o inimigo. Quando usado por Tsunade, ela atinge o solo e causa uma cratera gigante que pode até matar um adversário preso em sua zona de ataque imediato. (Teleportes e Teletransportes rank 3 escapam).||3x
+
+Valor: 70.000.000
+
+Punho Adamantino
+
+Rank: A
+
+Atk: Ilimitado
+
+Ck p/Uso: 15.000
+
+Ag p/Uso: 30.000
+
+|| O Punho Adamantino é um estilo de luta caracterizado por um controle de chakra preciso e minucioso. Graças a um controle de chakra preciso e minucioso, o usuário concentra seu chakra em suas mãos ou pés e libera-o de uma vez, aumentando sua força física centenas de vezes e tornando-o capaz de finalizar com oponentes extremamente poderosos. {Com o Selo de Cem Forças, o golpe torna-se 2xIlimitado} 🪷 (Teleportes e Teletransportes escapam).||5x
+
+Valor: 15.000.000
+
+Técnica da Palma Mística
+
+Rank: A
+
+Def: Regeneração
+
+Ck p/uso: 35.000
+
+|| Este ninjutsu médico permite ao usuário acelerar o processo de cura natural do corpo, enviando chakra de suas mãos em uma ferida ou aflições das partes do corpo. {Pode regenerar de atks até Ilimitados; Necessita pagar +90k de Ck p/Regenerar de globais, demorando 1 turnos para ser completa}.||5x
 
 Preço: 10.000.000
 
+Técnica dos Clones Das Sombras
 
-Susano'o: Kamui Raikiri
+Rank: SS
+
+Atk: 1.000.000
+
+Def: 1.000.000
+
+Hp: 1.000.000
+
+Ag: 1.000.000
+
+Ck: 1.000.000
+
+Ck p/Clone: 80.000
+
+|| Uma técnica avançada que cria clones físicos reais dividindo igualmente o chakra do usuário entre cada clone criado. {Os clones podem utilizar técnicas do usuário; Ao serem destruídos transmitem informações adquiridas} 🪷 (Máximo de 10 clones).||10x
+
+Valor: 10.000.000
+
+Transferência de Chakra
+
+Rank: SSS
+
+Suplementar
+
+Ck p/Uso: Variável
+
+|| Esta é uma técnica que permite ao usuário que transfira parte de seu chakra para outra pessoa {O usuário pode transferir 10kk de Ck; Katsuyu também pode transferir 10kk de Ck para Tsunade}.||5x
+
+Valor: 2.000.000
+
+Bisturi de Chakra: Crueldade
+
+Rank: A
+
+Atk: Ilimitado
+
+Ck p/Uso: 25.000
+
+|| Bisturi de Chakra: Crueldade (チャクラ解剖刀・惨, Chakura Kaibōtō: Zan; Bandai PT-BR: "Lâmina de Dissecção de Chakra: Três"). O usuário corre em direção ao oponente e ataca sucessivas vezes com seu bisturi de chakra e, em seguida, ataca uma vez no tronco. O oponente fica à mercê do usuário ao ser imobilizado pelo corte do bisturi de chakra nos músculos perto da área respiratória. {Se pego, fica incapacitado por 2 turnos} 🪷 (Teleportes e Teletransportes rank 3 escapam).||4x
+
+Valor: 60.000.000
+
+Colapso do Céu
+
+Rank: SS
+
+Atk: 4xIlimitado
+
+Ag p/Uso: 400.000
+
+|| O usuário primeiro soca o oponente quatro vezes, enviando-o para colidir com uma grande pedra. O usuário, em seguida, pula em cima da pedra, e usa um chute reforçado no oponente, enviando-o para longe e, em seguida, a pedra se desmorona. {Após o ataque, o inimigo é lançado para 35m de distância de Tsunade} 🪷 {Teleportes e Teletransportes rank 2 escapam}.||3x
+
+Valor: 70.000.000
+
+Gokuraku Jōdo
+
+Rank: SS 
+
+Atk: 3xIlimitado
+
+Ag p/Uso: 60.000
+
+Ck p/Uso: 20.000
+
+|| Tsunade soca o chão, criando um tremor que lança seu oponente no ar. Em seguida, ela concentra chakra em seu punho e soca o oponente no estômago com uma força inacreditável, lançando o oponente no ar novamente e causando uma imensa destruição ao redor, devido ao impacto. (Teleportes e Teletransportes rank 2 escapam).||3x
+
+Valor: 70.000.000
+
+Impacto da Flor de Cerejeira
+
+Rank: A
+
+Atk: Ilimitado/Multi-direcional
+
+Ck p/uso: 65.000
+
+|| Uma imensa quantidade de chakra é moldada dentro do corpo que, logo, é armazenada diretamente nos punhos do usuário. Por meio do chakra acumulado, o golpe cria uma poderosa onda de choque, e, dependendo da quantidade de chakra moldado, em vez dos punhos serem utilizados, o usuário pode optar por atacar somente com um dedo. O choque da técnica faz o chão se partir em rachaduras que se espalham como as pétalas de uma flor. {Pode ser usado para desequilibrar oponentes que estejam a curto alcance criando brechas para um próximo ataque; Defende de projéteis que não venham de cima} 🪷 (Teleportes e teletransportes Rank 3 com sensorial ativo antes escapam).||6x
+
+Preço: 15.000.000
+
+Impulso do Punho Certeiro
+
+Rank: A
+
+Atk: Ilimitado
+
+Ag p/Uso: 15.000
+
+Ck p/Uso: 20.000
+
+|| O usuário corre contra o oponente e ataca-o com um soco reforçado com chakra, enviando-o para longe. A potência do soco é tão grande que é capaz de causar sequelas graves ao ponto da necessidade de um transplante de órgãos.  (Teleportes e teletransportes rank 3 escapam).||4x
+
+Preço: 12.000.000
+
+Soco 100℅ Único
+
+Rank: A
+
+Atk: Ilimitado
+
+Ck p/Uso: 70.000
+
+Ag p/Uso: 35.000
+
+|| O usuário canaliza uma grande quantidade de chakra em sua mão e ataca o oponente no estômago. Esse golpe foi veloz o suficiente para destruir o corpo verdadeiro de Sasori faltando 2 segundos para o fim do efeito do antídoto. (Teleportes e teletransportes rank 2 escapam).||5x
+
+Preço: 12.000.000
+
+Soco de 1000 Metros
+
+Rank: S
+
+Atk: Ilimitado
+
+Ck p/Uso: 70.000
+
+Ag p/Uso: 20.000
+
+|| Se trata de uma versão mais potente da técnica soco de 100 metros, em que o oponente é lançado dez vezes mais longe com a ajuda de um preciso controle de chakra. {O alvo é enviado a uma distância de 1000 metros, ficando incapacitado de se mover por 1 turno} 🪷 (Teleportes e teletransportes rank 2 escapam).||3x
+
+Valor: 40.000.000
+
+Soco de 100 Metros
+
+Rank: S
+
+Atk: Ilimitado
+
+Ck p/Uso: 50.000
+
+Ag p/Uso: 10.000
+
+|| Concentrando chakra no punho, o usuário golpeia devastadoramente o adversário, fazendo ele voar por pelo menos 100 metros de distância de onde o usuário se encontrava. (Teleportes e teletransportes rank 2 escapam).ll4x
+
+Preço: 22.000.000
+
+Modo Médico
+
+Rank: A
+
+Hp: +Regeneração
+
+Ck p/Ativar: 100.000
+
+Ck p/Turno: 50.000
+
+|| Este modo envolve o usuário em um fluxo de chakra branco e lhes permite curar-se constantemente no meio da batalha, ao mesmo tempo, aumentando a sua força e velocidade. Com o tempo, este modo consome o chakra do usuário até que finalmente desaparece por si só, apesar do usuário ou, mais especificamente, Sakura e Ino, poderem cancelá-lo sempre que desejar. Shizune e Karin, no entanto, não podem. {Cura o usuário de ferimentos até no máximo ilimitado/multi-direcional; Não regenera de fatais, membros decepados ou atks que anulam regeneração} 🪷 {A barreira tem um alcance de 3 metros e cura todos que estiverem no seu interior}.||2x
+
+Preço: 20.000.000
+
+Poder do Hokage
 
 Rank: SSS
 
 Atk: Fatal
 
-Ck p/Uso: 1.000.000
+Ag p/Uso: 700.000
 
-|| Kakashi dispara 6 shurikens em direção ao alvo, enviando ele ao Kamui enquanto é atingido por elas e indo para o Kamui ao mesmo tempo. Ao chegar lá ele ativa o Susano'o Perfeito e, usando o Kamui Raikiri através do Susano'o atravessa seu alvo enquanto voa, a "absorção" junto dos relâmpagos e o calor gerado por eles causa uma explosão no corpo do alvo enquanto pedaços dos pilares são jogados na direção dele, o levando de volta a terra por fim. {Mata qualquer ser, inclusive os que só morrem selados} 🌀 (Somente outra Dimensão Rank 1 ou superior escapa).||2x
+|| Tsunade entra no Modo Sannin e soca o abdômen de seu inimigo (alertando-o para se preparar) e em câmera lenta parece que ele ou ela vai ser se partir em dois. Ele é empurrado para trás a uma velocidade tremenda, porém, levando tudo por um campo de árvores até que sejam finalmente parado por uma grande pedra, que faz com que o oponente de Tsunade leve ainda mais danos. Pouco tempo depois, um vulcão entra em erupção no fundo como resultado do poder do soco, atingindo o campo de batalha. Tsunade, endireitando-se para cima, fica se perguntando se ela talvez foi longe demais. (Teleportes e Teletransportes rank 2 escapam).||3x
 
-Preço: 50.000.000
+Valor: 60.000.000
 
+Porção da Lenda
 
-Raiton: Flash Relâmpago
+Rank: B
 
-Rank: SS
+Atk: Ilimitado 
 
-Atk: Ilimitado/Multi-direcional
+Ck p/Uso: 30.000
 
-Ck p/Uso: 200.000
+Ag p/Uso: 15.000
 
-|| Através do Susano'o Perfeito, Kakashi cria algo similar a um chidori na mão esquerda do Susano'o e em seguida o dispara pro céu, segundos depois diversos pequenos raios caem no alvo. {Aqueles pegos no meio dos raios ficam paralisados por 1 turno} 🌀 (Teleportes e Teletransportes rank 2 ou acima escapam).||5x
+[Requer Jiraya]
 
-Preço: 45.000.000
+|| Tsunade soca o oponente para Jiraiya, que invoca Gama, como um sapo guerreiro, para atacar o oponente para o chão. Gama então esmaga o oponente ao cair sobre ele. (Teleportes e Teletransportes escapam).||3x
 
+Valor: 70.000.000
 
-Katana do Susano'o
-
-Rank: SSS
-
-Atk: 5xIlimitado
-
-Ck p/Ativar: 100.000
-
-|| Kakashi ainda apresentou seu Susano'o empunhando uma katana, que, quando reforçada com chakra, fica maior e mais ameaçadora. {Rompe barreiras, até mesmo as Ilimitadas; Ao custo de 500k de ck pode sobrecarregar a Katana com chakra, onde ela toma uma forma que foi comparada à "Excalibur", nesta forma quando ataca rompe qualquer barreira exceto "Espelho de Yata"; Enquanto na forma "Excalibur", 3 ataques consecutivos resultam em dano Incalculável} 🌀 {Alcance da espada = 20m, Na forma "Excalibur" o Alcance aumenta para 35m} 🌀  (Somente teletransportes e teleportes rank 2 escapam).||1x 
-
-Preço: 350.000.000
-
-
-Susano'o Perfeito
+Pulando no Buraco de Fogo e Vento
 
 Rank: SSS
 
-Atk: 5xIlimitado
+Atk: Semi-Global/3xIlimitado 
 
-Def: Incalculável
+Ck p/Uso: 150.000
 
-Ck p/Ativar: 300.000
+[Requer Jiraya e Orochimaru]
 
-Ck p/Turno: 300.000
+|| Tsunade soca o chão, criando um grande terremoto. Como cobertura, Orochimaru invoca três Rashōmon, criando então em uma forma de triângulo, deixando o oponente sem saída. Então, Orochimaru e Jiraiya usam fogo e vento para criar um grande turbilhão de fogo. Tsunade pula nas chamas e, depois de ativar o Selo Yin, dá um soco tão poderoso que quebra os portões na explosão, causando uma grande explosão. (Apenas outra dimensão escapa).||2x
 
-Hp p/Turno: 150.000
+Valor: 120.000.000
 
-|| Seu Susano'o é de cor azul céu profundo, tem o nariz característico do tengu e é vestido com um traje samurai. A estrutura também tem um protetor de testa chapada em sua cabeça, e dois prendedores do "cabelo" caindo em ambos os lados de seu rosto e um buraco no seu queixo. Ele possui asas para voar e uma marca vertical estendendo-se através de seu olho esquerdo, semelhante a cicatriz na face esquerda de Kakashi. {Ao ativar, "Katana do Susano'o" se ativa automaticamente, e Capacidade de Vôo estará ativa; Ao custo de 200k de ck pode disparar até 4 Kamui's Shurikens que ao atingirem o alvo, enviam ele instantaneamente ao Kamui, selando o mesmo} 🌀 {Apenas Incalculáveis semi-globais ou acima quebram o Susano'o Perfeito; Incalculáveis abaixo de semi-globais quebram uma parte do Susano'o, sendo necessário pagar 200k de ck pra reconstruir por até 3x} 🌀 {Altura do Susano'o Perfeito = 30m; Alcance dos braços = 10m; Ativação deste Susano'o = Rank 2; Tem seus movimentos rank 1; Kamui's Shurikens = rank 2}.||1x
+Konoha: Milhares de Mãos de Hokage Verdadeiras
 
-Preço: 350.000.000
+Rank: SSS
 
-Att feita por Bolin e Ricardo. 🐷
+Atk: 4xIlimitado
 
-Correção e finalização por: Kiyoshi.
+Ck p/Uso: 2.000.000
 
-*Valor Loja Chu: 1.007.550.000*
+[Requer Hashirama, Tobirama, Hiruzen, Minato e Kakashi em Campo]
 
-Valor Loja Jou: 1.678.950.000*
+|| Em seu Modo Eremita, Hashirama utiliza sua gigantesca estátua de madeira. Os outros cinco Hokage — Tobirama, Hiruzen, Minato, Tsunade e Kakashi — canalizam seu chakra na estátua, fazendo-a resplandecer com poder. Hashirama separa a estátua de suas várias mãos, e aterra uma sequência de seis socos aprimorados com chakra, rapidamente movendo a estátua para a frente do oponente após cada ataque para acertar o próximo. O último soco é um uppercut, lançando o oponente para o céu, e criando um incêndio na forma do kanji de "fogo", o mesmo kanji estampado no chapéu dos Hokage. (Outra Dimensão Escapa).||2x
+
+Preço: 100.000.000
+
+Restrições Chunnin:
+
+Combijutsu em Geral
+Ninpou Souzou Saisei — Byakugou no Jutsu
+Regeneração da Criação
