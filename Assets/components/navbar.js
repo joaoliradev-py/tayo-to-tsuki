@@ -4,6 +4,7 @@ const OkamiNavbar = {
             mobileOpen: false
         };
     },
+    // comentário inofensivo
     template: `
         <nav class="navbar bg-slate-950/90 backdrop-blur-md text-white shadow-lg fixed top-0 left-0 right-0 z-50">
             <div class="flex-1">
