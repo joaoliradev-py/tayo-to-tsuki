@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Esconderijos - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-4 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center pt-20">
+        <div class="flex flex-col bg-base-100 rounded-xl p-6 md:p-8 mt-10 max-w-3xl mx-auto shadow-lg text-base-content/90 gap-6">
+            <h1 class="text-3xl font-black text-center mb-1 uppercase tracking-tighter">🕳️ Sistema de Esconderijos</h1>
+            <p class="text-center font-mono opacity-60 mb-4">```Bases Secretas e Locais Ocultos```</p>
+
+            <div class="flex flex-col gap-6 text-left">
+
+                <!-- Funcionamento -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">🕳️ Funcionamento</h2>
+                    <hr>
+                    <p>- O Esconderijo é uma base fixa criada em um ponto específico do mapa, usada para armazenar itens, descansar ou preparar estratégias longe de combate direto.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Criação do Esconderijo -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">📍 Criação do Esconderijo</h2>
+                    <hr>
+                    <p>- O jogador pode criar <strong>1 Esconderijo</strong>. Organizações podem ter até <strong>3</strong>.</p>
+                    <p>- Deve escolher um local específico do mapa (Caminho do mapa).</p>
+                    <p>- Pagar até <strong>3bi</strong> p/esconderijo; <strong>+1bi</strong> por caminho adicional no seu esconderijo (<strong>5 Max</strong>).</p>
+                    <p>- Após criado, o local fica registrado e fixo.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Como Codificar seu Link -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">🔗 Como Codificar seu Link</h2>
+                    <hr>
+                    <p>- Primeiro você deve separar o link do WhatsApp em 3 partes: <strong>Base</strong>, <strong>Parte randomizada</strong> e <strong>Final</strong>.</p>
+                    <pre class="bg-zinc-700 text-zinc-100 rounded-lg p-4 font-mono text-sm overflow-x-auto"><code>Base: https://chat.whatsapp.com/
+Parte randomizada: FDyLLPI1S1xKT0y7TjGE1l
+Final: ?mode=gi_t</code></pre>
+                    <p>- A parte randomizada tem 22 caracteres divididos em seis partes: cinco com 4 caracteres e uma com 2. Você pode bagunçar a ordem como quiser e enviar para o ADM para que ele registre o esconderijo no caminho oficialmente.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Funções -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">📦 Funções</h2>
+                    <hr>
+                    <p>- Guardar itens (<strong>15 Max</strong>).</p>
+                    <p>- Se recuperar (HP/Energia).</p>
+                    <p>- Planejar ações ou esconder presença.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Regras Importantes -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-rose-500">⚖️ Regras Importantes</h2>
+                    <hr>
+                    <p>- O Esconderijo não pode ser movido.</p>
+                    <p>- Pode ser descoberto por outros jogadores (via rastreamento, invasão, etc.).</p>
+                    <p>- Não pode ser usado durante combate direto.</p>
+                    <p class="text-warning font-semibold">⚠️ Se descoberto: pode ser invadido e itens podem ser roubados ou destruídos.</p>
+                </div>
+
+                <div class="my-2 text-center opacity-40">✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌</div>
+
+                <!-- Upgrades -->
+                <div class="flex flex-col gap-3">
+                    <h2 class="text-xl font-bold text-amber-500">⚙️ Upgrades</h2>
+                    <hr>
+                    <p>- <strong>Camuflagem</strong> → mais difícil de encontrar <em>(Requer cena; RP)</em>.</p>
+                    <p>- <strong>Armazém</strong> → aumenta capacidade de itens (<strong>1 slot = 1bi</strong>).</p>
+                    <p>- <strong>Defesas</strong> → armadilhas ou proteção <em>(Requer cena; RP)</em>.</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

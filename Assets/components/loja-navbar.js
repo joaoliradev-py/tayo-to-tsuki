@@ -94,6 +94,7 @@
                             <ul class="bg-white text-black border border-orange-200 rounded-t-none p-2 w-64 shadow-xl max-h-[75vh] overflow-y-auto overflow-x-hidden overflow-x-hidden whitespace-normal">
                                 <li><a href="Pages/sistemas/bingo_book.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Bingo Book</a></li>
                                 <li><a href="Pages/sistemas/susanoo.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Evolução Susanoo</a></li>
+                                <li><a href="Pages/sistemas/esconderijos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Esconderijos</a></li>
                                 <li><a href="Pages/sistemas/execucao.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Execução</a></li>
                                 <li><a href="Pages/sistemas/locomocao_caminhos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Locomoção &amp; Caminhos</a></li>
                                 <li><a href="Pages/sistemas/mercado_negro.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Mercado Negro</a></li>
@@ -255,6 +256,7 @@
                         <ul>
                             <li><a href="Pages/sistemas/bingo_book.html" class="hover:bg-orange-100 hover:text-orange-700">Bingo Book</a></li>
                             <li><a href="Pages/sistemas/susanoo.html" class="hover:bg-orange-100 hover:text-orange-700">Evolução Susanoo</a></li>
+                            <li><a href="Pages/sistemas/esconderijos.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Esconderijos</a></li>
                             <li><a href="Pages/sistemas/execucao.html" class="hover:bg-orange-100 hover:text-orange-700">Execução</a></li>
                             <li><a href="Pages/sistemas/locomocao_caminhos.html" class="hover:bg-orange-100 hover:text-orange-700">Locomoção &amp; Caminhos</a></li>
                             <li><a href="Pages/sistemas/mercado_negro.html" class="hover:bg-orange-100 hover:text-orange-700">Mercado Negro</a></li>

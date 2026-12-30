@@ -1,68 +1,54 @@
-🏴‍☠️ SYSTEM — MERCADO NEGRO
+SISTEMA DE ESCONDERIJO
+```Bases Secretas e Locais Ocultos```
 
-━━━━━━━━━━━━━━━━━━
+🕳️ Funcionamento
 
-🩸 MERCADO NEGRO
+- O Esconderijo é uma base fixa criada em um ponto específico do mapa, usada para armazenar itens, descansar ou preparar estratégias longe de combate direto.
 
-Uma rede clandestina de comércio espalhada pelos caminhos, onde não existem leis, hierarquias ou restrições. Tudo possui um preço e qualquer coisa pode ser negociada, desde que exista alguém disposto a pagar.
+✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+📍 Criação do Esconderijo
 
-Mercadorias disponíveis:
+- O jogador pode criar 1 Esconderijo. Organizações podem ter até 3.
 
-• Dōjutsus.
-• Sangues, corpos, órgãos e partes corporais.
-• Animais raros e criaturas especiais.
-• Armas, equipamentos e ferramentas ninja.
-• Pergaminhos e itens especiais.
-• Informações, segredos e localizações.
-• Pessoas, prisioneiros e mercenários.
-• Contratos de assassinato, sequestro e espionagem.
-- Sistemas 
+- Deve escolher um local específico do mapa (Caminho do mapa).
 
-━━━━━━━━━━━━━━━━━━
+Pagar até 3bi p/esconderijo; +1bi por caminho adicional no seu esconderijo (5 Max).
+Após criado, o local fica registrado e fixo.
+✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+🔗 Como Codificar seu Link
 
-⏳ FUNCIONAMENTO
+- Primeiro você deve separar o link do WhatsApp em 3 partes: Base, Parte randomizada e Final.
 
-• O link do mercado será liberado em seu respectivo caminho.
+Base: https://chat.whatsapp.com/
+Parte randomizada: FDyLLPI1S1xKT0y7TjGE1l
+Final: ?mode=gi_t
+- A parte randomizada tem 22 caracteres divididos em seis partes: cinco com 4 caracteres e uma com 2. Você pode bagunçar a ordem como quiser e enviar para o ADM para que ele registre o esconderijo no caminho oficialmente.
+- ⁠
+✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+📦 Funções
 
-• O mercado abrirá 2 vezes por semana.
+- Guardar itens (15 Max).
 
-• As datas e os horários serão anunciados no Quadro Global.
+- Se recuperar (HP/Energia).
 
-• Cada abertura terá duração de 3 horas.
+- Planejar ações ou esconder presença.
 
-• Após esse período, o acesso será encerrado.
+✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+⚖️ Regras Importantes
 
-• Caso um jogador venda seu próprio Dōjutsu, ficará impossibilitado de utilizá-lo pelo período de 7 dias.
+- O Esconderijo não pode ser movido.
 
-☠️ REGRA DE FECHAMENTO: Quem permanecer dentro do mercado no momento do fechamento será transformado em mercadoria, ficando disponível para negociação e venda.
+- Pode ser descoberto por outros jogadores (via rastreamento, invasão, etc.).
 
-━━━━━━━━━━━━━━━━━━
+- Não pode ser usado durante combate direto.
 
-💰 EMPRÉSTIMOS
+⚠️ Se descoberto: pode ser invadido e itens podem ser roubados ou destruídos.
 
-O Mercado Negro também oferece empréstimos para jogadores e organizações.
+✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
+⚙️ Upgrades
 
-• Os valores serão definidos durante a negociação.
+- Camuflagem → mais difícil de encontrar (Requer cena; RP).
 
-• Os juros serão negociáveis entre credor e devedor.
+- Armazém → aumenta capacidade de itens (1 slot = 1bi).
 
-• O prazo de pagamento deverá ser estabelecido no acordo.
-
-• O não pagamento poderá resultar em cobranças, apreensão de bens ou inclusão do devedor no estoque do mercado. (Coisas sobrenaturais acontecem com aquelas que não pagam) 
-
-Registro:
-
-Devedor:
-Credor:
-Valor:
-Juros:
-Prazo:
-Total da dívida:
-
-━━━━━━━━━━━━━━━━━━
-
-⚖️ AUSÊNCIA DE LEIS
-
-Dentro do Mercado Negro não existem patentes, títulos ou proteção por parte das vilas. Qualquer indivíduo poderá negociar, comprar, vender ou contratar serviços clandestinos.
-
-No Mercado Negro, tudo está à venda. Inclusive aqueles que acreditam estar apenas comprando.
+- Defesas → armadilhas ou proteção (Requer cena; RP).
