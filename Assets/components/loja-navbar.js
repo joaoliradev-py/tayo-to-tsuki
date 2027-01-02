@@ -110,6 +110,16 @@
                                 <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de UPs<br>(Cards e Ranks)</a></li>
                                 <li>
                                     <details>
+                                        <summary class="font-bold text-purple-600 hover:bg-orange-100 rounded-lg">Despertar de Dōjutsus</summary>
+                                        <ul class="p-2 rounded-lg mt-1">
+                                            <li><a href="Pages/sistemas/despertar_dojutsu.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Despertar de Dōjutsu</a></li>
+                                            <li><a href="Pages/sistemas/rinnegans_supremos.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Rinnegans Supremos</a></li>
+                                            <li><a href="Pages/sistemas/rinnegan_supremo_implantado.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Rinnegan Supremo Implantado</a></li>
+                                        </ul>
+                                    </details>
+                                </li>
+                                <li>
+                                    <details>
                                         <summary class="font-bold text-amber-600 hover:bg-orange-100 rounded-lg">Caça às Bijūs</summary>
                                         <ul class="p-2 rounded-lg mt-1">
                                             <li><a href="Pages/sistemas/bijuus.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Bijuus</a></li>
@@ -270,6 +280,16 @@
                             <li><a href="Pages/sistemas/sistema_medico.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema Médico</a></li>
                             <li><a href="Pages/sistemas/transferencia_vila.html" class="hover:bg-orange-100 hover:text-orange-700">Transferência de Vila</a></li>
                             <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de UPs (Cards e Ranks)</a></li>
+                            <li>
+                                <details>
+                                    <summary class="font-bold text-purple-600">Despertar de Dōjutsus</summary>
+                                    <ul>
+                                        <li><a href="Pages/sistemas/despertar_dojutsu.html" class="hover:bg-orange-100 hover:text-orange-700">Despertar de Dōjutsu</a></li>
+                                        <li><a href="Pages/sistemas/rinnegans_supremos.html" class="hover:bg-orange-100 hover:text-orange-700">Rinnegans Supremos</a></li>
+                                        <li><a href="Pages/sistemas/rinnegan_supremo_implantado.html" class="hover:bg-orange-100 hover:text-orange-700">Rinnegan Supremo Implantado</a></li>
+                                    </ul>
+                                </details>
+                            </li>
                             <li>
                                 <details>
                                     <summary class="font-bold text-amber-600">Caça às Bijūs</summary>

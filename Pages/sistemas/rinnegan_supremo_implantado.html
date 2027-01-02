@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rinnegan Supremo Implantado - Tayo to Tsuki</title>
+    <link rel="icon" type="image/svg+xml" href="Assets/images/favicon.svg">
+    <script>
+        const basePath = window.location.pathname.includes('/Pages/')
+            ? window.location.pathname.split('/Pages/')[0] + '/'
+            : (window.location.pathname.includes('/tayo-to-tsuki/')
+                ? window.location.pathname.split('/tayo-to-tsuki/')[0] + '/tayo-to-tsuki/'
+                : '/');
+        document.write(`<base href="${basePath}">`);
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="Assets/style.css">
+</head>
+
+<body>
+    <!-- NavBar -->
+    <script src="Assets/components/loja-navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="p-6 md:p-8 bg-[url(Assets/images/konohagakure.png)] bg-cover bg-no-repeat bg-fixed min-h-screen bg-center">
+        <div class="bg-base-100 rounded-xl p-6 md:p-8 mt-40 max-w-3xl mx-auto shadow-lg flex flex-col gap-6">
+
+            <div class="text-center">
+                <h1 class="text-xl font-bold mb-1">Rinnegan Supremo Implantado</h1>
+                <p class="text-sm text-base-content/60">Técnicas concedidas ao implantar cada Rinnegan Supremo</p>
+            </div>
+
+            <div class="divider my-0"></div>
+
+            <!-- Versão Desktop: Tabela formal -->
+            <div class="hidden md:block overflow-x-auto">
+                <table class="table w-full">
+                    <thead>
+                        <tr class="text-base-content/70 border-b border-base-300">
+                            <th class="font-semibold">Doador</th>
+                            <th class="font-semibold">Padrão</th>
+                            <th class="font-semibold">Adicional / Escolha</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-base-200">
+                            <td class="font-semibold align-top">Shisui Uchiha</td>
+                            <td class="align-top">Kotoamatsukami</td>
+                            <td class="align-top">Escolha entre: Kotoamatsukami: Fim ou Portal Espaço-Tempo</td>
+                        </tr>
+                        <tr class="border-b border-base-200">
+                            <td class="font-semibold align-top">Madara Uchiha</td>
+                            <td class="align-top">Limbo Nigeru ou Limbo Henkoku</td>
+                            <td class="align-top">Escolha entre: Limbo: Mundo Adjacente, Limbo: Lado da Prisão ou Portal Espaço-Tempo</td>
+                        </tr>
+                        <tr class="border-b border-base-200">
+                            <td class="font-semibold align-top">Sasuke Uchiha</td>
+                            <td class="align-top">Amaterasu</td>
+                            <td class="align-top">Escolha entre: Chibaku Tensei, Amenotejikara, Genjutsu Rinnegan ou Portal Espaço-Tempo</td>
+                        </tr>
+                        <tr class="border-b border-base-200">
+                            <td class="font-semibold align-top">Itachi Uchiha</td>
+                            <td class="align-top">Amaterasu ou Tsukuyomi: Reino do Pesadelo</td>
+                            <td class="align-top">Ganha: Portal Espaço-Tempo</td>
+                        </tr>
+                        <tr>
+                            <td class="font-semibold align-top">Obito Uchiha</td>
+                            <td class="align-top">Kamui ou Toque Indesejado</td>
+                            <td class="align-top">Escolha entre: Iwaku no Kamui ou Portal Espaço-Tempo</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Versão Mobile: Lista formal -->
+            <div class="flex flex-col gap-5 md:hidden">
+                <div class="border-b border-base-300 pb-4">
+                    <h2 class="font-semibold mb-2">Shisui Uchiha</h2>
+                    <p class="text-sm"><span class="font-medium text-base-content/70">Padrão:</span> Kotoamatsukami</p>
+                    <p class="text-sm mt-1"><span class="font-medium text-base-content/70">Escolha entre:</span> Kotoamatsukami: Fim ou Portal Espaço-Tempo</p>
+                </div>
+
+                <div class="border-b border-base-300 pb-4">
+                    <h2 class="font-semibold mb-2">Madara Uchiha</h2>
+                    <p class="text-sm"><span class="font-medium text-base-content/70">Padrão:</span> Limbo Nigeru ou Limbo Henkoku</p>
+                    <p class="text-sm mt-1"><span class="font-medium text-base-content/70">Escolha entre:</span> Limbo: Mundo Adjacente, Limbo: Lado da Prisão ou Portal Espaço-Tempo</p>
+                </div>
+
+                <div class="border-b border-base-300 pb-4">
+                    <h2 class="font-semibold mb-2">Sasuke Uchiha</h2>
+                    <p class="text-sm"><span class="font-medium text-base-content/70">Padrão:</span> Amaterasu</p>
+                    <p class="text-sm mt-1"><span class="font-medium text-base-content/70">Escolha entre:</span> Chibaku Tensei, Amenotejikara, Genjutsu Rinnegan ou Portal Espaço-Tempo</p>
+                </div>
+
+                <div class="border-b border-base-300 pb-4">
+                    <h2 class="font-semibold mb-2">Itachi Uchiha</h2>
+                    <p class="text-sm"><span class="font-medium text-base-content/70">Padrão:</span> Amaterasu ou Tsukuyomi: Reino do Pesadelo</p>
+                    <p class="text-sm mt-1"><span class="font-medium text-base-content/70">Ganha:</span> Portal Espaço-Tempo</p>
+                </div>
+
+                <div>
+                    <h2 class="font-semibold mb-2">Obito Uchiha</h2>
+                    <p class="text-sm"><span class="font-medium text-base-content/70">Padrão:</span> Kamui ou Toque Indesejado</p>
+                    <p class="text-sm mt-1"><span class="font-medium text-base-content/70">Escolha entre:</span> Iwaku no Kamui ou Portal Espaço-Tempo</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer footer-center p-4 bg-base-300 text-base-content mt-10">
+        <aside>
+            <p>Copyright © 2026 - Todos os direitos reservados por Tayo to Tsuki</p>
+        </aside>
+    </footer>
+</body>
+
+</html>

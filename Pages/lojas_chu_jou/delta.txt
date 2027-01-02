@@ -1,54 +1,38 @@
-SISTEMA DE ESCONDERIJO
-```Bases Secretas e Locais Ocultos```
+Rinnegan supremo implantado
 
-🕳️ Funcionamento
+Shisui:
 
-- O Esconderijo é uma base fixa criada em um ponto específico do mapa, usada para armazenar itens, descansar ou preparar estratégias longe de combate direto.
+(Padrão)
+Kotoamatsukami
 
-✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
-📍 Criação do Esconderijo
+(Você pode escolher dentre)
+Kotoamatsukami: Fim ou Portal Espaço Tempo
 
-- O jogador pode criar 1 Esconderijo. Organizações podem ter até 3.
+Madara:
 
-- Deve escolher um local específico do mapa (Caminho do mapa).
+(Padrão)
+Limbo Nigeru ou Limbo Henkoku
 
-Pagar até 3bi p/esconderijo; +1bi por caminho adicional no seu esconderijo (5 Max).
-Após criado, o local fica registrado e fixo.
-✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
-🔗 Como Codificar seu Link
+(Você pode escolher dentre)
+Limbo: Mundo Adjacente ou Limbo Lado da Prisão ou Portal Espaço Tempo
 
-- Primeiro você deve separar o link do WhatsApp em 3 partes: Base, Parte randomizada e Final.
+Sasuke: 
+(Padrão)
+Amaterasu
 
-Base: https://chat.whatsapp.com/
-Parte randomizada: FDyLLPI1S1xKT0y7TjGE1l
-Final: ?mode=gi_t
-- A parte randomizada tem 22 caracteres divididos em seis partes: cinco com 4 caracteres e uma com 2. Você pode bagunçar a ordem como quiser e enviar para o ADM para que ele registre o esconderijo no caminho oficialmente.
-- ⁠
-✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
-📦 Funções
+(Você pode escolher dentre)
+Chibaku Tensei ou Amenotejikara ou Genjutsu Rinnegan ou Portal Espaço Tempo
 
-- Guardar itens (15 Max).
+Itachi:
+(Padrão)
+Amarerasu ou Tsukuyomi Reino do pesadelo
 
-- Se recuperar (HP/Energia).
+(Você ganha)
+Portal Espaço Tempo
 
-- Planejar ações ou esconder presença.
+Obito:
+(Padrão)
+Kamui ou Toque Indesejado
 
-✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
-⚖️ Regras Importantes
-
-- O Esconderijo não pode ser movido.
-
-- Pode ser descoberto por outros jogadores (via rastreamento, invasão, etc.).
-
-- Não pode ser usado durante combate direto.
-
-⚠️ Se descoberto: pode ser invadido e itens podem ser roubados ou destruídos.
-
-✄╌╌╌╌╌╌╌╌╌╌╌╌╌╌
-⚙️ Upgrades
-
-- Camuflagem → mais difícil de encontrar (Requer cena; RP).
-
-- Armazém → aumenta capacidade de itens (1 slot = 1bi).
-
-- Defesas → armadilhas ou proteção (Requer cena; RP).
+(Você pode escolher dentre)
+Iwaku no Kamui ou Portal Espaço Tempo
