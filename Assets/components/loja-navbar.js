@@ -106,6 +106,7 @@
                                 <li><a href="Pages/sistemas/aliancas_entre_vilas.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Alianças</a></li>
                                 <li><a href="Pages/sistemas/casamento.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de Casamento</a></li>
                                 <li><a href="Pages/sistemas/sistema_medico.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema Médico</a></li>
+                                <li><a href="Pages/sistemas/loja_medica.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Loja Médica</a></li>
                                 <li><a href="Pages/sistemas/transferencia_vila.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Transferência de Vila</a></li>
                                 <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700 rounded-lg">Sistema de UPs<br>(Cards e Ranks)</a></li>
                                 <li>
@@ -278,6 +279,7 @@
                             <li><a href="Pages/sistemas/aliancas_entre_vilas.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Alianças</a></li>
                             <li><a href="Pages/sistemas/casamento.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de Casamento</a></li>
                             <li><a href="Pages/sistemas/sistema_medico.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema Médico</a></li>
+                            <li><a href="Pages/sistemas/loja_medica.html" class="hover:bg-orange-100 hover:text-orange-700">Loja Médica</a></li>
                             <li><a href="Pages/sistemas/transferencia_vila.html" class="hover:bg-orange-100 hover:text-orange-700">Transferência de Vila</a></li>
                             <li><a href="Pages/sistemas/ups.html" class="hover:bg-orange-100 hover:text-orange-700">Sistema de UPs (Cards e Ranks)</a></li>
                             <li>
