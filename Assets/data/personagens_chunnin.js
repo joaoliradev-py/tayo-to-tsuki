@@ -507,7 +507,7 @@ const PERSONAGENS_CHUNNIN = [
   {
     "name": "Tayuya",
     "img": "https://static.wikia.nocookie.net/naruto/images/8/86/Tayuya_Viva.png/revision/latest?cb=20140603140005&path-prefix=pt-br",
-    "url": ""
+    "url": "Pages/lojas_chu_jou/t/tayuya_chu.html"
   },
   {
     "name": "Temari",
